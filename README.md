@@ -1,6 +1,8 @@
-# Microscaling
+# PackedScale
 
-Microscaling studies how far language-model weights can be compressed with small scalar alphabets, shared scales, and sensitivity-aware precision allocation. The experiments use Qwen3.5-4B-Base and cover packed weight formats, post-training quantization, quantization-aware training, and native GPU projections.
+**Low-bit weight formats for language models**
+
+PackedScale studies how far language-model weights can be compressed with small scalar alphabets, shared scales, and sensitivity-aware precision allocation. The experiments use Qwen3.5-4B-Base and cover packed weight formats, post-training quantization, quantization-aware training, and native GPU projections.
 
 ## Results
 
