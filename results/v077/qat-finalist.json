@@ -1,0 +1,6 @@
+{
+  "archive": "q5-qat100k=checkpoints/v076-q5-g24-100k",
+  "larger_budget_passed_development": false,
+  "dev_nll_change_fineweb": 0.10070445109158754,
+  "dev_nll_change_c4": 0.37576422840356827
+}

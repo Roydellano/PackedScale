@@ -1,0 +1,285 @@
+{
+  "protocol": {
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "archive": [
+      "mxfp4=checkpoints/mxfp4",
+      "mxt-h2=checkpoints/mxt-h2",
+      "mxt-h2-diagonal=checkpoints/mxt-h2-diagonal",
+      "mxfp8=checkpoints/mxfp8",
+      "nvfp4=checkpoints/nvfp4",
+      "t158-absmean=checkpoints/t158-absmean",
+      "t158-opt=checkpoints/t158-opt",
+      "mxt-10=checkpoints/mxt-10",
+      "mxt-h2.8=checkpoints/recovery-mxt-h2.8",
+      "mxt-h2.3=checkpoints/recovery-mxt-h2.3",
+      "mxt-h2.05=checkpoints/recovery-mxt-h2.05",
+      "mxt-h1.9=checkpoints/recovery-mxt-h1.9",
+      "mxt-h1.8=checkpoints/recovery-mxt-h1.8",
+      "mxt-h2-hessian=checkpoints/recovery-hessian",
+      "mxt-h2-qat=checkpoints/recovery-h2-qat"
+    ],
+    "device": "cuda",
+    "length": 2048,
+    "ppl_length": 512,
+    "c4_windows": 32,
+    "wiki_windows": 32,
+    "window_dir": ".cache\\recovery",
+    "perplexity": "wikitext2,c4",
+    "diagnostic_windows": 4,
+    "diagnostic_length": 128,
+    "diagnostic_positions": 8,
+    "bootstrap": 1000,
+    "long_lengths": [],
+    "long_windows": 4,
+    "generation_tokens": 8,
+    "tasks": "",
+    "batch_size": 1,
+    "limit": null,
+    "generation_max_tokens": null,
+    "humaneval_sandbox": null,
+    "wsl_distribution": "Ubuntu-24.04",
+    "seed": 1729,
+    "output": "results\\recovery\\quality.json",
+    "resume": true,
+    "corpora": {
+      "wikitext2": [
+        "Salesforce/wikitext",
+        "wikitext-2-raw-v1",
+        "test"
+      ],
+      "c4": [
+        "allenai/c4",
+        "en",
+        "validation"
+      ]
+    },
+    "torch": "2.11.0+cu128",
+    "attention": "sdpa",
+    "runtime_weight_dtype": "bfloat16",
+    "perplexity_separator": "eos",
+    "top5_definition": "mean_fraction_of_bf16_top5_present"
+  },
+  "points": [
+    {
+      "name": "bf16",
+      "nominal_bpw": 16.0,
+      "archive_bpw": 16.0396185959279,
+      "coverage": 0.0,
+      "archive_bytes": 9342807340,
+      "perplexity": {
+        "wikitext2": 10.049714318423277,
+        "c4": 13.30771926513859
+      },
+      "treatment": "reference"
+    },
+    {
+      "name": "mxfp4",
+      "nominal_bpw": 4.25,
+      "archive_bpw": 4.297204709116248,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 2503049275,
+      "perplexity": {
+        "wikitext2": 11.27695783744525,
+        "c4": 14.529333010446706
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h2",
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.0489209012911234,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1193461872,
+      "perplexity": {
+        "wikitext2": 474.7901217361945,
+        "c4": 542.4959724338896
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h2-diagonal",
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.048925486831605,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1193464543,
+      "perplexity": {
+        "wikitext2": 101.96644959215645,
+        "c4": 95.31329072532543
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxfp8",
+      "nominal_bpw": 8.25,
+      "archive_bpw": 8.30149361268375,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 4835480033,
+      "perplexity": {
+        "wikitext2": 10.125437616009792,
+        "c4": 13.404557274979393
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "nvfp4",
+      "nominal_bpw": 4.5,
+      "archive_bpw": 4.544579642559815,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 2647141002,
+      "perplexity": {
+        "wikitext2": 10.704705734092995,
+        "c4": 14.01464099294975
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "t158-absmean",
+      "nominal_bpw": 1.6,
+      "archive_bpw": 1.8667163026673446,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1087330766,
+      "perplexity": {
+        "wikitext2": 37653.59319673635,
+        "c4": 28509.748704125897
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "t158-opt",
+      "nominal_bpw": 1.6,
+      "archive_bpw": 1.8666818673356407,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1087310708,
+      "perplexity": {
+        "wikitext2": 11302.78432054099,
+        "c4": 12430.860639633163
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-10",
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.043869158471225,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1190519317,
+      "perplexity": {
+        "wikitext2": 523.7315893352481,
+        "c4": 571.9463738447647
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h2.8",
+      "nominal_bpw": 2.8,
+      "archive_bpw": 2.851444657103343,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1660918426,
+      "perplexity": {
+        "wikitext2": 24.142675110973038,
+        "c4": 27.09481914520435
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h2.3",
+      "nominal_bpw": 2.3,
+      "archive_bpw": 2.3498809174108004,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1368766006,
+      "perplexity": {
+        "wikitext2": 41.68822765838431,
+        "c4": 45.50248338005249
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h2.05",
+      "nominal_bpw": 2.05,
+      "archive_bpw": 2.099107688158031,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1222694829,
+      "perplexity": {
+        "wikitext2": 81.35287081803972,
+        "c4": 75.14692341953561
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h1.9",
+      "nominal_bpw": 1.9,
+      "archive_bpw": 1.948629910205675,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1135044061,
+      "perplexity": {
+        "wikitext2": 309.97044264349387,
+        "c4": 264.44536657184074
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h1.8",
+      "nominal_bpw": 1.8,
+      "archive_bpw": 1.8544639445149533,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1080193974,
+      "perplexity": {
+        "wikitext2": 424.6111846233871,
+        "c4": 391.23148294495223
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h2-hessian",
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.048925728898699,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1193464684,
+      "perplexity": {
+        "wikitext2": 116.71274858812309,
+        "c4": 107.82524018450438
+      },
+      "treatment": "ptq"
+    },
+    {
+      "name": "mxt-h2-qat",
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.0489556937147104,
+      "coverage": 0.9998889169557005,
+      "archive_bytes": 1193482138,
+      "perplexity": {
+        "wikitext2": 99.89011238135133,
+        "c4": 93.80934400329247
+      },
+      "treatment": "qat"
+    }
+  ],
+  "frontiers": {
+    "c4": [
+      "mxt-h1.8",
+      "mxt-h1.9",
+      "mxt-h2-diagonal",
+      "mxt-h2-qat",
+      "mxt-h2.05",
+      "mxt-h2.3",
+      "mxt-h2.8",
+      "mxfp4",
+      "nvfp4",
+      "mxfp8",
+      "bf16"
+    ],
+    "wikitext2": [
+      "mxt-h1.8",
+      "mxt-h1.9",
+      "mxt-h2-diagonal",
+      "mxt-h2-qat",
+      "mxt-h2.05",
+      "mxt-h2.3",
+      "mxt-h2.8",
+      "mxfp4",
+      "nvfp4",
+      "mxfp8",
+      "bf16"
+    ]
+  }
+}

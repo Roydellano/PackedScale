@@ -1,0 +1,151 @@
+{
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "seconds": 7.403467899996031,
+  "tensors": [
+    "model.language_model.layers.5.linear_attn.in_proj_qkv.weight",
+    "model.language_model.layers.12.linear_attn.in_proj_qkv.weight",
+    "model.language_model.layers.21.linear_attn.in_proj_qkv.weight",
+    "model.language_model.layers.3.self_attn.k_proj.weight",
+    "model.language_model.layers.11.self_attn.k_proj.weight",
+    "model.language_model.layers.19.self_attn.k_proj.weight",
+    "model.language_model.layers.5.mlp.gate_proj.weight",
+    "model.language_model.layers.12.mlp.gate_proj.weight",
+    "model.language_model.layers.21.mlp.gate_proj.weight",
+    "model.language_model.layers.5.mlp.up_proj.weight",
+    "model.language_model.layers.12.mlp.up_proj.weight",
+    "model.language_model.layers.21.mlp.up_proj.weight"
+  ],
+  "sample_shape": [
+    512,
+    1536
+  ],
+  "uniform_tiers": [
+    "quinary24",
+    "septenary48"
+  ],
+  "window": "top-left area of each tensor",
+  "granularity": {
+    "512x1536": {
+      "locations": 12,
+      "upgraded_locations": 3,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 2,
+      "weighted_sse": 108.05484879746173,
+      "random_matched_weight_sse": 123.56112444307894,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.5038609576866777
+    },
+    "16x1536": {
+      "locations": 384,
+      "upgraded_locations": 96,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 48,
+      "weighted_sse": 106.27123409265323,
+      "random_matched_weight_sse": 121.59397906639784,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.5397030546148877
+    },
+    "32x1536": {
+      "locations": 192,
+      "upgraded_locations": 48,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 24,
+      "weighted_sse": 106.82559924821398,
+      "random_matched_weight_sse": 121.14806386878091,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.5285629750979024
+    },
+    "64x1536": {
+      "locations": 96,
+      "upgraded_locations": 24,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 12,
+      "weighted_sse": 107.01018027646282,
+      "random_matched_weight_sse": 121.42289895332186,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.5248537821383648
+    },
+    "128x1536": {
+      "locations": 48,
+      "upgraded_locations": 12,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 6,
+      "weighted_sse": 107.29969184547572,
+      "random_matched_weight_sse": 123.37832897004769,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.519035988816509
+    },
+    "256x1536": {
+      "locations": 24,
+      "upgraded_locations": 6,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 3,
+      "weighted_sse": 107.82337779817209,
+      "random_matched_weight_sse": 120.00994520913122,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.5085124140635748
+    },
+    "16x256": {
+      "locations": 2304,
+      "upgraded_locations": 576,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 288,
+      "weighted_sse": 97.73112788746371,
+      "random_matched_weight_sse": 121.38021707519411,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.7113182098153888
+    },
+    "32x128": {
+      "locations": 2304,
+      "upgraded_locations": 576,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 288,
+      "weighted_sse": 97.39604561673494,
+      "random_matched_weight_sse": 122.10856737145494,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.7180517555716593
+    },
+    "32x256": {
+      "locations": 1152,
+      "upgraded_locations": 288,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 144,
+      "weighted_sse": 97.89193123800871,
+      "random_matched_weight_sse": 119.67832814732442,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.7080868340810011
+    },
+    "64x128": {
+      "locations": 1152,
+      "upgraded_locations": 288,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 144,
+      "weighted_sse": 97.46519003443909,
+      "random_matched_weight_sse": 120.40432839381235,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.7166622845638707
+    },
+    "64x256": {
+      "locations": 576,
+      "upgraded_locations": 144,
+      "upgraded_weights": 2359296,
+      "selector_bytes_uncompressed": 72,
+      "weighted_sse": 97.93434078455752,
+      "random_matched_weight_sse": 123.13633883783066,
+      "uniform_lower_sse": 133.12854398635938,
+      "uniform_higher_sse": 83.36542023885613,
+      "fraction_of_uniform_gain": 0.7072346056967064
+    }
+  },
+  "scope": "local diagnostic on already serialized reconstructions"
+}

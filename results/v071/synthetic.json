@@ -1,0 +1,3295 @@
+{
+  "synthetic": {
+    "gaussian": {
+      "i2-g40": {
+        "weighted_nmse": 0.10643795513669949,
+        "weighted_sse": 79.72721323755047,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.08439536392688751,
+        "counts": [
+          166318,
+          336496,
+          335079,
+          165627
+        ],
+        "entropy": 1.9157187906234132,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 4.545030900000711,
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 277871,
+        "payload_bytes": 277585,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.215170599489796,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 7.039199020436704e-05,
+        "nmse": 0.11263292460893924,
+        "mae": 0.006719262662266441,
+        "sqnr_db": 9.483346389175779,
+        "cosine": 0.942001663398794,
+        "sparsity": 0.0
+      },
+      "i2-g20-s4": {
+        "weighted_nmse": 0.09999936935091201,
+        "weighted_sse": 74.90439884551839,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.07380565001336256,
+        "counts": [
+          174197,
+          328617,
+          327128,
+          173578
+        ],
+        "entropy": 1.930950583087308,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.032952399997157045,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 4,
+          "packing": "direct",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "serialized_bytes": 276557,
+        "payload_bytes": 276238,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.2046954719387757,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 6.813512163390686e-05,
+        "nmse": 0.10902175085449756,
+        "mae": 0.0065621199209934524,
+        "sqnr_db": 9.624868476216491,
+        "cosine": 0.9439214930937555,
+        "sparsity": 0.0
+      },
+      "i2-g16": {
+        "weighted_nmse": 0.09132643518410481,
+        "weighted_sse": 68.40794867580014,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.07590552419424057,
+        "counts": [
+          176836,
+          325978,
+          324623,
+          176083
+        ],
+        "entropy": 1.935557267179238,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03240939999886905,
+        "layout": {
+          "family": "mxi2",
+          "group": 16,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 313886,
+        "payload_bytes": 313600,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.502279974489796,
+        "padding_weights": 0,
+        "weights": 1003520,
+        "mse": 6.358118972575643e-05,
+        "nmse": 0.10173508844026839,
+        "mae": 0.0063566077157694925,
+        "sqnr_db": 9.925292330382408,
+        "cosine": 0.9477713257518356,
+        "sparsity": 0.0
+      },
+      "i2-zero-0": {
+        "weighted_nmse": 0.12349958290365913,
+        "weighted_sse": 92.50720354654396,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.08176489919424057,
+        "counts": [
+          77740,
+          233734,
+          382103,
+          309943
+        ],
+        "entropy": 1.8294160268676394,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.028923300000315066,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301636,
+        "payload_bytes": 301350,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.404623724489796,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 8.409418616484383e-05,
+        "nmse": 0.13455755552380078,
+        "mae": 0.007109755738680464,
+        "sqnr_db": 8.710919112025806,
+        "cosine": 0.9302948200002914,
+        "sparsity": 0.38076271524234695
+      },
+      "i2-learned-family-asymmetric": {
+        "weighted_nmse": 0.0926607374288691,
+        "weighted_sse": 69.40740605409192,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.07490216940641403,
+        "counts": [
+          180584,
+          319842,
+          321573,
+          181521
+        ],
+        "entropy": 1.9433689044805846,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03141640000103507,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301640,
+        "payload_bytes": 301350,
+        "codebook_bytes": 8,
+        "actual_bpw": 2.404655612244898,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 6.43022005298147e-05,
+        "nmse": 0.10288876452329933,
+        "mae": 0.006390633906152121,
+        "sqnr_db": 9.876320477054438,
+        "cosine": 0.9471640195149796,
+        "sparsity": 0.0
+      },
+      "q5-g80": {
+        "weighted_nmse": 0.07739566608398948,
+        "weighted_sse": 57.97312401967499,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.08190404623746872,
+        "counts": [
+          123672,
+          255909,
+          245806,
+          254672,
+          123461
+        ],
+        "entropy": 2.246038340059305,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03991019999739365,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 318803,
+        "payload_bytes": 318500,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5414779974489794,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 5.104958125469507e-05,
+        "nmse": 0.08168349296680737,
+        "mae": 0.005639354104485715,
+        "sqnr_db": 10.878656991315426,
+        "cosine": 0.9582887853525565,
+        "sparsity": 0.24494379783163264
+      },
+      "q5-g40": {
+        "weighted_nmse": 0.07047969428730387,
+        "weighted_sse": 52.79272425089814,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.07638036459684372,
+        "counts": [
+          127881,
+          252331,
+          244584,
+          251142,
+          127582
+        ],
+        "entropy": 2.2543861016730453,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03765180000118562,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 328358,
+        "payload_bytes": 328055,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.6176498724489794,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 4.7907439481835934e-05,
+        "nmse": 0.07665580989682243,
+        "mae": 0.005479405783235226,
+        "sqnr_db": 11.154549235166044,
+        "cosine": 0.9609099532045339,
+        "sparsity": 0.24372608418367347
+      },
+      "q5-6x14-g36-s8": {
+        "weighted_nmse": 0.06898085922655907,
+        "weighted_sse": 51.6700237786611,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.07085668295621872,
+        "counts": [
+          129416,
+          250994,
+          244149,
+          250211,
+          128750
+        ],
+        "entropy": 2.256976250570955,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04897049999999581,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 36,
+          "scale_bits": 8,
+          "packing": "6x14",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 321498,
+        "payload_bytes": 321195,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5629623724489794,
+        "padding_weights": 1960,
+        "weights": 1003520,
+        "mse": 4.7098527236095855e-05,
+        "nmse": 0.07536148433896887,
+        "mae": 0.005437780981612774,
+        "sqnr_db": 11.228505561563294,
+        "cosine": 0.9615833748632413,
+        "sparsity": 0.2432926100127551
+      },
+      "mx6-dense-g60": {
+        "weighted_nmse": 0.05057123788757039,
+        "weighted_sse": 37.88032062031815,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.06507360190153122,
+        "counts": [
+          79865,
+          182432,
+          240517,
+          239649,
+          181175,
+          79882
+        ],
+        "entropy": 2.4615582010114445,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04893609999999171,
+        "layout": {
+          "family": "mx6",
+          "group": 60,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 346837,
+        "payload_bytes": 346553,
+        "codebook_bytes": 6,
+        "actual_bpw": 2.7649633290816324,
+        "padding_weights": 10780,
+        "weights": 1003520,
+        "mse": 3.367136219006738e-05,
+        "nmse": 0.0538769253152735,
+        "mae": 0.004688835884130558,
+        "sqnr_db": 12.68597196852393,
+        "cosine": 0.972688903402798,
+        "sparsity": 0.0
+      },
+      "mx7-g80-a2b4": {
+        "weighted_nmse": 0.039957432430001306,
+        "weighted_sse": 29.930063309467982,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.06486411392688751,
+        "counts": [
+          66044,
+          152170,
+          180181,
+          208152,
+          179799,
+          151332,
+          65842
+        ],
+        "entropy": 2.700424468464278,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.0622722000007343,
+        "layout": {
+          "family": "mx7",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 382486,
+        "payload_bytes": 382200,
+        "codebook_bytes": 7,
+        "actual_bpw": 3.049154974489796,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 2.6661572897106132e-05,
+        "nmse": 0.04266069081662635,
+        "mae": 0.004101226555049563,
+        "sqnr_db": 13.699721161763303,
+        "cosine": 0.978438089965861,
+        "sparsity": 0.207421875
+      },
+      "int3-g40": {
+        "weighted_nmse": 0.03201612711542883,
+        "weighted_sse": 23.981638789415282,
+        "weighted_energy": 749.0487123240567,
+        "max_error": 0.06681723892688751,
+        "counts": [
+          27442,
+          51882,
+          115298,
+          193107,
+          229419,
+          192777,
+          114469,
+          79126
+        ],
+        "entropy": 2.7692798644272476,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.06177709999974468,
+        "layout": {
+          "family": "int3",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 404050,
+        "payload_bytes": 403760,
+        "codebook_bytes": 8,
+        "actual_bpw": 3.221061862244898,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 2.1851483205466777e-05,
+        "nmse": 0.03496415505982031,
+        "mae": 0.0037396950981063905,
+        "sqnr_db": 14.563769624127714,
+        "cosine": 0.9823650373741294,
+        "sparsity": 0.22861427774234694
+      }
+    },
+    "laplace": {
+      "i2-g40": {
+        "weighted_nmse": 0.17266106580892884,
+        "weighted_sse": 129.91309621655506,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.18372146785259247,
+        "counts": [
+          118910,
+          384025,
+          382119,
+          118466
+        ],
+        "entropy": 1.789240605670188,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.031078899999556597,
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 277871,
+        "payload_bytes": 277585,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.215170599489796,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 0.00011524892620137123,
+        "nmse": 0.18400803545852168,
+        "mae": 0.008001457443477607,
+        "sqnr_db": 7.351632113431958,
+        "cosine": 0.9033227770997397,
+        "sparsity": 0.0
+      },
+      "i2-g20-s4": {
+        "weighted_nmse": 0.15632816824505802,
+        "weighted_sse": 117.62394878908356,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.16599287883926728,
+        "counts": [
+          130358,
+          372577,
+          370264,
+          130321
+        ],
+        "entropy": 1.8263858052200006,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03527430000031018,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 4,
+          "packing": "direct",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "serialized_bytes": 276556,
+        "payload_bytes": 276238,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.2046875,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.00010822791206248364,
+        "nmse": 0.17279818681866652,
+        "mae": 0.007732655573993267,
+        "sqnr_db": 7.62460818910246,
+        "cosine": 0.9095097996528186,
+        "sparsity": 0.0
+      },
+      "i2-g16": {
+        "weighted_nmse": 0.14343610174454052,
+        "weighted_sse": 107.92374065087255,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.15735428035259247,
+        "counts": [
+          134797,
+          368138,
+          366147,
+          134438
+        ],
+        "entropy": 1.83899684637278,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03094760000021779,
+        "layout": {
+          "family": "mxi2",
+          "group": 16,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 313886,
+        "payload_bytes": 313600,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.502279974489796,
+        "padding_weights": 0,
+        "weights": 1003520,
+        "mse": 0.00010110260166846576,
+        "nmse": 0.1614218173300299,
+        "mae": 0.007510885249753009,
+        "sqnr_db": 7.9203776759600775,
+        "cosine": 0.9157436263905555,
+        "sparsity": 0.0
+      },
+      "i2-zero-0": {
+        "weighted_nmse": 0.15109908704351904,
+        "weighted_sse": 113.68949995386396,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.14758338034152985,
+        "counts": [
+          61515,
+          173888,
+          533814,
+          234303
+        ],
+        "entropy": 1.6595115988143778,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.029303699997399235,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301636,
+        "payload_bytes": 301350,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.404623724489796,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.00010589265971841454,
+        "nmse": 0.16906969050815643,
+        "mae": 0.007504459125669269,
+        "sqnr_db": 7.719342423424608,
+        "cosine": 0.9115779148895562,
+        "sparsity": 0.5319415656887755
+      },
+      "i2-learned-family-asymmetric": {
+        "weighted_nmse": 0.11791422117208777,
+        "weighted_sse": 88.72064752213188,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.1242891401052475,
+        "counts": [
+          133812,
+          358525,
+          374065,
+          137118
+        ],
+        "entropy": 1.841169496677845,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.028281700000661658,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301640,
+        "payload_bytes": 301350,
+        "codebook_bytes": 8,
+        "actual_bpw": 2.404655612244898,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 8.414970405315266e-05,
+        "nmse": 0.13435458565732292,
+        "mae": 0.006892266315158025,
+        "sqnr_db": 8.71747506069782,
+        "cosine": 0.9304195230547088,
+        "sparsity": 0.0
+      },
+      "q5-g80": {
+        "weighted_nmse": 0.09989849139407174,
+        "weighted_sse": 75.16530877162928,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.14464370906352997,
+        "counts": [
+          66150,
+          220253,
+          432637,
+          218187,
+          66293
+        ],
+        "entropy": 1.9997064020127562,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.042463000001589535,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 318803,
+        "payload_bytes": 318500,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5414779974489794,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 6.745429759995352e-05,
+        "nmse": 0.10769846794853905,
+        "mae": 0.006190381396097809,
+        "sqnr_db": 9.67790474661424,
+        "cosine": 0.9446200766511927,
+        "sparsity": 0.43111945950255104
+      },
+      "q5-g40": {
+        "weighted_nmse": 0.0864233867717213,
+        "weighted_sse": 65.02641292310713,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.12206639349460602,
+        "counts": [
+          75350,
+          218108,
+          418034,
+          216537,
+          75491
+        ],
+        "entropy": 2.043503906857742,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03578179999749409,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 328358,
+        "payload_bytes": 328055,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.6176498724489794,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 5.9893293149369157e-05,
+        "nmse": 0.09562646328088416,
+        "mae": 0.005893792649768918,
+        "sqnr_db": 10.194219061917769,
+        "cosine": 0.9509964710763881,
+        "sparsity": 0.4165676817602041
+      },
+      "q5-6x14-g36-s8": {
+        "weighted_nmse": 0.08412962863244602,
+        "weighted_sse": 63.30055063649911,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.12206639349460602,
+        "counts": [
+          77204,
+          217375,
+          415677,
+          216277,
+          76987
+        ],
+        "entropy": 2.050755136644263,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04468099999940023,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 36,
+          "scale_bits": 8,
+          "packing": "6x14",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 321498,
+        "payload_bytes": 321195,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5629623724489794,
+        "padding_weights": 1960,
+        "weights": 1003520,
+        "mse": 5.8488497354244845e-05,
+        "nmse": 0.09338354681301565,
+        "mae": 0.005837973513683742,
+        "sqnr_db": 10.297296350949932,
+        "cosine": 0.952175629892124,
+        "sparsity": 0.41421894929846936
+      },
+      "mx6-dense-g60": {
+        "weighted_nmse": 0.07831682223378751,
+        "weighted_sse": 58.92689712394169,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.12512771785259247,
+        "counts": [
+          52115,
+          123947,
+          326873,
+          325378,
+          123328,
+          51879
+        ],
+        "entropy": 2.2408733942710195,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04638349999731872,
+        "layout": {
+          "family": "mx6",
+          "group": 60,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 346837,
+        "payload_bytes": 346553,
+        "codebook_bytes": 6,
+        "actual_bpw": 2.7649633290816324,
+        "padding_weights": 10780,
+        "weights": 1003520,
+        "mse": 5.318095450360143e-05,
+        "nmse": 0.08490945021837688,
+        "mae": 0.0055790997537340835,
+        "sqnr_db": 10.710439711306902,
+        "cosine": 0.9566068235056762,
+        "sparsity": 0.0
+      },
+      "mx7-g80-a2b4": {
+        "weighted_nmse": 0.054934935966385864,
+        "weighted_sse": 41.3339717811606,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.1130322813987732,
+        "counts": [
+          37401,
+          91102,
+          186772,
+          374990,
+          185105,
+          90782,
+          37368
+        ],
+        "entropy": 2.4134402761826936,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.05166729999837116,
+        "layout": {
+          "family": "mx7",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 382486,
+        "payload_bytes": 382200,
+        "codebook_bytes": 7,
+        "actual_bpw": 3.049154974489796,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 3.7328795853415016e-05,
+        "nmse": 0.059599673657847775,
+        "mae": 0.004684411322857208,
+        "sqnr_db": 12.247561182628498,
+        "cosine": 0.9697485581238852,
+        "sparsity": 0.37367466517857145
+      },
+      "int3-g40": {
+        "weighted_nmse": 0.04938752330895119,
+        "weighted_sse": 37.16000499286467,
+        "weighted_energy": 752.4168555771585,
+        "max_error": 0.10766209661960602,
+        "counts": [
+          22847,
+          28548,
+          70817,
+          186178,
+          388183,
+          185211,
+          70203,
+          51533
+        ],
+        "entropy": 2.4595189574712037,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.055051499999535736,
+        "layout": {
+          "family": "int3",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 404050,
+        "payload_bytes": 403760,
+        "codebook_bytes": 8,
+        "actual_bpw": 3.221061862244898,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 3.423797240808529e-05,
+        "nmse": 0.054664822038228124,
+        "mae": 0.004478902409672529,
+        "sqnr_db": 12.62292061406142,
+        "cosine": 0.9722969743656005,
+        "sparsity": 0.3868213887117347
+      }
+    },
+    "uniform": {
+      "i2-g40": {
+        "weighted_nmse": 0.0594404239735089,
+        "weighted_sse": 43.941764515442195,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.01979542151093483,
+        "counts": [
+          252867,
+          248947,
+          248391,
+          253315
+        ],
+        "entropy": 1.9999432414136333,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.029790399999910733,
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 277871,
+        "payload_bytes": 277585,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.215170599489796,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 3.83765402385072e-05,
+        "nmse": 0.06138126759070685,
+        "mae": 0.0053063073910135,
+        "sqnr_db": 12.119641471527306,
+        "cosine": 0.9688233779062166,
+        "sparsity": 0.0
+      },
+      "i2-g20-s4": {
+        "weighted_nmse": 0.05969502695858573,
+        "weighted_sse": 44.12998161867418,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.02401633522652827,
+        "counts": [
+          255539,
+          246275,
+          245778,
+          255928
+        ],
+        "entropy": 1.9997294352806647,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.028804400000808528,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 4,
+          "packing": "direct",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "serialized_bytes": 276557,
+        "payload_bytes": 276238,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.2046954719387757,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 3.8934898378248804e-05,
+        "nmse": 0.06227433221232011,
+        "mae": 0.00530502147798498,
+        "sqnr_db": 12.056909208458022,
+        "cosine": 0.9683648158402016,
+        "sparsity": 0.0
+      },
+      "i2-g16": {
+        "weighted_nmse": 0.054634004384156935,
+        "weighted_sse": 40.38858397534645,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.02359328418970108,
+        "counts": [
+          256756,
+          245058,
+          244377,
+          257329
+        ],
+        "entropy": 1.9995635785068435,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.02936520000002929,
+        "layout": {
+          "family": "mxi2",
+          "group": 16,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 313886,
+        "payload_bytes": 313600,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.502279974489796,
+        "padding_weights": 0,
+        "weights": 1003520,
+        "mse": 3.6692012085171216e-05,
+        "nmse": 0.05868695297293823,
+        "mae": 0.005121942601741402,
+        "sqnr_db": 12.314584384740154,
+        "cosine": 0.9702130834084977,
+        "sparsity": 0.0
+      },
+      "i2-zero-0": {
+        "weighted_nmse": 0.08759872910561738,
+        "weighted_sse": 64.7579958031013,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.030313383787870407,
+        "counts": [
+          92961,
+          271278,
+          274643,
+          364638
+        ],
+        "entropy": 1.8704430746262963,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.028011800000967924,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301636,
+        "payload_bytes": 301350,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.404623724489796,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 5.9417226964333324e-05,
+        "nmse": 0.09503474479796863,
+        "mae": 0.006342081172018943,
+        "sqnr_db": 10.221175871813312,
+        "cosine": 0.9513004794339703,
+        "sparsity": 0.2736796476403061
+      },
+      "i2-learned-family-asymmetric": {
+        "weighted_nmse": 0.05578832656000953,
+        "weighted_sse": 41.241925015593296,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.023929964751005173,
+        "counts": [
+          259115,
+          244911,
+          242932,
+          256562
+        ],
+        "entropy": 1.9994301356329909,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03100809999887133,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301640,
+        "payload_bytes": 301350,
+        "codebook_bytes": 8,
+        "actual_bpw": 2.404655612244898,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 3.709142064970641e-05,
+        "nmse": 0.05932578606798506,
+        "mae": 0.00517275876083238,
+        "sqnr_db": 12.267564986609543,
+        "cosine": 0.969884158681936,
+        "sparsity": 0.0
+      },
+      "q5-g80": {
+        "weighted_nmse": 0.046515596113846695,
+        "weighted_sse": 34.38699178257912,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.018151354044675827,
+        "counts": [
+          236836,
+          195627,
+          138418,
+          195199,
+          237440
+        ],
+        "entropy": 2.2971372487367434,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03584659999978612,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 318803,
+        "payload_bytes": 318500,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5414779974489794,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 2.9704782281505262e-05,
+        "nmse": 0.047511244594040734,
+        "mae": 0.004575189692186716,
+        "sqnr_db": 13.232035927497197,
+        "cosine": 0.9759553112852225,
+        "sparsity": 0.13793247767857142
+      },
+      "q5-g40": {
+        "weighted_nmse": 0.0448524895522709,
+        "weighted_sse": 33.15752819521608,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.020375903695821762,
+        "counts": [
+          237845,
+          194659,
+          138391,
+          194248,
+          238377
+        ],
+        "entropy": 2.2965700760743335,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03255410000201664,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 328358,
+        "payload_bytes": 328055,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.6176498724489794,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 2.9211127547773133e-05,
+        "nmse": 0.04672166968394431,
+        "mae": 0.004516823002495017,
+        "sqnr_db": 13.304816453141848,
+        "cosine": 0.9763597664644393,
+        "sparsity": 0.1379055723852041
+      },
+      "q5-6x14-g36-s8": {
+        "weighted_nmse": 0.044485688274005106,
+        "weighted_sse": 32.886367690023484,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.018873076885938644,
+        "counts": [
+          238161,
+          194513,
+          138148,
+          193894,
+          238804
+        ],
+        "entropy": 2.296232715691386,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04604720000133966,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 36,
+          "scale_bits": 8,
+          "packing": "6x14",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 321498,
+        "payload_bytes": 321195,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5629623724489794,
+        "padding_weights": 1960,
+        "weights": 1003520,
+        "mse": 2.908674947337274e-05,
+        "nmse": 0.04652273346354144,
+        "mae": 0.004504109892524521,
+        "sqnr_db": 13.323347760317937,
+        "cosine": 0.976461605878973,
+        "sparsity": 0.13766342474489796
+      },
+      "mx6-dense-g60": {
+        "weighted_nmse": 0.030188479942245005,
+        "weighted_sse": 22.31705273994148,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.014001261442899704,
+        "counts": [
+          190781,
+          172474,
+          138559,
+          138284,
+          172337,
+          191085
+        ],
+        "entropy": 2.5725337163238766,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04452300000048126,
+        "layout": {
+          "family": "mx6",
+          "group": 60,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 346837,
+        "payload_bytes": 346553,
+        "codebook_bytes": 6,
+        "actual_bpw": 2.7649633290816324,
+        "padding_weights": 10780,
+        "weights": 1003520,
+        "mse": 1.9263741715226366e-05,
+        "nmse": 0.030811346663139606,
+        "mae": 0.0037148004490236333,
+        "sqnr_db": 15.112893196775603,
+        "cosine": 0.9844738255719274,
+        "sparsity": 0.0
+      },
+      "mx7-g80-a2b4": {
+        "weighted_nmse": 0.026425817733508945,
+        "weighted_sse": 19.535477413340168,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.015058085322380066,
+        "counts": [
+          186860,
+          156877,
+          105457,
+          105038,
+          105308,
+          156766,
+          187214
+        ],
+        "entropy": 2.7640859969685705,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04845009999917238,
+        "layout": {
+          "family": "mx7",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 382486,
+        "payload_bytes": 382200,
+        "codebook_bytes": 7,
+        "actual_bpw": 3.049154974489796,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 1.6960114805878678e-05,
+        "nmse": 0.027126815987027677,
+        "mae": 0.003388976103039409,
+        "sqnr_db": 15.666011786089944,
+        "cosine": 0.9863433569766779,
+        "sparsity": 0.1046695631377551
+      },
+      "int3-g40": {
+        "weighted_nmse": 0.017837524490948452,
+        "weighted_sse": 13.186519346985397,
+        "weighted_energy": 739.2572525227265,
+        "max_error": 0.01686573401093483,
+        "counts": [
+          36108,
+          127822,
+          135167,
+          135349,
+          134608,
+          135223,
+          135148,
+          164095
+        ],
+        "entropy": 2.9257789604922073,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04896999999982654,
+        "layout": {
+          "family": "int3",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 404050,
+        "payload_bytes": 403760,
+        "codebook_bytes": 8,
+        "actual_bpw": 3.221061862244898,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 1.17891973611258e-05,
+        "nmse": 0.0188562041655026,
+        "mae": 0.002889067472940904,
+        "sqnr_db": 17.24545728135878,
+        "cosine": 0.990528306428125,
+        "sparsity": 0.1341358418367347
+      }
+    },
+    "student-t": {
+      "i2-g40": {
+        "weighted_nmse": 0.2637533070426458,
+        "weighted_sse": 191.21872713622395,
+        "weighted_energy": 724.990822978785,
+        "max_error": 1.16417396068573,
+        "counts": [
+          103599,
+          398417,
+          398298,
+          103206
+        ],
+        "entropy": 1.7339213525793893,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.02833249999821419,
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 277871,
+        "payload_bytes": 277585,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.215170599489796,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 0.0001777230624058362,
+        "nmse": 0.28978202220489596,
+        "mae": 0.00792128207737354,
+        "sqnr_db": 5.379285612368083,
+        "cosine": 0.8427490415059552,
+        "sparsity": 0.0
+      },
+      "i2-g20-s4": {
+        "weighted_nmse": 0.22890965175146297,
+        "weighted_sse": 165.9573968110802,
+        "weighted_energy": 724.990822978785,
+        "max_error": 1.1384865574866896,
+        "counts": [
+          120495,
+          381521,
+          381202,
+          120302
+        ],
+        "entropy": 1.7949608524088076,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0009955201592832255
+        ],
+        "seconds": 0.027355700000043726,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 4,
+          "packing": "direct",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "serialized_bytes": 276557,
+        "payload_bytes": 276238,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.2046954719387757,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.0001585803790017703,
+        "nmse": 0.2585693847893247,
+        "mae": 0.007549685972300214,
+        "sqnr_db": 5.874228978785445,
+        "cosine": 0.861080902758738,
+        "sparsity": 0.0
+      },
+      "i2-g16": {
+        "weighted_nmse": 0.20713510496671872,
+        "weighted_sse": 150.17105021761841,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.94151771068573,
+        "counts": [
+          127098,
+          374918,
+          374628,
+          126876
+        ],
+        "entropy": 1.8161281061384842,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.029281899998750305,
+        "layout": {
+          "family": "mxi2",
+          "group": 16,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 313886,
+        "payload_bytes": 313600,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.502279974489796,
+        "padding_weights": 0,
+        "weights": 1003520,
+        "mse": 0.0001464425874844788,
+        "nmse": 0.23877840367877942,
+        "mae": 0.007309949922172842,
+        "sqnr_db": 6.220049555463206,
+        "cosine": 0.8724847295841195,
+        "sparsity": 0.0
+      },
+      "i2-zero-0": {
+        "weighted_nmse": 0.15005028240697146,
+        "weighted_sse": 108.78507773042935,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.22255367040634155,
+        "counts": [
+          58628,
+          173872,
+          538915,
+          232105
+        ],
+        "entropy": 1.6477669124448309,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.025652600001194514,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301636,
+        "payload_bytes": 301350,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.404623724489796,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.00010396319960420759,
+        "nmse": 0.16951466966849427,
+        "mae": 0.007148197380243151,
+        "sqnr_db": 7.707927123257861,
+        "cosine": 0.9113540609863976,
+        "sparsity": 0.5370246731505102
+      },
+      "i2-learned-family-asymmetric": {
+        "weighted_nmse": 0.12685595968116817,
+        "weighted_sse": 91.96940660901367,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.4511011242866516,
+        "counts": [
+          145297,
+          371021,
+          352831,
+          134371
+        ],
+        "entropy": 1.853020093715733,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.02751219999845489,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301640,
+        "payload_bytes": 301350,
+        "codebook_bytes": 8,
+        "actual_bpw": 2.404655612244898,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 8.849368441874747e-05,
+        "nmse": 0.14429122746415396,
+        "mae": 0.006573438535968281,
+        "sqnr_db": 8.407600720923883,
+        "cosine": 0.9251033592489858,
+        "sparsity": 0.0
+      },
+      "q5-g80": {
+        "weighted_nmse": 0.12836044850888026,
+        "weighted_sse": 93.06014720237906,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.2735685408115387,
+        "counts": [
+          48678,
+          209659,
+          487174,
+          209033,
+          48976
+        ],
+        "entropy": 1.8739118183164978,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.0304465999979584,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 318803,
+        "payload_bytes": 318500,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5414779974489794,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 8.704530308744736e-05,
+        "nmse": 0.14192960446809316,
+        "mae": 0.006551979496265965,
+        "sqnr_db": 8.479270075295522,
+        "cosine": 0.92634123629135,
+        "sparsity": 0.485465162627551
+      },
+      "q5-g40": {
+        "weighted_nmse": 0.09998056200154457,
+        "weighted_sse": 72.48498992738124,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.23183101415634155,
+        "counts": [
+          62966,
+          215067,
+          448275,
+          213950,
+          63262
+        ],
+        "entropy": 1.9729704871235214,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.030731799997738563,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 328358,
+        "payload_bytes": 328055,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.6176498724489794,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 6.843741537606045e-05,
+        "nmse": 0.11158896517810614,
+        "mae": 0.005976042001704646,
+        "sqnr_db": 9.523787498357457,
+        "cosine": 0.9425915905364356,
+        "sparsity": 0.4467026068239796
+      },
+      "q5-6x14-g36-s8": {
+        "weighted_nmse": 0.09599955511317786,
+        "weighted_sse": 69.59879646710004,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.20195290446281433,
+        "counts": [
+          65509,
+          215420,
+          442312,
+          214412,
+          65867
+        ],
+        "entropy": 1.9881362593237135,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04248440000083065,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 36,
+          "scale_bits": 8,
+          "packing": "6x14",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 321498,
+        "payload_bytes": 321195,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5629623724489794,
+        "padding_weights": 1960,
+        "weights": 1003520,
+        "mse": 6.56717362743997e-05,
+        "nmse": 0.10707945430202777,
+        "mae": 0.005877437686279188,
+        "sqnr_db": 9.702938507296139,
+        "cosine": 0.9449823991018006,
+        "sparsity": 0.44076052295918366
+      },
+      "mx6-dense-g60": {
+        "weighted_nmse": 0.13852977822688373,
+        "weighted_sse": 100.432817923777,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.98839271068573,
+        "counts": [
+          39304,
+          108192,
+          354520,
+          354136,
+          107781,
+          39587
+        ],
+        "entropy": 2.119823718207668,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04424040000230889,
+        "layout": {
+          "family": "mx6",
+          "group": 60,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 346837,
+        "payload_bytes": 346553,
+        "codebook_bytes": 6,
+        "actual_bpw": 2.7649633290816324,
+        "padding_weights": 10780,
+        "weights": 1003520,
+        "mse": 9.634787432333336e-05,
+        "nmse": 0.15709768602120297,
+        "mae": 0.006013352421633536,
+        "sqnr_db": 8.038302118767929,
+        "cosine": 0.9181126529277591,
+        "sparsity": 0.0
+      },
+      "mx7-g80-a2b4": {
+        "weighted_nmse": 0.07911266115007017,
+        "weighted_sse": 57.35595331523112,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.21923765540122986,
+        "counts": [
+          27420,
+          71367,
+          191323,
+          423466,
+          191218,
+          71014,
+          27712
+        ],
+        "entropy": 2.2633622193594833,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.049706600002537016,
+        "layout": {
+          "family": "mx7",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 382486,
+        "payload_bytes": 382200,
+        "codebook_bytes": 7,
+        "actual_bpw": 3.049154974489796,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 5.355636168757674e-05,
+        "nmse": 0.08732502457291191,
+        "mae": 0.00515852406996209,
+        "sqnr_db": 10.588612834815718,
+        "cosine": 0.9553705090632709,
+        "sparsity": 0.4219806281887755
+      },
+      "int3-g40": {
+        "weighted_nmse": 0.06704880571216147,
+        "weighted_sse": 48.60976883300461,
+        "weighted_energy": 724.990822978785,
+        "max_error": 0.2188962996006012,
+        "counts": [
+          20937,
+          22344,
+          61905,
+          191069,
+          411540,
+          190931,
+          61209,
+          43585
+        ],
+        "entropy": 2.3677192439853036,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.0498803999980737,
+        "layout": {
+          "family": "int3",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 404050,
+        "payload_bytes": 403760,
+        "codebook_bytes": 8,
+        "actual_bpw": 3.221061862244898,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 4.592304616977727e-05,
+        "nmse": 0.07487870738181616,
+        "mae": 0.004772209104212547,
+        "sqnr_db": 11.256416613558205,
+        "cosine": 0.9618746061001762,
+        "sparsity": 0.4100964604591837
+      }
+    },
+    "heterogeneous": {
+      "i2-g40": {
+        "weighted_nmse": 0.23248638978717034,
+        "weighted_sse": 749.5239454911623,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.33426037430763245,
+        "counts": [
+          99215,
+          403115,
+          402725,
+          98465
+        ],
+        "entropy": 1.7158580337266032,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.02845299999898998,
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 277871,
+        "payload_bytes": 277585,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.215170599489796,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 0.0006624882697202881,
+        "nmse": 0.24802076209835813,
+        "mae": 0.018666053901992403,
+        "sqnr_db": 6.05511962370021,
+        "cosine": 0.8671677548452711,
+        "sparsity": 0.0
+      },
+      "i2-g20-s4": {
+        "weighted_nmse": 0.19577913786732273,
+        "weighted_sse": 631.1816876399007,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.33270929375945646,
+        "counts": [
+          115530,
+          386800,
+          386502,
+          114688
+        ],
+        "entropy": 1.7769799167059939,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.02937460000248393,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 4,
+          "packing": "direct",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "serialized_bytes": 276557,
+        "payload_bytes": 276238,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.2046954719387757,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.0005771911500474108,
+        "nmse": 0.21608743196559363,
+        "mae": 0.016932650672438612,
+        "sqnr_db": 6.6537049173183584,
+        "cosine": 0.8853894833324897,
+        "sparsity": 0.0
+      },
+      "i2-g16": {
+        "weighted_nmse": 0.17507516821079294,
+        "weighted_sse": 564.4331737226019,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.32254162430763245,
+        "counts": [
+          123093,
+          379237,
+          378650,
+          122540
+        ],
+        "entropy": 1.8028841051347377,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.02758949999770266,
+        "layout": {
+          "family": "mxi2",
+          "group": 16,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 313886,
+        "payload_bytes": 313600,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.502279974489796,
+        "padding_weights": 0,
+        "weights": 1003520,
+        "mse": 0.0005250164689708624,
+        "nmse": 0.19655440058330526,
+        "mae": 0.016026749520606,
+        "sqnr_db": 7.065172284775604,
+        "cosine": 0.896355657216897,
+        "sparsity": 0.0
+      },
+      "i2-zero-0": {
+        "weighted_nmse": 0.1362320661576191,
+        "weighted_sse": 439.2050468947777,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.3064112365245819,
+        "counts": [
+          53768,
+          130210,
+          636382,
+          183160
+        ],
+        "entropy": 1.4730764304133883,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.030242500000895234,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301636,
+        "payload_bytes": 301350,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.404623724489796,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.0004102820209904799,
+        "nmse": 0.15360039441042064,
+        "mae": 0.01337669555583411,
+        "sqnr_db": 8.136076691349144,
+        "cosine": 0.9200397420077948,
+        "sparsity": 0.6341497927295918
+      },
+      "i2-learned-family-asymmetric": {
+        "weighted_nmse": 0.11868644166318985,
+        "weighted_sse": 382.6388723793149,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.29519787430763245,
+        "counts": [
+          114242,
+          335569,
+          432206,
+          121503
+        ],
+        "entropy": 1.777559368513129,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.02689280000049621,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301640,
+        "payload_bytes": 301350,
+        "codebook_bytes": 8,
+        "actual_bpw": 2.404655612244898,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.0003623782883212813,
+        "nmse": 0.13566631040167731,
+        "mae": 0.013027352973503478,
+        "sqnr_db": 8.67527985967087,
+        "cosine": 0.9297155849942846,
+        "sparsity": 0.0
+      },
+      "q5-g80": {
+        "weighted_nmse": 0.09880235183378347,
+        "weighted_sse": 318.5336080880122,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.2812037169933319,
+        "counts": [
+          46003,
+          141573,
+          628943,
+          140940,
+          46061
+        ],
+        "entropy": 1.626705447508427,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.031635800001822645,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 318803,
+        "payload_bytes": 318500,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5414779974489794,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 0.00028729039742964003,
+        "nmse": 0.10755508674006249,
+        "mae": 0.01216267995983234,
+        "sqnr_db": 9.683690451472831,
+        "cosine": 0.9447006785145798,
+        "sparsity": 0.6267368861607143
+      },
+      "q5-g40": {
+        "weighted_nmse": 0.08264750639035315,
+        "weighted_sse": 266.4512323986461,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.2812037169933319,
+        "counts": [
+          56825,
+          149833,
+          590536,
+          149766,
+          56560
+        ],
+        "entropy": 1.7377832523088053,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03348599999662838,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 328358,
+        "payload_bytes": 328055,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.6176498724489794,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 0.0002452595538348861,
+        "nmse": 0.09181968079180451,
+        "mae": 0.01124490588518007,
+        "sqnr_db": 10.37064221378306,
+        "cosine": 0.9529992224416856,
+        "sparsity": 0.5884646045918367
+      },
+      "q5-6x14-g36-s8": {
+        "weighted_nmse": 0.07988094121377355,
+        "weighted_sse": 257.53197115283,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.2314905822277069,
+        "counts": [
+          59339,
+          152640,
+          580360,
+          152141,
+          59040
+        ],
+        "entropy": 1.764479539750623,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04270430000178749,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 36,
+          "scale_bits": 8,
+          "packing": "6x14",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 321498,
+        "payload_bytes": 321195,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5629623724489794,
+        "padding_weights": 1960,
+        "weights": 1003520,
+        "mse": 0.00023782751033243606,
+        "nmse": 0.08903729025347229,
+        "mae": 0.011051456191165782,
+        "sqnr_db": 10.504280657204264,
+        "cosine": 0.9544605405151154,
+        "sparsity": 0.5783242984693877
+      },
+      "mx6-dense-g60": {
+        "weighted_nmse": 0.1049795650191574,
+        "weighted_sse": 338.44861990044564,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.28152599930763245,
+        "counts": [
+          46567,
+          80569,
+          375194,
+          374495,
+          80341,
+          46354
+        ],
+        "entropy": 2.0555938119442088,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04445859999759705,
+        "layout": {
+          "family": "mx6",
+          "group": 60,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 346837,
+        "payload_bytes": 346553,
+        "codebook_bytes": 6,
+        "actual_bpw": 2.7649633290816324,
+        "padding_weights": 10780,
+        "weights": 1003520,
+        "mse": 0.00030467511181037223,
+        "nmse": 0.1140635342200337,
+        "mae": 0.013159093041978966,
+        "sqnr_db": 9.428531760747852,
+        "cosine": 0.9412492090755104,
+        "sparsity": 0.0
+      },
+      "mx7-g80-a2b4": {
+        "weighted_nmse": 0.05692177213897729,
+        "weighted_sse": 183.5128124145768,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.2321924865245819,
+        "counts": [
+          29404,
+          56280,
+          129559,
+          573991,
+          128784,
+          56210,
+          29292
+        ],
+        "entropy": 1.986467079925055,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04868309999801568,
+        "layout": {
+          "family": "mx7",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 382486,
+        "payload_bytes": 382200,
+        "codebook_bytes": 7,
+        "actual_bpw": 3.049154974489796,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 0.00016585931309844078,
+        "nmse": 0.06209400998625063,
+        "mae": 0.00959974337453426,
+        "sqnr_db": 12.069502928248646,
+        "cosine": 0.968465047297938,
+        "sparsity": 0.5719776387117347
+      },
+      "int3-g40": {
+        "weighted_nmse": 0.04941800222349327,
+        "weighted_sse": 159.32105117530514,
+        "weighted_energy": 3223.9476305572725,
+        "max_error": 0.2693018615245819,
+        "counts": [
+          20420,
+          20954,
+          47067,
+          132519,
+          562353,
+          132292,
+          46671,
+          41244
+        ],
+        "entropy": 2.072313940505833,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.05387719999998808,
+        "layout": {
+          "family": "int3",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 404050,
+        "payload_bytes": 403760,
+        "codebook_bytes": 8,
+        "actual_bpw": 3.221061862244898,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 0.0001459902228118205,
+        "nmse": 0.05465546784093945,
+        "mae": 0.008952645275815926,
+        "sqnr_db": 12.623663838631993,
+        "cosine": 0.9723132883618414,
+        "sparsity": 0.5603804607780613
+      }
+    },
+    "outliers": {
+      "i2-g40": {
+        "weighted_nmse": 0.4651335309870347,
+        "weighted_sse": 1283.63808317444,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 1.4804327487945557,
+        "counts": [
+          129684,
+          371332,
+          372049,
+          130455
+        ],
+        "entropy": 1.8255748004610988,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.028950199997780146,
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 277871,
+        "payload_bytes": 277585,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.215170599489796,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 0.0011536894257926666,
+        "nmse": 0.5167873255775955,
+        "mae": 0.013543547556646083,
+        "sqnr_db": 2.8668814613373517,
+        "cosine": 0.695510876859327,
+        "sparsity": 0.0
+      },
+      "i2-g20-s4": {
+        "weighted_nmse": 0.38523530752722485,
+        "weighted_sse": 1063.1413965705835,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 1.4249916363575883,
+        "counts": [
+          152831,
+          348185,
+          348740,
+          153764
+        ],
+        "entropy": 1.8879313356706162,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0036635141861622697
+        ],
+        "seconds": 0.028797999999369495,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 4,
+          "packing": "direct",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "serialized_bytes": 276557,
+        "payload_bytes": 276238,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.2046954719387757,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.0009858930417235236,
+        "nmse": 0.4416240774572411,
+        "mae": 0.012459650310426503,
+        "sqnr_db": 3.549472567875492,
+        "cosine": 0.7472830333192382,
+        "sparsity": 0.0
+      },
+      "i2-g16": {
+        "weighted_nmse": 0.34826999336281816,
+        "weighted_sse": 961.127497643003,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 1.3222296237945557,
+        "counts": [
+          159021,
+          341995,
+          342058,
+          160446
+        ],
+        "entropy": 1.90256960574698,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.029059799999231473,
+        "layout": {
+          "family": "mxi2",
+          "group": 16,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 313886,
+        "payload_bytes": 313600,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.502279974489796,
+        "padding_weights": 0,
+        "weights": 1003520,
+        "mse": 0.0009135199651901441,
+        "nmse": 0.40920505043893385,
+        "mae": 0.011939419837168345,
+        "sqnr_db": 3.8805901483225114,
+        "cosine": 0.7687131168933609,
+        "sparsity": 0.0
+      },
+      "i2-zero-0": {
+        "weighted_nmse": 0.07021794677616244,
+        "weighted_sse": 193.78183811631172,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 0.501064658164978,
+        "counts": [
+          69332,
+          202776,
+          457722,
+          273690
+        ],
+        "entropy": 1.7603346604819112,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.027709500001947163,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301636,
+        "payload_bytes": 301350,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.404623724489796,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.00017248946462467682,
+        "nmse": 0.07726548161126834,
+        "mae": 0.008905984437447015,
+        "sqnr_db": 11.120144840105542,
+        "cosine": 0.9605938850394812,
+        "sparsity": 0.4561164700255102
+      },
+      "i2-learned-family-asymmetric": {
+        "weighted_nmse": 0.06037352582073333,
+        "weighted_sse": 166.61399747843356,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 0.4493144750595093,
+        "counts": [
+          225738,
+          276518,
+          272763,
+          228501
+        ],
+        "entropy": 1.9934894713054105,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.026361100000940496,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301640,
+        "payload_bytes": 301350,
+        "codebook_bytes": 8,
+        "actual_bpw": 2.404655612244898,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 0.00014963383951404173,
+        "nmse": 0.0670274599121322,
+        "mae": 0.008837171301481315,
+        "sqnr_db": 11.73747238416908,
+        "cosine": 0.9659062934453222,
+        "sparsity": 0.0
+      },
+      "q5-g80": {
+        "weighted_nmse": 0.11353002967164126,
+        "weighted_sse": 313.3110385768019,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 0.511661171913147,
+        "counts": [
+          70915,
+          176276,
+          507496,
+          177089,
+          71744
+        ],
+        "entropy": 1.9220410251269762,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.030375099999218946,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 318803,
+        "payload_bytes": 318500,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5414779974489794,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 0.0002817240160358758,
+        "nmse": 0.12619635539965904,
+        "mae": 0.010806138436854195,
+        "sqnr_db": 8.98953187506092,
+        "cosine": 0.934786909328877,
+        "sparsity": 0.5057158801020408
+      },
+      "q5-g40": {
+        "weighted_nmse": 0.07394373541371754,
+        "weighted_sse": 204.06396973317345,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 0.3421558141708374,
+        "counts": [
+          95578,
+          201895,
+          407138,
+          202626,
+          96283
+        ],
+        "entropy": 2.107043300695964,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03411509999932605,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 328358,
+        "payload_bytes": 328055,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.6176498724489794,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 0.00018058165707005863,
+        "nmse": 0.08089032413683349,
+        "mae": 0.00873165047510554,
+        "sqnr_db": 10.92103424312285,
+        "cosine": 0.9587093305038211,
+        "sparsity": 0.4057099011479592
+      },
+      "q5-6x14-g36-s8": {
+        "weighted_nmse": 0.06931700857662677,
+        "weighted_sse": 191.29550138402647,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 0.3103293776512146,
+        "counts": [
+          99143,
+          204445,
+          394238,
+          205732,
+          99962
+        ],
+        "entropy": 2.127235727144984,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04419360000247252,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 36,
+          "scale_bits": 8,
+          "packing": "6x14",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 321498,
+        "payload_bytes": 321195,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5629623724489794,
+        "padding_weights": 1960,
+        "weights": 1003520,
+        "mse": 0.000169382720356041,
+        "nmse": 0.07587383666250866,
+        "mae": 0.00846093706249408,
+        "sqnr_db": 11.199079546966042,
+        "cosine": 0.9613240697810116,
+        "sparsity": 0.39285514987244896
+      },
+      "mx6-dense-g60": {
+        "weighted_nmse": 0.27582693059454066,
+        "weighted_sse": 761.2049634971054,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 1.3339483737945557,
+        "counts": [
+          53139,
+          122786,
+          325091,
+          324767,
+          123871,
+          53866
+        ],
+        "entropy": 2.247886960881492,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.046609799999714596,
+        "layout": {
+          "family": "mx6",
+          "group": 60,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 346837,
+        "payload_bytes": 346553,
+        "codebook_bytes": 6,
+        "actual_bpw": 2.7649633290816324,
+        "padding_weights": 10780,
+        "weights": 1003520,
+        "mse": 0.0007106912730797287,
+        "nmse": 0.31834931838251423,
+        "mae": 0.012265773856951446,
+        "sqnr_db": 4.97096075666732,
+        "cosine": 0.8256216591541242,
+        "sparsity": 0.0
+      },
+      "mx7-g80-a2b4": {
+        "weighted_nmse": 0.0910901711701945,
+        "weighted_sse": 251.3833231261914,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 0.513705849647522,
+        "counts": [
+          37711,
+          86930,
+          143083,
+          466839,
+          143206,
+          87411,
+          38340
+        ],
+        "entropy": 2.2853874965888337,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.054990900000120746,
+        "layout": {
+          "family": "mx7",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 382486,
+        "payload_bytes": 382200,
+        "codebook_bytes": 7,
+        "actual_bpw": 3.049154974489796,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 0.00022464185937658108,
+        "nmse": 0.1006267918597227,
+        "mae": 0.00938839054263311,
+        "sqnr_db": 9.972863730801127,
+        "cosine": 0.9483796455148463,
+        "sparsity": 0.465201490752551
+      },
+      "int3-g40": {
+        "weighted_nmse": 0.05910764858573529,
+        "weighted_sse": 163.1205313677043,
+        "weighted_energy": 2759.7195163515757,
+        "max_error": 0.388705849647522,
+        "counts": [
+          23127,
+          37194,
+          85280,
+          162735,
+          385430,
+          163318,
+          85507,
+          60929
+        ],
+        "entropy": 2.534038589931405,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04918499999985215,
+        "layout": {
+          "family": "int3",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 404050,
+        "payload_bytes": 403760,
+        "codebook_bytes": 8,
+        "actual_bpw": 3.221061862244898,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 0.00014356146098809836,
+        "nmse": 0.06430737928370746,
+        "mae": 0.007188723194111442,
+        "sqnr_db": 11.91739188843852,
+        "cosine": 0.9673379527236676,
+        "sparsity": 0.38407804528061223
+      }
+    },
+    "near-ternary": {
+      "i2-g40": {
+        "weighted_nmse": 0.11900237582556554,
+        "weighted_sse": 107.49491694105919,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.03340303897857666,
+        "counts": [
+          211097,
+          291410,
+          290971,
+          210042
+        ],
+        "entropy": 1.9812939268159075,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.028239200000825804,
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 277871,
+        "payload_bytes": 277585,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.215170599489796,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 9.065023117670191e-05,
+        "nmse": 0.123017236368898,
+        "mae": 0.008517708546255965,
+        "sqnr_db": 9.10034033800804,
+        "cosine": 0.9364743285875969,
+        "sparsity": 0.0
+      },
+      "i2-g20-s4": {
+        "weighted_nmse": 0.11054491004589892,
+        "weighted_sse": 99.85528306644034,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.03659475957570734,
+        "counts": [
+          228988,
+          273519,
+          273812,
+          227201
+        ],
+        "entropy": 1.9940364752219946,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.028959400002349867,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 4,
+          "packing": "direct",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "serialized_bytes": 276557,
+        "payload_bytes": 276238,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.2046954719387757,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 8.593350703259282e-05,
+        "nmse": 0.11661638817037866,
+        "mae": 0.00785451386922836,
+        "sqnr_db": 9.332404136263882,
+        "cosine": 0.9399100485602132,
+        "sparsity": 0.0
+      },
+      "i2-g16": {
+        "weighted_nmse": 0.09998588543667666,
+        "weighted_sse": 90.31730984974845,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.0369265079498291,
+        "counts": [
+          232855,
+          269652,
+          269249,
+          231764
+        ],
+        "entropy": 1.9960419358745258,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.028614300001208903,
+        "layout": {
+          "family": "mxi2",
+          "group": 16,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 313886,
+        "payload_bytes": 313600,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.502279974489796,
+        "padding_weights": 0,
+        "weights": 1003520,
+        "mse": 7.837979991469547e-05,
+        "nmse": 0.10636560158195317,
+        "mae": 0.007605729395401214,
+        "sqnr_db": 9.731987992826207,
+        "cosine": 0.945325065751841,
+        "sparsity": 0.0
+      },
+      "i2-zero-0": {
+        "weighted_nmse": 0.06595787790253842,
+        "weighted_sse": 59.57979038279588,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.033813606947660446,
+        "counts": [
+          77449,
+          219298,
+          411608,
+          295165
+        ],
+        "entropy": 1.811335489660443,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.027871700000105193,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301636,
+        "payload_bytes": 301350,
+        "codebook_bytes": 4,
+        "actual_bpw": 2.404623724489796,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 5.347137451717443e-05,
+        "nmse": 0.07256352943134808,
+        "mae": 0.004772429525110859,
+        "sqnr_db": 11.392816017020856,
+        "cosine": 0.9630483379991646,
+        "sparsity": 0.4101642219387755
+      },
+      "i2-learned-family-asymmetric": {
+        "weighted_nmse": 0.05133732869001118,
+        "weighted_sse": 46.373039573576776,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.035771023482084274,
+        "counts": [
+          169706,
+          132219,
+          426189,
+          275406
+        ],
+        "entropy": 1.8555162342920528,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.027719100002286723,
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 301640,
+        "payload_bytes": 301350,
+        "codebook_bytes": 8,
+        "actual_bpw": 2.404655612244898,
+        "padding_weights": 980,
+        "weights": 1003520,
+        "mse": 4.124005780417421e-05,
+        "nmse": 0.05596497518990325,
+        "mae": 0.004482771032337273,
+        "sqnr_db": 12.520836844325792,
+        "cosine": 0.9716148126714547,
+        "sparsity": 0.0
+      },
+      "q5-g80": {
+        "weighted_nmse": 0.03508392511658454,
+        "weighted_sse": 31.69133044790346,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.025010433048009872,
+        "counts": [
+          152946,
+          148975,
+          401324,
+          148243,
+          152032
+        ],
+        "entropy": 2.1709938734123506,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.03650129999732599,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 318803,
+        "payload_bytes": 318500,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5414779974489794,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 2.6405979034360796e-05,
+        "nmse": 0.035834332932809985,
+        "mae": 0.0038461024023739945,
+        "sqnr_db": 14.457006756452886,
+        "cosine": 0.9819197554744122,
+        "sparsity": 0.39991629464285716
+      },
+      "q5-g40": {
+        "weighted_nmse": 0.031791932230610304,
+        "weighted_sse": 28.71767131384493,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.026619698852300644,
+        "counts": [
+          157828,
+          144108,
+          401291,
+          143541,
+          156752
+        ],
+        "entropy": 2.1702461057716524,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.0321817000003648,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 328358,
+        "payload_bytes": 328055,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.6176498724489794,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 2.446846195537125e-05,
+        "nmse": 0.033205018110542966,
+        "mae": 0.0036515310213026233,
+        "sqnr_db": 14.787962785539811,
+        "cosine": 0.9832579447288173,
+        "sparsity": 0.39988341039540815
+      },
+      "q5-6x14-g36-s8": {
+        "weighted_nmse": 0.030920990615636364,
+        "weighted_sse": 27.93094923445244,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.02629902958869934,
+        "counts": [
+          158917,
+          143019,
+          401288,
+          142351,
+          157945
+        ],
+        "entropy": 2.169932216149759,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04093990000183112,
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 36,
+          "scale_bits": 8,
+          "packing": "6x14",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 321498,
+        "payload_bytes": 321195,
+        "codebook_bytes": 10,
+        "actual_bpw": 2.5629623724489794,
+        "padding_weights": 1960,
+        "weights": 1003520,
+        "mse": 2.3900971701693963e-05,
+        "nmse": 0.032434903332373415,
+        "mae": 0.00360100410948445,
+        "sqnr_db": 14.889873920848988,
+        "cosine": 0.9836497270514318,
+        "sparsity": 0.39988042091836734
+      },
+      "mx6-dense-g60": {
+        "weighted_nmse": 0.04154709933680859,
+        "weighted_sse": 37.52951956941277,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.024612270295619965,
+        "counts": [
+          150260,
+          151034,
+          201213,
+          201392,
+          150239,
+          149382
+        ],
+        "entropy": 2.5704446656977145,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04431970000223373,
+        "layout": {
+          "family": "mx6",
+          "group": 60,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 346837,
+        "payload_bytes": 346553,
+        "codebook_bytes": 6,
+        "actual_bpw": 2.7649633290816324,
+        "padding_weights": 10780,
+        "weights": 1003520,
+        "mse": 3.099901428675932e-05,
+        "nmse": 0.04206732865671065,
+        "mae": 0.004990696819167368,
+        "sqnr_db": 13.760550655081936,
+        "cosine": 0.9787693291028049,
+        "sparsity": 0.0
+      },
+      "mx7-g80-a2b4": {
+        "weighted_nmse": 0.02062641699803816,
+        "weighted_sse": 18.63185475595715,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.016036536544561386,
+        "counts": [
+          90962,
+          148761,
+          62245,
+          401243,
+          62329,
+          147392,
+          90588
+        ],
+        "entropy": 2.468442326899657,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.04814819999955944,
+        "layout": {
+          "family": "mx7",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 382486,
+        "payload_bytes": 382200,
+        "codebook_bytes": 7,
+        "actual_bpw": 3.049154974489796,
+        "padding_weights": 15680,
+        "weights": 1003520,
+        "mse": 1.5617454936668774e-05,
+        "nmse": 0.021193725823818628,
+        "mae": 0.0030402643212119693,
+        "sqnr_db": 16.73792688287483,
+        "cosine": 0.9893465154726122,
+        "sparsity": 0.3998355787627551
+      },
+      "int3-g40": {
+        "weighted_nmse": 0.01201866043710103,
+        "weighted_sse": 10.856463129128704,
+        "weighted_energy": 903.3005954320269,
+        "max_error": 0.024825401604175568,
+        "counts": [
+          19626,
+          68502,
+          111044,
+          102770,
+          401287,
+          102263,
+          111670,
+          86358
+        ],
+        "entropy": 2.5850231439472697,
+        "scale_saturation_min_max": [
+          0.0,
+          0.0
+        ],
+        "seconds": 0.049750300000596326,
+        "layout": {
+          "family": "int3",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "serialized_bytes": 404050,
+        "payload_bytes": 403760,
+        "codebook_bytes": 8,
+        "actual_bpw": 3.221061862244898,
+        "padding_weights": 5880,
+        "weights": 1003520,
+        "mse": 9.65201615872239e-06,
+        "nmse": 0.013098304745847585,
+        "mae": 0.00222239166741174,
+        "sqnr_db": 18.827849094713983,
+        "cosine": 0.9934297900690694,
+        "sparsity": 0.3998794244260204
+      }
+    }
+  },
+  "settings": {
+    "stage": "synthetic",
+    "output": "results\\v071\\synthetic.json",
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "diagonal": "results\\model\\diagonal.npz",
+    "device": "cuda",
+    "seed": 1729,
+    "fit_rows": 8,
+    "rows": 2,
+    "count": 1000000,
+    "variants": "i2-g40,i2-g20-s4,i2-g16,i2-zero-0,i2-learned-family-asymmetric,q5-g80,q5-g40,q5-6x14-g36-s8,mx6-dense-g60,mx7-g80-a2b4,int3-g40",
+    "root": "checkpoints"
+  },
+  "variants": {
+    "i2-g40": {
+      "layout": {
+        "family": "mxi2",
+        "group": 40,
+        "scale_bits": 8,
+        "packing": "direct",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -3,
+        -1,
+        1,
+        3
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "i2-g20-s4": {
+      "layout": {
+        "family": "mxi2",
+        "group": 20,
+        "scale_bits": 4,
+        "packing": "direct",
+        "scale": "log-relative",
+        "external": "tensor"
+      },
+      "levels": [
+        -3,
+        -1,
+        1,
+        3
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "i2-g16": {
+      "layout": {
+        "family": "mxi2",
+        "group": 16,
+        "scale_bits": 8,
+        "packing": "direct",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -3,
+        -1,
+        1,
+        3
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "i2-zero-0": {
+      "layout": {
+        "family": "mxi2",
+        "group": 20,
+        "scale_bits": 8,
+        "packing": "direct",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -2,
+        -1,
+        0,
+        1
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "i2-learned-family-asymmetric": {
+      "layout": {
+        "family": "mxi2",
+        "group": 20,
+        "scale_bits": 8,
+        "packing": "direct",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -3,
+        -1,
+        1,
+        3
+      ],
+      "scope": "family",
+      "learning": "asymmetric",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "q5-g80": {
+      "layout": {
+        "family": "mxq-scalar",
+        "group": 80,
+        "scale_bits": 8,
+        "packing": "5x12",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -2.8284271247461903,
+        -1,
+        0,
+        1,
+        2.8284271247461903
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "q5-g40": {
+      "layout": {
+        "family": "mxq-scalar",
+        "group": 40,
+        "scale_bits": 8,
+        "packing": "5x12",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -2.8284271247461903,
+        -1,
+        0,
+        1,
+        2.8284271247461903
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "q5-6x14-g36-s8": {
+      "layout": {
+        "family": "mxq-scalar",
+        "group": 36,
+        "scale_bits": 8,
+        "packing": "6x14",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -2.8284271247461903,
+        -1,
+        0,
+        1,
+        2.8284271247461903
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "mx6-dense-g60": {
+      "layout": {
+        "family": "mx6",
+        "group": 60,
+        "scale_bits": 8,
+        "packing": "5x13",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -6,
+        -3,
+        -1,
+        1,
+        3,
+        6
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "mx7-g80-a2b4": {
+      "layout": {
+        "family": "mx7",
+        "group": 80,
+        "scale_bits": 8,
+        "packing": "10x29",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -4,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        4
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "int3-g40": {
+      "layout": {
+        "family": "int3",
+        "group": 40,
+        "scale_bits": 8,
+        "packing": "direct",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    }
+  },
+  "wall_seconds": 11.034168400001363,
+  "calibration": {
+    "dataset": [
+      "HuggingFaceFW/fineweb-edu",
+      "sample-10BT",
+      "train"
+    ],
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "seed": 1729,
+    "sequences": 128,
+    "length": 512,
+    "sequential": false,
+    "format": "mxt-h2",
+    "scale": "e4m4",
+    "ratio": 2.0,
+    "method": "fast"
+  },
+  "peak_cuda_allocated_bytes": 70156800
+}

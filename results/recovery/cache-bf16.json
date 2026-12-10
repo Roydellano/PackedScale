@@ -1,0 +1,53 @@
+{
+  "archive": null,
+  "settings": {
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "device": "cpu",
+    "token_ids": [
+      100,
+      101,
+      102,
+      103,
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127,
+      128,
+      129,
+      130,
+      131,
+      132
+    ]
+  },
+  "layer_count": 32,
+  "relative_logit_norm_error": {
+    "cached_full_prefill": 0.0,
+    "cached_two_chunks": 0.012839394621551037,
+    "cached_single_token_steps": 0.011795980855822563
+  },
+  "top1_agreement": {
+    "cached_full_prefill": 1.0,
+    "cached_two_chunks": 1.0,
+    "cached_single_token_steps": 1.0
+  }
+}

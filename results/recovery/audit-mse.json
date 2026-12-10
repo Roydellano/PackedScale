@@ -1,0 +1,5383 @@
+{
+  "settings": {
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "archive": "checkpoints\\mxt-h2",
+    "diagonal": null,
+    "blocks": 3,
+    "runtime_device": "cuda",
+    "output": "results\\recovery\\audit-mse.json"
+  },
+  "sample_nmse": {
+    "archive": 0.15487956039896394,
+    "exact": 0.1527392822153131,
+    "oracle_fp32": 0.15247621509875997
+  },
+  "runtime": {
+    "tied": true,
+    "runtime_omissions": [
+      "mtp.fc.weight",
+      "mtp.layers.0.input_layernorm.weight",
+      "mtp.layers.0.mlp.down_proj.weight",
+      "mtp.layers.0.mlp.gate_proj.weight",
+      "mtp.layers.0.mlp.up_proj.weight",
+      "mtp.layers.0.post_attention_layernorm.weight",
+      "mtp.layers.0.self_attn.k_norm.weight",
+      "mtp.layers.0.self_attn.k_proj.weight",
+      "mtp.layers.0.self_attn.o_proj.weight",
+      "mtp.layers.0.self_attn.q_norm.weight",
+      "mtp.layers.0.self_attn.q_proj.weight",
+      "mtp.layers.0.self_attn.v_proj.weight",
+      "mtp.norm.weight",
+      "mtp.pre_fc_norm_embedding.weight",
+      "mtp.pre_fc_norm_hidden.weight"
+    ],
+    "checked_parameters": [
+      "model.language_model.embed_tokens.weight",
+      "model.language_model.layers.0.linear_attn.in_proj_qkv.weight",
+      "model.language_model.layers.3.self_attn.o_proj.weight",
+      "model.language_model.layers.0.linear_attn.conv1d.weight",
+      "model.language_model.layers.0.linear_attn.A_log",
+      "model.language_model.layers.0.linear_attn.dt_bias"
+    ],
+    "layer_count": 32,
+    "cached_logits_relative_error": 0.10776302963495255
+  },
+  "seconds": 219.51361670000006,
+  "records": [
+    {
+      "name": "model.language_model.embed_tokens.weight",
+      "category": "embedding",
+      "panels": 609,
+      "rows": 248320,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04815729346455555,
+      "sse": {
+        "archive": 0.006413895751848031,
+        "exact": 0.0063221045988939295,
+        "oracle_fp32": 0.006306777150068038
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.36860022628025035,
+      "sse": {
+        "archive": 0.05456302249149303,
+        "exact": 0.05365279996112804,
+        "oracle_fp32": 0.053585563979895084
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.11515967319633091,
+      "sse": {
+        "archive": 0.013188434344783673,
+        "exact": 0.013188434344783673,
+        "oracle_fp32": 0.013154539450119875
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.023028964489711257,
+      "sse": {
+        "archive": 0.0035403914153704363,
+        "exact": 0.003533775299800368,
+        "oracle_fp32": 0.00351683514186455
+      }
+    },
+    {
+      "name": "model.language_model.layers.11.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.2865900428405439,
+      "sse": {
+        "archive": 0.037998590003553545,
+        "exact": 0.03519478751331917,
+        "oracle_fp32": 0.03518539118391271
+      }
+    },
+    {
+      "name": "model.language_model.layers.11.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08722736229265138,
+      "sse": {
+        "archive": 0.018259215253237926,
+        "exact": 0.01820896853769227,
+        "oracle_fp32": 0.01818605699443864
+      }
+    },
+    {
+      "name": "model.language_model.layers.11.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.027696580586564323,
+      "sse": {
+        "archive": 0.004185647664201042,
+        "exact": 0.004182071385514519,
+        "oracle_fp32": 0.004160157711865091
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.46665070245177276,
+      "sse": {
+        "archive": 0.04906032273680694,
+        "exact": 0.04904798457533843,
+        "oracle_fp32": 0.049022643689628394
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02427783228864655,
+      "sse": {
+        "archive": 0.003526996750736089,
+        "exact": 0.003526996750736089,
+        "oracle_fp32": 0.003507034945513834
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01780327272649629,
+      "sse": {
+        "archive": 0.0026853592419229244,
+        "exact": 0.0026803524517617916,
+        "oracle_fp32": 0.0026513908790787026
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.4351365438155881,
+      "sse": {
+        "archive": 0.04720835596845063,
+        "exact": 0.04220639378354463,
+        "oracle_fp32": 0.042151252639133094
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.025936895557358675,
+      "sse": {
+        "archive": 0.0035989224395303054,
+        "exact": 0.0035989224395303054,
+        "oracle_fp32": 0.0035703468206888566
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.017191326920112715,
+      "sse": {
+        "archive": 0.0024683240094987013,
+        "exact": 0.0024525883832779982,
+        "oracle_fp32": 0.0024298794546902367
+      }
+    },
+    {
+      "name": "model.language_model.layers.15.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.25119053723938123,
+      "sse": {
+        "archive": 0.03649883868820325,
+        "exact": 0.03590398433334485,
+        "oracle_fp32": 0.03589572607852938
+      }
+    },
+    {
+      "name": "model.language_model.layers.15.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03829344277058411,
+      "sse": {
+        "archive": 0.005467495962722779,
+        "exact": 0.005129895254714967,
+        "oracle_fp32": 0.005110776611415768
+      }
+    },
+    {
+      "name": "model.language_model.layers.15.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01577484970511378,
+      "sse": {
+        "archive": 0.002129141144170177,
+        "exact": 0.002128247074498546,
+        "oracle_fp32": 0.002098593635715705
+      }
+    },
+    {
+      "name": "model.language_model.layers.19.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.34783667793567474,
+      "sse": {
+        "archive": 0.06627834310825165,
+        "exact": 0.06627834310825165,
+        "oracle_fp32": 0.06618591681386088
+      }
+    },
+    {
+      "name": "model.language_model.layers.19.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.028599916480722812,
+      "sse": {
+        "archive": 0.004315494083109286,
+        "exact": 0.004221080325785068,
+        "oracle_fp32": 0.004187217718701345
+      }
+    },
+    {
+      "name": "model.language_model.layers.19.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.019566278782989457,
+      "sse": {
+        "archive": 0.0029766372119445356,
+        "exact": 0.0029569080745238813,
+        "oracle_fp32": 0.0029330871554658663
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08929441178881703,
+      "sse": {
+        "archive": 0.014446475158568006,
+        "exact": 0.014399804721708875,
+        "oracle_fp32": 0.014383162183562443
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.035458391041178317,
+      "sse": {
+        "archive": 0.00428942355575046,
+        "exact": 0.004194175333399386,
+        "oracle_fp32": 0.004177628384824986
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01495574281784684,
+      "sse": {
+        "archive": 0.0020029084500947647,
+        "exact": 0.0019719140348115616,
+        "oracle_fp32": 0.001964613777835332
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06495302288006144,
+      "sse": {
+        "archive": 0.010586166066630653,
+        "exact": 0.01040401427219706,
+        "oracle_fp32": 0.0103880879985732
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.09759536367336352,
+      "sse": {
+        "archive": 0.011549621638451413,
+        "exact": 0.011432200488243893,
+        "oracle_fp32": 0.011417981960672575
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02111655055216488,
+      "sse": {
+        "archive": 0.002767946111475794,
+        "exact": 0.002767946111475794,
+        "oracle_fp32": 0.0027412692396142453
+      }
+    },
+    {
+      "name": "model.language_model.layers.23.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.3300340574724032,
+      "sse": {
+        "archive": 0.09354681787317531,
+        "exact": 0.09354681787317531,
+        "oracle_fp32": 0.09351503533767302
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.3687191577521389,
+      "sse": {
+        "archive": 0.04113605338011439,
+        "exact": 0.03703546243582423,
+        "oracle_fp32": 0.0369822890041763
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.14094762053377963,
+      "sse": {
+        "archive": 0.024321328066662318,
+        "exact": 0.024266640805080897,
+        "oracle_fp32": 0.02423814153416298
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.024392921929575095,
+      "sse": {
+        "archive": 0.004178036456323753,
+        "exact": 0.0040211570312749245,
+        "oracle_fp32": 0.003988972429403583
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.10422454396871217,
+      "sse": {
+        "archive": 0.019394289652382213,
+        "exact": 0.018235336939369517,
+        "oracle_fp32": 0.018203005674278745
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.049051954711160306,
+      "sse": {
+        "archive": 0.0076505088455292025,
+        "exact": 0.0076369189865204135,
+        "oracle_fp32": 0.007624494535521978
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02311864003655728,
+      "sse": {
+        "archive": 0.0033207784604769586,
+        "exact": 0.00328739985940274,
+        "oracle_fp32": 0.003265366982095492
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.28946813624429524,
+      "sse": {
+        "archive": 0.06094902437257588,
+        "exact": 0.06094482224511921,
+        "oracle_fp32": 0.06091750450675972
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03785233838527802,
+      "sse": {
+        "archive": 0.005682817530328066,
+        "exact": 0.005681267809563906,
+        "oracle_fp32": 0.005655595780687124
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.014743453494929781,
+      "sse": {
+        "archive": 0.0019753339213366417,
+        "exact": 0.0019690158289904502,
+        "oracle_fp32": 0.001950934370289306
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.2538105404610178,
+      "sse": {
+        "archive": 0.03944598200268956,
+        "exact": 0.03936205866284581,
+        "oracle_fp32": 0.03932616236960827
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02682330759262541,
+      "sse": {
+        "archive": 0.004089947063679489,
+        "exact": 0.004010076839680465,
+        "oracle_fp32": 0.003988028548817644
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.013718036681211743,
+      "sse": {
+        "archive": 0.0021770277319319575,
+        "exact": 0.0021770277319319575,
+        "oracle_fp32": 0.002154315541977024
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.10979979464446288,
+      "sse": {
+        "archive": 0.015231244057762439,
+        "exact": 0.015211038083183581,
+        "oracle_fp32": 0.015180282381250612
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0418602183927419,
+      "sse": {
+        "archive": 0.0060987726320149704,
+        "exact": 0.0060987726320149704,
+        "oracle_fp32": 0.006086581719305775
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.16912345231162362,
+      "sse": {
+        "archive": 0.0350215250311976,
+        "exact": 0.034009557372201016,
+        "oracle_fp32": 0.033940688501736496
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04189620360958557,
+      "sse": {
+        "archive": 0.00597248420345764,
+        "exact": 0.0059636031113861065,
+        "oracle_fp32": 0.005948392466939942
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.019319864258321218,
+      "sse": {
+        "archive": 0.00248021100476592,
+        "exact": 0.002474012121709279,
+        "oracle_fp32": 0.002454461151249067
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.7340835662544123,
+      "sse": {
+        "archive": 0.11715975720289862,
+        "exact": 0.11668673474196112,
+        "oracle_fp32": 0.11661205697143498
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.14855477455625987,
+      "sse": {
+        "archive": 0.02072456720839,
+        "exact": 0.020277681384186508,
+        "oracle_fp32": 0.020266219868296013
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04093972314644034,
+      "sse": {
+        "archive": 0.0050190435771959585,
+        "exact": 0.0050190435771959585,
+        "oracle_fp32": 0.004978570564553775
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.024555650343756952,
+      "sse": {
+        "archive": 0.0036720901630928893,
+        "exact": 0.0036261945866158385,
+        "oracle_fp32": 0.003607017681169821
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.44748815322236624,
+      "sse": {
+        "archive": 0.0795777680905303,
+        "exact": 0.07956221127824392,
+        "oracle_fp32": 0.07948233672359493
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04099457171491849,
+      "sse": {
+        "archive": 0.0057189336114333855,
+        "exact": 0.005615757971327184,
+        "oracle_fp32": 0.005609279607461308
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.019305152524367486,
+      "sse": {
+        "archive": 0.003092391122237359,
+        "exact": 0.0030596681722556696,
+        "oracle_fp32": 0.003044831626535455
+      }
+    },
+    {
+      "name": "model.language_model.layers.27.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.7020210511084315,
+      "sse": {
+        "archive": 0.12724928921420542,
+        "exact": 0.12724678581912485,
+        "oracle_fp32": 0.12708911441740844
+      }
+    },
+    {
+      "name": "model.language_model.layers.27.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.038596659811177006,
+      "sse": {
+        "archive": 0.005985408933796635,
+        "exact": 0.005937188776173344,
+        "oracle_fp32": 0.005913061060993792
+      }
+    },
+    {
+      "name": "model.language_model.layers.27.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03593387544680127,
+      "sse": {
+        "archive": 0.0073874378256846285,
+        "exact": 0.007311739926819882,
+        "oracle_fp32": 0.0072901553737752985
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.5126772540434266,
+      "sse": {
+        "archive": 0.07484167989334112,
+        "exact": 0.07483762677749639,
+        "oracle_fp32": 0.07462444328886442
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06705787513932648,
+      "sse": {
+        "archive": 0.009657529337019355,
+        "exact": 0.009486106378645331,
+        "oracle_fp32": 0.009474032926460298
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.019741292144959177,
+      "sse": {
+        "archive": 0.002698029424851147,
+        "exact": 0.002684916403000561,
+        "oracle_fp32": 0.0026572730609895857
+      }
+    },
+    {
+      "name": "model.language_model.layers.23.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.050116775599931884,
+      "sse": {
+        "archive": 0.006683645812486816,
+        "exact": 0.006607232657884765,
+        "oracle_fp32": 0.006597272141720496
+      }
+    },
+    {
+      "name": "model.language_model.layers.23.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.020157091564271923,
+      "sse": {
+        "archive": 0.003065876907442089,
+        "exact": 0.003065876907442089,
+        "oracle_fp32": 0.0030512495028686103
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.3271607066340607,
+      "sse": {
+        "archive": 0.047749271506802415,
+        "exact": 0.047749271506802415,
+        "oracle_fp32": 0.047678288271372896
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06378796235640039,
+      "sse": {
+        "archive": 0.008879686752152338,
+        "exact": 0.008687998214554682,
+        "oracle_fp32": 0.008668584902050028
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01828498929626221,
+      "sse": {
+        "archive": 0.00271443813926453,
+        "exact": 0.002683711944882816,
+        "oracle_fp32": 0.002666802682771829
+      }
+    },
+    {
+      "name": "model.language_model.layers.3.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.4086090506373239,
+      "sse": {
+        "archive": 0.07608740342243436,
+        "exact": 0.07608680737598661,
+        "oracle_fp32": 0.07606925703585382
+      }
+    },
+    {
+      "name": "model.language_model.layers.3.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.10274555400060592,
+      "sse": {
+        "archive": 0.012513002902736048,
+        "exact": 0.012473365813960413,
+        "oracle_fp32": 0.012444088860620001
+      }
+    },
+    {
+      "name": "model.language_model.layers.3.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03032123182048352,
+      "sse": {
+        "archive": 0.004389277436633421,
+        "exact": 0.0042962941907838115,
+        "oracle_fp32": 0.004255510417157788
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.20044695095499776,
+      "sse": {
+        "archive": 0.04476066188296102,
+        "exact": 0.04466547326525472,
+        "oracle_fp32": 0.044656256154528444
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04489427556524106,
+      "sse": {
+        "archive": 0.00526576985845395,
+        "exact": 0.005218324561212739,
+        "oracle_fp32": 0.0052049263137308194
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.024646741894002844,
+      "sse": {
+        "archive": 0.0042641587526759395,
+        "exact": 0.00424746945213883,
+        "oracle_fp32": 0.004227234883415837
+      }
+    },
+    {
+      "name": "model.language_model.layers.31.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.34333209881931737,
+      "sse": {
+        "archive": 0.051751540996136214,
+        "exact": 0.0513332952037473,
+        "oracle_fp32": 0.051321633135616454
+      }
+    },
+    {
+      "name": "model.language_model.layers.31.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0606152877983277,
+      "sse": {
+        "archive": 0.007218585985583559,
+        "exact": 0.007218585985583559,
+        "oracle_fp32": 0.007182555790465964
+      }
+    },
+    {
+      "name": "model.language_model.layers.31.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.026492276554236582,
+      "sse": {
+        "archive": 0.004009821777472666,
+        "exact": 0.003980317478308848,
+        "oracle_fp32": 0.003974058562354793
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.14767776308131264,
+      "sse": {
+        "archive": 0.022202848172903522,
+        "exact": 0.022035001493216022,
+        "oracle_fp32": 0.02202418021098313
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.020165912136292263,
+      "sse": {
+        "archive": 0.0032974102346656764,
+        "exact": 0.003260574564194485,
+        "oracle_fp32": 0.0032579746625340167
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01924522376021187,
+      "sse": {
+        "archive": 0.003400684952342914,
+        "exact": 0.003385724186504291,
+        "oracle_fp32": 0.003374667880585694
+      }
+    },
+    {
+      "name": "model.language_model.layers.7.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.1923028192604761,
+      "sse": {
+        "archive": 0.02848869181525515,
+        "exact": 0.02679496622931765,
+        "oracle_fp32": 0.026761197464266626
+      }
+    },
+    {
+      "name": "model.language_model.layers.7.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03311305953856292,
+      "sse": {
+        "archive": 0.0046756835162240495,
+        "exact": 0.004661914843280934,
+        "oracle_fp32": 0.0046348776136329655
+      }
+    },
+    {
+      "name": "model.language_model.layers.7.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.021272218639580842,
+      "sse": {
+        "archive": 0.002949273998467561,
+        "exact": 0.002881205494134065,
+        "oracle_fp32": 0.0028682533176341797
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05008653049850409,
+      "sse": {
+        "archive": 0.008372279457091736,
+        "exact": 0.008303018859862732,
+        "oracle_fp32": 0.008271800995295696
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01777782254482929,
+      "sse": {
+        "archive": 0.0024769824054402534,
+        "exact": 0.00246047191883747,
+        "oracle_fp32": 0.0024432252525303675
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.29461613024614053,
+      "sse": {
+        "archive": 0.0605001124276896,
+        "exact": 0.0605001124276896,
+        "oracle_fp32": 0.06046610721762974
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06984880114511327,
+      "sse": {
+        "archive": 0.011518622884310048,
+        "exact": 0.011338140019930165,
+        "oracle_fp32": 0.011320680771724514
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.026433204244767694,
+      "sse": {
+        "archive": 0.004496996235047845,
+        "exact": 0.004478161167298822,
+        "oracle_fp32": 0.004455613218944186
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04745001296259943,
+      "sse": {
+        "archive": 0.004872001211424504,
+        "exact": 0.004530824224730168,
+        "oracle_fp32": 0.004516527102654667
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.34666449503129115,
+      "sse": {
+        "archive": 0.04500333146279445,
+        "exact": 0.03885403947060695,
+        "oracle_fp32": 0.03879558293810148
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.046275044050219094,
+      "sse": {
+        "archive": 0.005767191019060647,
+        "exact": 0.005729640092852151,
+        "oracle_fp32": 0.005715130603639951
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02106667771018067,
+      "sse": {
+        "archive": 0.0028159738985351623,
+        "exact": 0.0028159738985351623,
+        "oracle_fp32": 0.002804840312567791
+      }
+    },
+    {
+      "name": "mtp.layers.0.mlp.down_proj.weight",
+      "category": "multi-token-prediction",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.023828051333111944,
+      "sse": {
+        "archive": 0.004533282761258306,
+        "exact": 0.004514209274930181,
+        "oracle_fp32": 0.004506240020691071
+      }
+    },
+    {
+      "name": "mtp.layers.0.mlp.gate_proj.weight",
+      "category": "multi-token-prediction",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03210572136282508,
+      "sse": {
+        "archive": 0.004809118636842413,
+        "exact": 0.004719532855745001,
+        "oracle_fp32": 0.004711387808783669
+      }
+    },
+    {
+      "name": "mtp.layers.0.mlp.up_proj.weight",
+      "category": "multi-token-prediction",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.034424203273347054,
+      "sse": {
+        "archive": 0.005008267995408211,
+        "exact": 0.004976319905808602,
+        "oracle_fp32": 0.004945137745455891
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.14747544178635508,
+      "sse": {
+        "archive": 0.025673648211068212,
+        "exact": 0.025302847715920507,
+        "oracle_fp32": 0.025280534580776233
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.09488874938642766,
+      "sse": {
+        "archive": 0.011686595942137501,
+        "exact": 0.011666628386137745,
+        "oracle_fp32": 0.011654374808932423
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.027264816826800597,
+      "sse": {
+        "archive": 0.003933085268954528,
+        "exact": 0.003933085268954528,
+        "oracle_fp32": 0.003912325816292484
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.6014365710625498,
+      "sse": {
+        "archive": 0.10291896838043613,
+        "exact": 0.10115657824371738,
+        "oracle_fp32": 0.10106787092363387
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.27862311143786656,
+      "sse": {
+        "archive": 0.059013314436981545,
+        "exact": 0.05897844571978794,
+        "oracle_fp32": 0.05897080585848446
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05463037210233779,
+      "sse": {
+        "archive": 0.006622168595868061,
+        "exact": 0.00642666536100478,
+        "oracle_fp32": 0.006409416967477804
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02076453799415945,
+      "sse": {
+        "archive": 0.0025041186254155523,
+        "exact": 0.002479382697833765,
+        "oracle_fp32": 0.0024542912322132147
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.mlp.down_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.47422038799300026,
+      "sse": {
+        "archive": 0.08866184240355324,
+        "exact": 0.0882748890496714,
+        "oracle_fp32": 0.08826646599505994
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.060795161429584965,
+      "sse": {
+        "archive": 0.009755942526997075,
+        "exact": 0.009755942526997075,
+        "oracle_fp32": 0.009731415891854823
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.016943655362027243,
+      "sse": {
+        "archive": 0.002368233551877097,
+        "exact": 0.002359829296963767,
+        "oracle_fp32": 0.002344991508055348
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.mlp.gate_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.017078328279104937,
+      "sse": {
+        "archive": 0.002611267713156451,
+        "exact": 0.0026112081085116756,
+        "oracle_fp32": 0.00259779301886264
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.mlp.up_proj.weight",
+      "category": "mlp",
+      "panels": 23,
+      "rows": 9216,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03073410819666833,
+      "sse": {
+        "archive": 0.005579964624814693,
+        "exact": 0.0055484933723732865,
+        "oracle_fp32": 0.005533695936465664
+      }
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.q_proj.weight",
+      "category": "full-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08330778957503071,
+      "sse": {
+        "archive": 0.008858131181170847,
+        "exact": 0.008829401742389109,
+        "oracle_fp32": 0.008800273278625991
+      }
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.q_proj.weight",
+      "category": "full-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.1092394109482484,
+      "sse": {
+        "archive": 0.013479899954290886,
+        "exact": 0.013441156935186882,
+        "oracle_fp32": 0.013416544675557827
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.051543666202633176,
+      "sse": {
+        "archive": 0.007310701686947141,
+        "exact": 0.007279111225216184,
+        "oracle_fp32": 0.007265585367529698
+      }
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.q_proj.weight",
+      "category": "full-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.09394915190887332,
+      "sse": {
+        "archive": 0.011542452251433133,
+        "exact": 0.011499656116484402,
+        "oracle_fp32": 0.011479721011392535
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08295858836504522,
+      "sse": {
+        "archive": 0.011225709680047657,
+        "exact": 0.011134156945672657,
+        "oracle_fp32": 0.011123577246652673
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05140834101803193,
+      "sse": {
+        "archive": 0.007116606322597363,
+        "exact": 0.007116606322597363,
+        "oracle_fp32": 0.007089394935373133
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05229003370510554,
+      "sse": {
+        "archive": 0.00789875925289607,
+        "exact": 0.00789875925289607,
+        "oracle_fp32": 0.00786625367434118
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.050371069671427904,
+      "sse": {
+        "archive": 0.006702441932475267,
+        "exact": 0.006649214984690843,
+        "oracle_fp32": 0.006631847533698891
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04158062217538827,
+      "sse": {
+        "archive": 0.005915944555454189,
+        "exact": 0.005836670377902919,
+        "oracle_fp32": 0.005827241240473969
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.040417334101935154,
+      "sse": {
+        "archive": 0.00595786239935947,
+        "exact": 0.00592734482123447,
+        "oracle_fp32": 0.005904978445282391
+      }
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.q_proj.weight",
+      "category": "full-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.1499631197839335,
+      "sse": {
+        "archive": 0.01587943152480875,
+        "exact": 0.015481272497709142,
+        "oracle_fp32": 0.015417466380799782
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.042189796182810824,
+      "sse": {
+        "archive": 0.006495673868357699,
+        "exact": 0.00638600132197098,
+        "oracle_fp32": 0.006375332707284394
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.043729893314698565,
+      "sse": {
+        "archive": 0.00603078995929085,
+        "exact": 0.006018153774598467,
+        "oracle_fp32": 0.006003526331262529
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04241844004400264,
+      "sse": {
+        "archive": 0.005749900996761426,
+        "exact": 0.005681772887783154,
+        "oracle_fp32": 0.005669836596195786
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04572640091750202,
+      "sse": {
+        "archive": 0.0063868585285860036,
+        "exact": 0.0063056770024019215,
+        "oracle_fp32": 0.006289106417635839
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.034938349759841,
+      "sse": {
+        "archive": 0.00522099379327301,
+        "exact": 0.005153998172545471,
+        "oracle_fp32": 0.005129818671407585
+      }
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.q_proj.weight",
+      "category": "full-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08180786510638427,
+      "sse": {
+        "archive": 0.012455476724426262,
+        "exact": 0.012367977105895989,
+        "oracle_fp32": 0.012353162415831842
+      }
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.q_proj.weight",
+      "category": "full-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04043775920058579,
+      "sse": {
+        "archive": 0.005829335490716403,
+        "exact": 0.005752147475732272,
+        "oracle_fp32": 0.005711078983932634
+      }
+    },
+    {
+      "name": "model.language_model.layers.31.self_attn.q_proj.weight",
+      "category": "full-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.12981477414564324,
+      "sse": {
+        "archive": 0.03276488219694329,
+        "exact": 0.03266558085874749,
+        "oracle_fp32": 0.03264320684171825
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.12897893607441802,
+      "sse": {
+        "archive": 0.018764583466690965,
+        "exact": 0.018474189637345262,
+        "oracle_fp32": 0.018463446516056643
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05474590256588385,
+      "sse": {
+        "archive": 0.006548811940120913,
+        "exact": 0.006489743737148501,
+        "oracle_fp32": 0.006463478233233846
+      }
+    },
+    {
+      "name": "model.language_model.layers.27.self_attn.q_proj.weight",
+      "category": "full-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.1006140735162262,
+      "sse": {
+        "archive": 0.017316522837973025,
+        "exact": 0.01714861655364075,
+        "oracle_fp32": 0.01710512323685989
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.061250072711459325,
+      "sse": {
+        "archive": 0.009899836772433446,
+        "exact": 0.009881001704684422,
+        "oracle_fp32": 0.009863797555258867
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03710699752292612,
+      "sse": {
+        "archive": 0.005655056986427098,
+        "exact": 0.005594439062690526,
+        "oracle_fp32": 0.005575316181943074
+      }
+    },
+    {
+      "name": "mtp.layers.0.self_attn.q_proj.weight",
+      "category": "multi-token-prediction",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01524041808193033,
+      "sse": {
+        "archive": 0.0023317507559568185,
+        "exact": 0.0023021272475034493,
+        "oracle_fp32": 0.0022876863614174
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03496554896628368,
+      "sse": {
+        "archive": 0.0054155926445673686,
+        "exact": 0.005405340645666001,
+        "oracle_fp32": 0.005383119400702408
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0323166659972296,
+      "sse": {
+        "archive": 0.0047365239760504,
+        "exact": 0.0047175696990118254,
+        "oracle_fp32": 0.004706320727210958
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05616961924322762,
+      "sse": {
+        "archive": 0.008059491794191978,
+        "exact": 0.007997502963625572,
+        "oracle_fp32": 0.007977125710573109
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04442069663161252,
+      "sse": {
+        "archive": 0.008225954905690891,
+        "exact": 0.008183993235769016,
+        "oracle_fp32": 0.008172059308760204
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04008024961490264,
+      "sse": {
+        "archive": 0.005294740505405571,
+        "exact": 0.005263388462253715,
+        "oracle_fp32": 0.005241985882787441
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04688924015414386,
+      "sse": {
+        "archive": 0.006552035220977359,
+        "exact": 0.006401056655761295,
+        "oracle_fp32": 0.006394263934704499
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06316073730977223,
+      "sse": {
+        "archive": 0.008986373696643568,
+        "exact": 0.008903523240405775,
+        "oracle_fp32": 0.008891389014537864
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.linear_attn.in_proj_qkv.weight",
+      "category": "linear-attention",
+      "panels": 21,
+      "rows": 8192,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.044615871456826994,
+      "sse": {
+        "archive": 0.00761336758490927,
+        "exact": 0.007581359890664885,
+        "oracle_fp32": 0.007574412682629129
+      }
+    },
+    {
+      "name": "model.visual.merger.linear_fc1.weight",
+      "category": "vision",
+      "panels": 16,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.016246623218648892,
+      "sse": {
+        "archive": 0.0016344849473171053,
+        "exact": 0.001629418552511197,
+        "oracle_fp32": 0.0016136986681397638
+      }
+    },
+    {
+      "name": "mtp.fc.weight",
+      "category": "multi-token-prediction",
+      "panels": 13,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0887347796212481,
+      "sse": {
+        "archive": 0.0028161444913195055,
+        "exact": 0.0028161444913195055,
+        "oracle_fp32": 0.0027610850913917136
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.23422473155484624,
+      "sse": {
+        "archive": 0.029431635966162162,
+        "exact": 0.028272206415991263,
+        "oracle_fp32": 0.02822214011533953
+      }
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.o_proj.weight",
+      "category": "full-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.18858123232548962,
+      "sse": {
+        "archive": 0.04511440207188855,
+        "exact": 0.04501271654790173,
+        "oracle_fp32": 0.044983050213763566
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03938702314553666,
+      "sse": {
+        "archive": 0.005315458471159218,
+        "exact": 0.005288040334562538,
+        "oracle_fp32": 0.005276004798158073
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03644057577781723,
+      "sse": {
+        "archive": 0.004972541987228851,
+        "exact": 0.0048312193744664,
+        "oracle_fp32": 0.004821718313802882
+      }
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.o_proj.weight",
+      "category": "full-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03610566961926054,
+      "sse": {
+        "archive": 0.0075244079844338785,
+        "exact": 0.007499612452207316,
+        "oracle_fp32": 0.007491977924223897
+      }
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.o_proj.weight",
+      "category": "full-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03913575306160055,
+      "sse": {
+        "archive": 0.005189596559830534,
+        "exact": 0.005182265188523161,
+        "oracle_fp32": 0.005176809862555545
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04482057091081515,
+      "sse": {
+        "archive": 0.00601603981340304,
+        "exact": 0.005666756595019251,
+        "oracle_fp32": 0.005658239187556781
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.041470314666014474,
+      "sse": {
+        "archive": 0.006833578749876779,
+        "exact": 0.006777133151274484,
+        "oracle_fp32": 0.006771405835460107
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.4933873064124441,
+      "sse": {
+        "archive": 0.12790116139291285,
+        "exact": 0.12520423003076075,
+        "oracle_fp32": 0.12500188043239868
+      }
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.o_proj.weight",
+      "category": "full-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.023620521225893754,
+      "sse": {
+        "archive": 0.0034022680902126012,
+        "exact": 0.0033574453973415075,
+        "oracle_fp32": 0.0033300752470428368
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03817838537639773,
+      "sse": {
+        "archive": 0.004838497518960594,
+        "exact": 0.004786164640847801,
+        "oracle_fp32": 0.0047653634578401485
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04275930546305062,
+      "sse": {
+        "archive": 0.0056583049156415655,
+        "exact": 0.005531287417625208,
+        "oracle_fp32": 0.005515662332418287
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.044765074202700816,
+      "sse": {
+        "archive": 0.006305236766024791,
+        "exact": 0.006305236766024791,
+        "oracle_fp32": 0.006282707584362978
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0561914386460991,
+      "sse": {
+        "archive": 0.0084730925271721,
+        "exact": 0.008451158017894755,
+        "oracle_fp32": 0.008439421984793144
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.029692110837882757,
+      "sse": {
+        "archive": 0.00405251723665595,
+        "exact": 0.003978309453910589,
+        "oracle_fp32": 0.0039510658512892215
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.15098574003831633,
+      "sse": {
+        "archive": 0.019642911764543136,
+        "exact": 0.01930382094041594,
+        "oracle_fp32": 0.01929663673959832
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0460879366592053,
+      "sse": {
+        "archive": 0.006075398226130346,
+        "exact": 0.006057934065211157,
+        "oracle_fp32": 0.006023217180298264
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.16201380503480323,
+      "sse": {
+        "archive": 0.02781454336945899,
+        "exact": 0.027072107914136723,
+        "oracle_fp32": 0.027057207890874794
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.07047697487462301,
+      "sse": {
+        "archive": 0.010238375097401331,
+        "exact": 0.010147299200184534,
+        "oracle_fp32": 0.01012232324039149
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06787467161575478,
+      "sse": {
+        "archive": 0.008677722610627825,
+        "exact": 0.008677722610627825,
+        "oracle_fp32": 0.008665079256964156
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04604014687220115,
+      "sse": {
+        "archive": 0.007207571789422218,
+        "exact": 0.00704306296984214,
+        "oracle_fp32": 0.00702240819164775
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.10786223044851795,
+      "sse": {
+        "archive": 0.01788657536963001,
+        "exact": 0.017847593931946903,
+        "oracle_fp32": 0.017814492149484128
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.037340245664641,
+      "sse": {
+        "archive": 0.005590997160002331,
+        "exact": 0.005430720270201306,
+        "oracle_fp32": 0.005419625739816421
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06714843615268151,
+      "sse": {
+        "archive": 0.009358484589800042,
+        "exact": 0.009150464379533929,
+        "oracle_fp32": 0.009117953359297657
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.098850984406468,
+      "sse": {
+        "archive": 0.015168804955479231,
+        "exact": 0.014990467858311263,
+        "oracle_fp32": 0.01497475798431865
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04743880915339105,
+      "sse": {
+        "archive": 0.006496080633951351,
+        "exact": 0.006453403708292171,
+        "oracle_fp32": 0.006441516570351221
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03555052136825054,
+      "sse": {
+        "archive": 0.00534837102340191,
+        "exact": 0.0053483114187571346,
+        "oracle_fp32": 0.00532225275993021
+      }
+    },
+    {
+      "name": "model.language_model.layers.27.self_attn.o_proj.weight",
+      "category": "full-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.2078374254533628,
+      "sse": {
+        "archive": 0.04407354472368752,
+        "exact": 0.04404648421495949,
+        "oracle_fp32": 0.044001662690265946
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06952832615075977,
+      "sse": {
+        "archive": 0.01041017448602588,
+        "exact": 0.010243639108523439,
+        "oracle_fp32": 0.010235524291568255
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0678157020774961,
+      "sse": {
+        "archive": 0.008311252709972905,
+        "exact": 0.008304815408337163,
+        "oracle_fp32": 0.00828930436099708
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05926641295855006,
+      "sse": {
+        "archive": 0.015675509676384536,
+        "exact": 0.015458369955467788,
+        "oracle_fp32": 0.015450551851690034
+      }
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.o_proj.weight",
+      "category": "full-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.16594592887122417,
+      "sse": {
+        "archive": 0.01625655251700664,
+        "exact": 0.01625655251700664,
+        "oracle_fp32": 0.01622539114300502
+      }
+    },
+    {
+      "name": "model.language_model.layers.31.self_attn.o_proj.weight",
+      "category": "full-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04205051899498358,
+      "sse": {
+        "archive": 0.005185046201404475,
+        "exact": 0.0050720357949103345,
+        "oracle_fp32": 0.005064665019935856
+      }
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.o_proj.weight",
+      "category": "full-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.07327791862553568,
+      "sse": {
+        "archive": 0.012261418629350374,
+        "exact": 0.011859325695695588,
+        "oracle_fp32": 0.011851777821794342
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.11038728535004338,
+      "sse": {
+        "archive": 0.01385029136963567,
+        "exact": 0.013833244441229908,
+        "oracle_fp32": 0.013811622013130017
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.049002407428815786,
+      "sse": {
+        "archive": 0.005950747367933218,
+        "exact": 0.005905447837903921,
+        "oracle_fp32": 0.005893609565275846
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05031530332217926,
+      "sse": {
+        "archive": 0.0073395795787405405,
+        "exact": 0.00722734403262848,
+        "oracle_fp32": 0.007216762771257261
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0656517853940386,
+      "sse": {
+        "archive": 0.0097135415280718,
+        "exact": 0.009613167306270043,
+        "oracle_fp32": 0.009584925569587708
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.11348605862923566,
+      "sse": {
+        "archive": 0.022478468335351387,
+        "exact": 0.02221954575844709,
+        "oracle_fp32": 0.022203416791429755
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 1,
+      "signal": 0.0967157279192179,
+      "sse": {
+        "archive": 0.014010110968229128,
+        "exact": 0.013817945593473269,
+        "oracle_fp32": 0.013789955640729164
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.048847850390814074,
+      "sse": {
+        "archive": 0.007514890262029894,
+        "exact": 0.007457550593755968,
+        "oracle_fp32": 0.007439204408473064
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0409489626811137,
+      "sse": {
+        "archive": 0.006014143936454275,
+        "exact": 0.006014143936454275,
+        "oracle_fp32": 0.005996281900235671
+      }
+    },
+    {
+      "name": "mtp.layers.0.self_attn.o_proj.weight",
+      "category": "multi-token-prediction",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0898245079570188,
+      "sse": {
+        "archive": 0.020159493213213864,
+        "exact": 0.020044098620928708,
+        "oracle_fp32": 0.02003418645539296
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.031136226974368242,
+      "sse": {
+        "archive": 0.0038635257109405075,
+        "exact": 0.003840875945925859,
+        "oracle_fp32": 0.0038104456362202657
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05276631155720679,
+      "sse": {
+        "archive": 0.008041370303544682,
+        "exact": 0.007978070170793217,
+        "oracle_fp32": 0.007972249224837046
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03283359049781964,
+      "sse": {
+        "archive": 0.004589452733842592,
+        "exact": 0.0045552396677415175,
+        "oracle_fp32": 0.004519977752705517
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06422705693739772,
+      "sse": {
+        "archive": 0.008812499480427505,
+        "exact": 0.008772325949848891,
+        "oracle_fp32": 0.008753865997607932
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.07922975933939824,
+      "sse": {
+        "archive": 0.012903439168042041,
+        "exact": 0.012821303967541553,
+        "oracle_fp32": 0.012814753987171329
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.059296605237477706,
+      "sse": {
+        "archive": 0.007364747174733566,
+        "exact": 0.0072205039343771205,
+        "oracle_fp32": 0.007209320647631658
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.07166465533697419,
+      "sse": {
+        "archive": 0.01249369395696931,
+        "exact": 0.012490415701506663,
+        "oracle_fp32": 0.012484504106964032
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.029619304400114288,
+      "sse": {
+        "archive": 0.0045302789026777646,
+        "exact": 0.004481164675382843,
+        "oracle_fp32": 0.004450348431398709
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.09203193787152486,
+      "sse": {
+        "archive": 0.012343984876224567,
+        "exact": 0.011883837018558552,
+        "oracle_fp32": 0.011866923089951086
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04747064309538018,
+      "sse": {
+        "archive": 0.006063117555981989,
+        "exact": 0.0059778233093084054,
+        "oracle_fp32": 0.005957461408970424
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0813694157889131,
+      "sse": {
+        "archive": 0.014945701627993913,
+        "exact": 0.0149207868864778,
+        "oracle_fp32": 0.014896453260521199
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03608490377882845,
+      "sse": {
+        "archive": 0.005529595913685625,
+        "exact": 0.005499435963429278,
+        "oracle_fp32": 0.005483421854815163
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.linear_attn.out_proj.weight",
+      "category": "linear-attention",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.051244999890116105,
+      "sse": {
+        "archive": 0.008140589718607316,
+        "exact": 0.008112813954141984,
+        "oracle_fp32": 0.0080966259199002
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.linear_attn.in_proj_z.weight",
+      "category": "linear-attention",
+      "panels": 11,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06270138559284533,
+      "sse": {
+        "archive": 0.009339373683360463,
+        "exact": 0.009322445964244253,
+        "oracle_fp32": 0.009312301433562863
+      }
+    },
+    {
+      "name": "model.visual.merger.linear_fc2.weight",
+      "category": "vision",
+      "panels": 10,
+      "rows": 2560,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08258019377080927,
+      "sse": {
+        "archive": 0.01146136213628779,
+        "exact": 0.011439427627010446,
+        "oracle_fp32": 0.011428133206727722
+      }
+    },
+    {
+      "name": "model.visual.blocks.0.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05751589737337781,
+      "sse": {
+        "archive": 0.007095851520716678,
+        "exact": 0.006773688415705692,
+        "oracle_fp32": 0.006764754660794806
+      }
+    },
+    {
+      "name": "model.visual.blocks.0.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.047002448152852594,
+      "sse": {
+        "archive": 0.008021248888326227,
+        "exact": 0.007960332941365778,
+        "oracle_fp32": 0.007945733496465102
+      }
+    },
+    {
+      "name": "model.visual.blocks.1.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.07005432347636997,
+      "sse": {
+        "archive": 0.011989385884817239,
+        "exact": 0.011887223523672219,
+        "oracle_fp32": 0.011865721580776346
+      }
+    },
+    {
+      "name": "model.visual.blocks.1.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0423237336049489,
+      "sse": {
+        "archive": 0.00695332411627092,
+        "exact": 0.00695332411627092,
+        "oracle_fp32": 0.006941363259000328
+      }
+    },
+    {
+      "name": "model.visual.blocks.10.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03494898886492592,
+      "sse": {
+        "archive": 0.004541142890957417,
+        "exact": 0.00445006699374062,
+        "oracle_fp32": 0.004432569435457815
+      }
+    },
+    {
+      "name": "model.visual.blocks.10.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02304147127711076,
+      "sse": {
+        "archive": 0.0029989922388722334,
+        "exact": 0.0029873693331410323,
+        "oracle_fp32": 0.0029784058211189653
+      }
+    },
+    {
+      "name": "model.visual.blocks.11.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05667443274069228,
+      "sse": {
+        "archive": 0.00752331017065444,
+        "exact": 0.00752331017065444,
+        "oracle_fp32": 0.007505040537225217
+      }
+    },
+    {
+      "name": "model.visual.blocks.11.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02343026384329505,
+      "sse": {
+        "archive": 0.0034525154492826005,
+        "exact": 0.0033655522725553055,
+        "oracle_fp32": 0.0033582875851293995
+      }
+    },
+    {
+      "name": "model.visual.blocks.12.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04301551219850808,
+      "sse": {
+        "archive": 0.005645605296194844,
+        "exact": 0.005616220206320577,
+        "oracle_fp32": 0.005604277859796937
+      }
+    },
+    {
+      "name": "model.visual.blocks.12.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02453767442003496,
+      "sse": {
+        "archive": 0.0031853535105348385,
+        "exact": 0.0030579783846498287,
+        "oracle_fp32": 0.003048105176218988
+      }
+    },
+    {
+      "name": "model.visual.blocks.13.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02639983903351606,
+      "sse": {
+        "archive": 0.003687548746498237,
+        "exact": 0.0036542297500687937,
+        "oracle_fp32": 0.003649447684592644
+      }
+    },
+    {
+      "name": "model.visual.blocks.13.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02132108672464028,
+      "sse": {
+        "archive": 0.0029266165097965313,
+        "exact": 0.0028771148523105694,
+        "oracle_fp32": 0.0028560010903170953
+      }
+    },
+    {
+      "name": "model.visual.blocks.14.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.029133231503692514,
+      "sse": {
+        "archive": 0.004095525605407602,
+        "exact": 0.004046649796691781,
+        "oracle_fp32": 0.004029827574353941
+      }
+    },
+    {
+      "name": "model.visual.blocks.14.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02455274888166059,
+      "sse": {
+        "archive": 0.004272477113090645,
+        "exact": 0.004201786004387031,
+        "oracle_fp32": 0.004192757067443801
+      }
+    },
+    {
+      "name": "model.visual.blocks.15.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03612351681590553,
+      "sse": {
+        "archive": 0.004376354473833999,
+        "exact": 0.004347684639697036,
+        "oracle_fp32": 0.004330315959333345
+      }
+    },
+    {
+      "name": "model.visual.blocks.15.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04008936528407503,
+      "sse": {
+        "archive": 0.005870279113878496,
+        "exact": 0.005860980789293535,
+        "oracle_fp32": 0.0058356212205756324
+      }
+    },
+    {
+      "name": "model.visual.blocks.16.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0223269831651578,
+      "sse": {
+        "archive": 0.0031431686395535507,
+        "exact": 0.0031236183160672226,
+        "oracle_fp32": 0.003111480789905522
+      }
+    },
+    {
+      "name": "model.visual.blocks.16.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.030885923816185823,
+      "sse": {
+        "archive": 0.004454840136986604,
+        "exact": 0.004315246058922639,
+        "oracle_fp32": 0.004304490732742602
+      }
+    },
+    {
+      "name": "model.visual.blocks.17.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.029632593764290505,
+      "sse": {
+        "archive": 0.004273916853890114,
+        "exact": 0.004169847144112282,
+        "oracle_fp32": 0.004148602104912436
+      }
+    },
+    {
+      "name": "model.visual.blocks.17.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.028038259048344116,
+      "sse": {
+        "archive": 0.003515537280918579,
+        "exact": 0.003495808143497925,
+        "oracle_fp32": 0.003483153847607309
+      }
+    },
+    {
+      "name": "model.visual.blocks.18.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.024244987420388497,
+      "sse": {
+        "archive": 0.003759437255212106,
+        "exact": 0.0037242705147946253,
+        "oracle_fp32": 0.0036984242644945826
+      }
+    },
+    {
+      "name": "model.visual.blocks.18.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.026724546726654808,
+      "sse": {
+        "archive": 0.0033598239979255595,
+        "exact": 0.0033485587200630107,
+        "oracle_fp32": 0.003332632044382295
+      }
+    },
+    {
+      "name": "model.visual.blocks.19.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.026698873886061847,
+      "sse": {
+        "archive": 0.003839419731093585,
+        "exact": 0.0038134917106162902,
+        "oracle_fp32": 0.0038085781587640253
+      }
+    },
+    {
+      "name": "model.visual.blocks.19.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.029608451090098242,
+      "sse": {
+        "archive": 0.004665158949137549,
+        "exact": 0.004638456068278174,
+        "oracle_fp32": 0.004626974282802492
+      }
+    },
+    {
+      "name": "model.visual.blocks.2.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03931867463343508,
+      "sse": {
+        "archive": 0.005263016948632071,
+        "exact": 0.00499121976845629,
+        "oracle_fp32": 0.004983383228549139
+      }
+    },
+    {
+      "name": "model.visual.blocks.2.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03631424294923136,
+      "sse": {
+        "archive": 0.00599240647767374,
+        "exact": 0.0059101520678837005,
+        "oracle_fp32": 0.005897078240289548
+      }
+    },
+    {
+      "name": "model.visual.blocks.20.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03486917419741076,
+      "sse": {
+        "archive": 0.005752305224632437,
+        "exact": 0.005735258296226675,
+        "oracle_fp32": 0.005726614156688914
+      }
+    },
+    {
+      "name": "model.visual.blocks.20.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02801497960990673,
+      "sse": {
+        "archive": 0.0040086128801704035,
+        "exact": 0.003940425166547357,
+        "oracle_fp32": 0.003919057512565846
+      }
+    },
+    {
+      "name": "model.visual.blocks.21.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.027804482993815327,
+      "sse": {
+        "archive": 0.0038264284703473095,
+        "exact": 0.0037913213345746044,
+        "oracle_fp32": 0.0037708803692737686
+      }
+    },
+    {
+      "name": "model.visual.blocks.21.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.028181079735986714,
+      "sse": {
+        "archive": 0.003910545220605854,
+        "exact": 0.003824714532129292,
+        "oracle_fp32": 0.0038140336132858987
+      }
+    },
+    {
+      "name": "model.visual.blocks.22.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.027580115234798086,
+      "sse": {
+        "archive": 0.00359466973537792,
+        "exact": 0.00359466973537792,
+        "oracle_fp32": 0.0035788153018885905
+      }
+    },
+    {
+      "name": "model.visual.blocks.22.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.029266250223599855,
+      "sse": {
+        "archive": 0.0041797281212438975,
+        "exact": 0.004127276033841554,
+        "oracle_fp32": 0.004111391481240408
+      }
+    },
+    {
+      "name": "model.visual.blocks.23.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02915791174952176,
+      "sse": {
+        "archive": 0.003716980429331329,
+        "exact": 0.0037150730806985166,
+        "oracle_fp32": 0.0037002164664955645
+      }
+    },
+    {
+      "name": "model.visual.blocks.23.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01767787857170333,
+      "sse": {
+        "archive": 0.0026304475795768667,
+        "exact": 0.0026304475795768667,
+        "oracle_fp32": 0.002619858480421678
+      }
+    },
+    {
+      "name": "model.visual.blocks.3.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.041089792178254925,
+      "sse": {
+        "archive": 0.004419934378248058,
+        "exact": 0.00427676402149757,
+        "oracle_fp32": 0.004270773790124549
+      }
+    },
+    {
+      "name": "model.visual.blocks.3.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04014240467677155,
+      "sse": {
+        "archive": 0.006559955717420962,
+        "exact": 0.006376194597578433,
+        "oracle_fp32": 0.006363201455411709
+      }
+    },
+    {
+      "name": "model.visual.blocks.4.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.053225337357403646,
+      "sse": {
+        "archive": 0.005790053696514974,
+        "exact": 0.0056115973900574545,
+        "oracle_fp32": 0.005599242704470165
+      }
+    },
+    {
+      "name": "model.visual.blocks.4.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04288001403074304,
+      "sse": {
+        "archive": 0.006142572014141479,
+        "exact": 0.006054595558453002,
+        "oracle_fp32": 0.00604220793034579
+      }
+    },
+    {
+      "name": "model.visual.blocks.5.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0584439501108136,
+      "sse": {
+        "archive": 0.00829999297275208,
+        "exact": 0.008026646071812138,
+        "oracle_fp32": 0.008016445719103163
+      }
+    },
+    {
+      "name": "model.visual.blocks.5.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03952336395656175,
+      "sse": {
+        "archive": 0.005571246990314194,
+        "exact": 0.0054389246789128265,
+        "oracle_fp32": 0.005423078893596699
+      }
+    },
+    {
+      "name": "model.visual.blocks.6.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.07840098274391494,
+      "sse": {
+        "archive": 0.011257542497332906,
+        "exact": 0.011119498140033102,
+        "oracle_fp32": 0.011095348357207189
+      }
+    },
+    {
+      "name": "model.visual.blocks.6.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04036472141183367,
+      "sse": {
+        "archive": 0.005254486197600272,
+        "exact": 0.005207517737517264,
+        "oracle_fp32": 0.005198631721542792
+      }
+    },
+    {
+      "name": "model.visual.blocks.7.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03619688059643522,
+      "sse": {
+        "archive": 0.0047631790812374675,
+        "exact": 0.004709534900939616,
+        "oracle_fp32": 0.0046897508009121685
+      }
+    },
+    {
+      "name": "model.visual.blocks.7.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02408604460765673,
+      "sse": {
+        "archive": 0.0038142665009672783,
+        "exact": 0.0038037760834868095,
+        "oracle_fp32": 0.0037817813179250115
+      }
+    },
+    {
+      "name": "model.visual.blocks.8.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05821349202096826,
+      "sse": {
+        "archive": 0.007475991830233397,
+        "exact": 0.007459183320406737,
+        "oracle_fp32": 0.007432247061097446
+      }
+    },
+    {
+      "name": "model.visual.blocks.8.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.028739862843963238,
+      "sse": {
+        "archive": 0.004271440907928081,
+        "exact": 0.004189901753875347,
+        "oracle_fp32": 0.004180874093474488
+      }
+    },
+    {
+      "name": "model.visual.blocks.9.mlp.linear_fc1.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 4096,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.050409558191176984,
+      "sse": {
+        "archive": 0.006508591546889875,
+        "exact": 0.006473544015761945,
+        "oracle_fp32": 0.006439459144073118
+      }
+    },
+    {
+      "name": "model.visual.blocks.9.mlp.linear_fc2.weight",
+      "category": "vision",
+      "panels": 4,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.024736104955991323,
+      "sse": {
+        "archive": 0.0035516605285010883,
+        "exact": 0.0034299478438697406,
+        "oracle_fp32": 0.003421198757592227
+      }
+    },
+    {
+      "name": "model.visual.blocks.0.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.024191066823505025,
+      "sse": {
+        "archive": 0.004105553231738668,
+        "exact": 0.0040850492339359334,
+        "oracle_fp32": 0.004080452634397925
+      }
+    },
+    {
+      "name": "model.visual.blocks.1.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.10784801180608383,
+      "sse": {
+        "archive": 0.01702138121373764,
+        "exact": 0.016605102374626313,
+        "oracle_fp32": 0.016588250942677452
+      }
+    },
+    {
+      "name": "model.visual.blocks.10.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04900802424501549,
+      "sse": {
+        "archive": 0.006496680289021839,
+        "exact": 0.006481898337117542,
+        "oracle_fp32": 0.006463231747776686
+      }
+    },
+    {
+      "name": "model.visual.blocks.11.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.045460503204594715,
+      "sse": {
+        "archive": 0.005549352272282704,
+        "exact": 0.00545797835184203,
+        "oracle_fp32": 0.005438509226882096
+      }
+    },
+    {
+      "name": "model.visual.blocks.12.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.049708346863098996,
+      "sse": {
+        "archive": 0.005519012947388546,
+        "exact": 0.0054595275119027065,
+        "oracle_fp32": 0.005432282816159304
+      }
+    },
+    {
+      "name": "model.visual.blocks.13.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.034870284631324466,
+      "sse": {
+        "archive": 0.00464166982419556,
+        "exact": 0.004626053407264408,
+        "oracle_fp32": 0.004610717142838914
+      }
+    },
+    {
+      "name": "model.visual.blocks.14.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04326233360747267,
+      "sse": {
+        "archive": 0.006482810711659681,
+        "exact": 0.006302685475148451,
+        "oracle_fp32": 0.00629418934701931
+      }
+    },
+    {
+      "name": "model.visual.blocks.15.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03806746285499685,
+      "sse": {
+        "archive": 0.005434158259049582,
+        "exact": 0.005329373293534445,
+        "oracle_fp32": 0.0053213464433931705
+      }
+    },
+    {
+      "name": "model.visual.blocks.16.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0411771924527784,
+      "sse": {
+        "archive": 0.005694666627277911,
+        "exact": 0.005635479215015948,
+        "oracle_fp32": 0.005619799968351557
+      }
+    },
+    {
+      "name": "model.visual.blocks.17.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.030721976532110062,
+      "sse": {
+        "archive": 0.00451011873639473,
+        "exact": 0.004357292427190629,
+        "oracle_fp32": 0.0043380124943649965
+      }
+    },
+    {
+      "name": "model.visual.blocks.18.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04023333195215173,
+      "sse": {
+        "archive": 0.005151408944186642,
+        "exact": 0.005109804902133419,
+        "oracle_fp32": 0.005083662809285987
+      }
+    },
+    {
+      "name": "model.visual.blocks.19.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.027631752856905223,
+      "sse": {
+        "archive": 0.003730886348421336,
+        "exact": 0.0037296942555258283,
+        "oracle_fp32": 0.003705275252868065
+      }
+    },
+    {
+      "name": "model.visual.blocks.2.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.09387662364503058,
+      "sse": {
+        "archive": 0.014343106284343321,
+        "exact": 0.014319502845012266,
+        "oracle_fp32": 0.014299781308068357
+      }
+    },
+    {
+      "name": "model.visual.blocks.20.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03272873535843246,
+      "sse": {
+        "archive": 0.00440776720733993,
+        "exact": 0.004246179015353846,
+        "oracle_fp32": 0.004227489662333147
+      }
+    },
+    {
+      "name": "model.visual.blocks.21.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03737573561020561,
+      "sse": {
+        "archive": 0.005027400820929486,
+        "exact": 0.004881607859808881,
+        "oracle_fp32": 0.004852354872952821
+      }
+    },
+    {
+      "name": "model.visual.blocks.22.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.030025870257308185,
+      "sse": {
+        "archive": 0.004520267897536456,
+        "exact": 0.004350990706374347,
+        "oracle_fp32": 0.004340485123346258
+      }
+    },
+    {
+      "name": "model.visual.blocks.23.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03643873671423137,
+      "sse": {
+        "archive": 0.0048589442146891315,
+        "exact": 0.004755708969938155,
+        "oracle_fp32": 0.004746169563967602
+      }
+    },
+    {
+      "name": "model.visual.blocks.3.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06811343477698983,
+      "sse": {
+        "archive": 0.010800946221081631,
+        "exact": 0.010650384888378994,
+        "oracle_fp32": 0.01063121207721772
+      }
+    },
+    {
+      "name": "model.visual.blocks.4.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0627883476482225,
+      "sse": {
+        "archive": 0.008216242240507654,
+        "exact": 0.007785598682005457,
+        "oracle_fp32": 0.007761129898247707
+      }
+    },
+    {
+      "name": "model.visual.blocks.5.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04452979049915484,
+      "sse": {
+        "archive": 0.005935127355996883,
+        "exact": 0.005788499929849422,
+        "oracle_fp32": 0.005783116331036953
+      }
+    },
+    {
+      "name": "model.visual.blocks.6.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.07203313076115592,
+      "sse": {
+        "archive": 0.010405742760667636,
+        "exact": 0.010184967156419589,
+        "oracle_fp32": 0.010160482303131727
+      }
+    },
+    {
+      "name": "model.visual.blocks.7.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.040934217189789734,
+      "sse": {
+        "archive": 0.005038213943482361,
+        "exact": 0.005038094734192811,
+        "oracle_fp32": 0.0050057124015874845
+      }
+    },
+    {
+      "name": "model.visual.blocks.8.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03198560022839558,
+      "sse": {
+        "archive": 0.005130727524843337,
+        "exact": 0.005109567875948073,
+        "oracle_fp32": 0.005102683704532141
+      }
+    },
+    {
+      "name": "model.visual.blocks.9.attn.qkv.weight",
+      "category": "vision",
+      "panels": 3,
+      "rows": 3072,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04426200733678343,
+      "sse": {
+        "archive": 0.0064714704562902625,
+        "exact": 0.006430402856040018,
+        "oracle_fp32": 0.00641406283599939
+      }
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.k_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.025153326377221674,
+      "sse": {
+        "archive": 0.0037397318928924506,
+        "exact": 0.0037348443120208685,
+        "oracle_fp32": 0.0037108901912500554
+      }
+    },
+    {
+      "name": "model.language_model.layers.11.self_attn.v_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03462662841371866,
+      "sse": {
+        "archive": 0.005227948680442296,
+        "exact": 0.005146886363547765,
+        "oracle_fp32": 0.005133772469136634
+      }
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.k_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03398352225963208,
+      "sse": {
+        "archive": 0.005067520939746828,
+        "exact": 0.004943304860034914,
+        "oracle_fp32": 0.004915383315071179
+      }
+    },
+    {
+      "name": "model.language_model.layers.19.self_attn.v_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03387594907417224,
+      "sse": {
+        "archive": 0.004395909000777465,
+        "exact": 0.004310197521590453,
+        "oracle_fp32": 0.0043070628055326245
+      }
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.k_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01800224203094558,
+      "sse": {
+        "archive": 0.00293782371505813,
+        "exact": 0.002899557533112329,
+        "oracle_fp32": 0.0028876145483195574
+      }
+    },
+    {
+      "name": "model.language_model.layers.23.self_attn.v_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04288348551131094,
+      "sse": {
+        "archive": 0.006532847836979272,
+        "exact": 0.006489932492740991,
+        "oracle_fp32": 0.006485083460786067
+      }
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.k_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.039114945320321226,
+      "sse": {
+        "archive": 0.005760424522591734,
+        "exact": 0.005607002166939878,
+        "oracle_fp32": 0.005572438902362183
+      }
+    },
+    {
+      "name": "model.language_model.layers.15.self_attn.v_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03061791239572642,
+      "sse": {
+        "archive": 0.004475970848332622,
+        "exact": 0.004475970848332622,
+        "oracle_fp32": 0.004459856988583638
+      }
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.k_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.053270173594910375,
+      "sse": {
+        "archive": 0.007627201602417699,
+        "exact": 0.00749994568582224,
+        "oracle_fp32": 0.007481179716747735
+      }
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.v_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02054745012509329,
+      "sse": {
+        "archive": 0.002710789978380035,
+        "exact": 0.002701968490953277,
+        "oracle_fp32": 0.002685843159125708
+      }
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.k_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.049159696164711164,
+      "sse": {
+        "archive": 0.007930328908546613,
+        "exact": 0.007899096074684309,
+        "oracle_fp32": 0.007876373372428011
+      }
+    },
+    {
+      "name": "model.language_model.layers.7.self_attn.v_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03648881662799397,
+      "sse": {
+        "archive": 0.005062774309649853,
+        "exact": 0.005045727381244092,
+        "oracle_fp32": 0.0050138886124931475
+      }
+    },
+    {
+      "name": "model.language_model.layers.31.self_attn.k_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.025107857833063463,
+      "sse": {
+        "archive": 0.004209158072626451,
+        "exact": 0.004143235335504869,
+        "oracle_fp32": 0.00412148851130191
+      }
+    },
+    {
+      "name": "model.language_model.layers.31.self_attn.v_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.11481219737106585,
+      "sse": {
+        "archive": 0.015871169252932305,
+        "exact": 0.015843989534914726,
+        "oracle_fp32": 0.015787254685509327
+      }
+    },
+    {
+      "name": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04171135311207763,
+      "sse": {
+        "archive": 0.007334076214647212,
+        "exact": 0.007330201912736811,
+        "oracle_fp32": 0.007301261065315982
+      }
+    },
+    {
+      "name": "model.language_model.layers.27.self_attn.v_proj.weight",
+      "category": "full-attention",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.09233629550840305,
+      "sse": {
+        "archive": 0.012689708136576883,
+        "exact": 0.012476710938472024,
+        "oracle_fp32": 0.012467063585251958
+      }
+    },
+    {
+      "name": "mtp.layers.0.self_attn.k_proj.weight",
+      "category": "multi-token-prediction",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.031583811028795594,
+      "sse": {
+        "archive": 0.004814411385851258,
+        "exact": 0.004794741853075379,
+        "oracle_fp32": 0.004775460965783473
+      }
+    },
+    {
+      "name": "mtp.layers.0.self_attn.v_proj.weight",
+      "category": "multi-token-prediction",
+      "panels": 3,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.1480124596027963,
+      "sse": {
+        "archive": 0.024396777477704745,
+        "exact": 0.0243363383679025,
+        "oracle_fp32": 0.024301812796457198
+      }
+    },
+    {
+      "name": "model.visual.pos_embed.weight",
+      "category": "embedding",
+      "panels": 3,
+      "rows": 2304,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 1.2555449070646887,
+      "sse": {
+        "archive": 0.21509361884142209,
+        "exact": 0.21220875403429318,
+        "oracle_fp32": 0.2120254106391211
+      }
+    },
+    {
+      "name": "model.visual.patch_embed.proj.weight",
+      "category": "embedding",
+      "panels": 2,
+      "rows": 1024,
+      "sampled_blocks": 6,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.010574927390337052,
+      "sse": {
+        "archive": 0.0014258230335713051,
+        "exact": 0.001411160290956559,
+        "oracle_fp32": 0.0014013759554967118
+      }
+    },
+    {
+      "name": "model.visual.blocks.0.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.035624666954390705,
+      "sse": {
+        "archive": 0.005031510139815509,
+        "exact": 0.004855199600569904,
+        "oracle_fp32": 0.0048510521785985975
+      }
+    },
+    {
+      "name": "model.visual.blocks.1.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.013313809879036853,
+      "sse": {
+        "archive": 0.0018360414578637574,
+        "exact": 0.0018124380185327027,
+        "oracle_fp32": 0.001801597980072971
+      }
+    },
+    {
+      "name": "model.visual.blocks.10.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.015492183827745976,
+      "sse": {
+        "archive": 0.002060992383349003,
+        "exact": 0.0018929668897271767,
+        "oracle_fp32": 0.0018868088583294694
+      }
+    },
+    {
+      "name": "model.visual.blocks.11.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.014655104440180367,
+      "sse": {
+        "archive": 0.0019228370604196243,
+        "exact": 0.0018973262724557571,
+        "oracle_fp32": 0.0018938644382619832
+      }
+    },
+    {
+      "name": "model.visual.blocks.12.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.009028398832981566,
+      "sse": {
+        "archive": 0.0012164352747845442,
+        "exact": 0.001193368277256468,
+        "oracle_fp32": 0.0011893831740031101
+      }
+    },
+    {
+      "name": "model.visual.blocks.13.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.012409483872033888,
+      "sse": {
+        "archive": 0.0018024797063844744,
+        "exact": 0.0017988438230531756,
+        "oracle_fp32": 0.0017911518325386252
+      }
+    },
+    {
+      "name": "model.visual.blocks.14.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.012398311183460464,
+      "sse": {
+        "archive": 0.00143040089369606,
+        "exact": 0.0014034595942575834,
+        "oracle_fp32": 0.001398589676395114
+      }
+    },
+    {
+      "name": "model.visual.blocks.15.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01538890425314321,
+      "sse": {
+        "archive": 0.0023023468648375456,
+        "exact": 0.0022571665440977995,
+        "oracle_fp32": 0.0022392066825976456
+      }
+    },
+    {
+      "name": "model.visual.blocks.16.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.017286118720221566,
+      "sse": {
+        "archive": 0.0019672481757879723,
+        "exact": 0.0019672481757879723,
+        "oracle_fp32": 0.0019651965672783586
+      }
+    },
+    {
+      "name": "model.visual.blocks.17.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.019815232153632678,
+      "sse": {
+        "archive": 0.0023192423541331664,
+        "exact": 0.002300288077094592,
+        "oracle_fp32": 0.0022943392176307106
+      }
+    },
+    {
+      "name": "model.visual.blocks.18.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.018880638003793138,
+      "sse": {
+        "archive": 0.0029228652720121318,
+        "exact": 0.0029228652720121318,
+        "oracle_fp32": 0.0029151363573057636
+      }
+    },
+    {
+      "name": "model.visual.blocks.19.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.012406471945723752,
+      "sse": {
+        "archive": 0.001666191794356564,
+        "exact": 0.0016567742604820523,
+        "oracle_fp32": 0.0016491145676786707
+      }
+    },
+    {
+      "name": "model.visual.blocks.2.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.011138881596707506,
+      "sse": {
+        "archive": 0.001494254025601549,
+        "exact": 0.0014263047305576038,
+        "oracle_fp32": 0.0014075825640301742
+      }
+    },
+    {
+      "name": "model.visual.blocks.20.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.012670782251721135,
+      "sse": {
+        "archive": 0.0019322902396972097,
+        "exact": 0.0018936664298827566,
+        "oracle_fp32": 0.0018881025583052276
+      }
+    },
+    {
+      "name": "model.visual.blocks.21.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0235452832748706,
+      "sse": {
+        "archive": 0.003376859622221673,
+        "exact": 0.0033581437637622003,
+        "oracle_fp32": 0.003354884040856949
+      }
+    },
+    {
+      "name": "model.visual.blocks.22.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.013766775949481058,
+      "sse": {
+        "archive": 0.0025274857120543004,
+        "exact": 0.0025066240863829137,
+        "oracle_fp32": 0.0025019819036449916
+      }
+    },
+    {
+      "name": "model.visual.blocks.23.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02588758037796879,
+      "sse": {
+        "archive": 0.0033617930244531635,
+        "exact": 0.003326030237587929,
+        "oracle_fp32": 0.003314584710530621
+      }
+    },
+    {
+      "name": "model.visual.blocks.3.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.012287307810765924,
+      "sse": {
+        "archive": 0.0017640481710259337,
+        "exact": 0.0017291794538323302,
+        "oracle_fp32": 0.0017236767143289818
+      }
+    },
+    {
+      "name": "model.visual.blocks.4.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.011280234460173233,
+      "sse": {
+        "archive": 0.0013629752438646392,
+        "exact": 0.001356537942228897,
+        "oracle_fp32": 0.0013480200337078717
+      }
+    },
+    {
+      "name": "model.visual.blocks.5.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01702267369546462,
+      "sse": {
+        "archive": 0.0022573514870600775,
+        "exact": 0.0022573514870600775,
+        "oracle_fp32": 0.0022500828768508693
+      }
+    },
+    {
+      "name": "model.visual.blocks.6.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.011208480414325095,
+      "sse": {
+        "archive": 0.0017579851712525851,
+        "exact": 0.0017579851712525851,
+        "oracle_fp32": 0.001751840066204958
+      }
+    },
+    {
+      "name": "model.visual.blocks.7.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.012541592229595722,
+      "sse": {
+        "archive": 0.0016339422356992372,
+        "exact": 0.0016080738198667177,
+        "oracle_fp32": 0.0016057559310771036
+      }
+    },
+    {
+      "name": "model.visual.blocks.8.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.016549146281761296,
+      "sse": {
+        "archive": 0.0019259811511460612,
+        "exact": 0.0018774629702988932,
+        "oracle_fp32": 0.001865536242380745
+      }
+    },
+    {
+      "name": "model.visual.blocks.9.attn.proj.weight",
+      "category": "vision",
+      "panels": 1,
+      "rows": 1024,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01056008927480434,
+      "sse": {
+        "archive": 0.0014378964151546825,
+        "exact": 0.0014378964151546825,
+        "oracle_fp32": 0.0014356397353639822
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04296137453531301,
+      "sse": {
+        "archive": 0.007054582848301294,
+        "exact": 0.007015482201328638,
+        "oracle_fp32": 0.007012421889044204
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08093768819526304,
+      "sse": {
+        "archive": 0.0128208444948541,
+        "exact": 0.01217079623893369,
+        "oracle_fp32": 0.012161525059879136
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03017539226129884,
+      "sse": {
+        "archive": 0.00409824096277589,
+        "exact": 0.00409824096277589,
+        "oracle_fp32": 0.00408369902511253
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04829240458719042,
+      "sse": {
+        "archive": 0.006343847687166004,
+        "exact": 0.006343847687166004,
+        "oracle_fp32": 0.0063245738270382434
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03226074663194822,
+      "sse": {
+        "archive": 0.004368872318593731,
+        "exact": 0.004343599949208965,
+        "oracle_fp32": 0.004343110784259388
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06685029095388018,
+      "sse": {
+        "archive": 0.009195790946250781,
+        "exact": 0.009115324675804004,
+        "oracle_fp32": 0.00911036467859453
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.025117653278357466,
+      "sse": {
+        "archive": 0.003969925312048872,
+        "exact": 0.0036839422264165478,
+        "oracle_fp32": 0.0036722167653599385
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05711625915523655,
+      "sse": {
+        "archive": 0.010347593841515845,
+        "exact": 0.010254729804955787,
+        "oracle_fp32": 0.010218179197659305
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.028488445383118233,
+      "sse": {
+        "archive": 0.003869819742249092,
+        "exact": 0.0038506866512761917,
+        "oracle_fp32": 0.003834724375007149
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.031065531941749214,
+      "sse": {
+        "archive": 0.004268594952918647,
+        "exact": 0.00415153143057978,
+        "oracle_fp32": 0.0041391801235359975
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.026324121832885794,
+      "sse": {
+        "archive": 0.0032753633261108916,
+        "exact": 0.0032753633261108916,
+        "oracle_fp32": 0.0032695559270855
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05075262300670147,
+      "sse": {
+        "archive": 0.007469875738024712,
+        "exact": 0.007469875738024712,
+        "oracle_fp32": 0.007454326483779257
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05316385802689183,
+      "sse": {
+        "archive": 0.010539622873693588,
+        "exact": 0.010539622873693588,
+        "oracle_fp32": 0.010527674758635502
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08308437908999622,
+      "sse": {
+        "archive": 0.010898624313995242,
+        "exact": 0.01053503598086536,
+        "oracle_fp32": 0.010529647650929494
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.009877830438199453,
+      "sse": {
+        "archive": 0.0015240010543493554,
+        "exact": 0.0015240010543493554,
+        "oracle_fp32": 0.0015173725876029749
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.041164865338942036,
+      "sse": {
+        "archive": 0.006675710523268208,
+        "exact": 0.006675710523268208,
+        "oracle_fp32": 0.006657671757730205
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.024860868445330198,
+      "sse": {
+        "archive": 0.0031095838460259984,
+        "exact": 0.0031095838460259984,
+        "oracle_fp32": 0.003098498998271717
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.047817142313888894,
+      "sse": {
+        "archive": 0.00728467256443821,
+        "exact": 0.00728467256443821,
+        "oracle_fp32": 0.007265363348824693
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.023014812741394053,
+      "sse": {
+        "archive": 0.005608110699768076,
+        "exact": 0.005585639748687754,
+        "oracle_fp32": 0.005574927788940164
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0389035321479696,
+      "sse": {
+        "archive": 0.008626279950703974,
+        "exact": 0.008471784711446162,
+        "oracle_fp32": 0.008467407575777875
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 1,
+      "signal": 0.011262083582550986,
+      "sse": {
+        "archive": 0.0018589740320749115,
+        "exact": 0.0018495863005227875,
+        "oracle_fp32": 0.0018357648010638326
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04151120691676624,
+      "sse": {
+        "archive": 0.007120280555682257,
+        "exact": 0.007061391166644171,
+        "oracle_fp32": 0.007055701744314174
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.018901411056731376,
+      "sse": {
+        "archive": 0.0029102001192313764,
+        "exact": 0.0029102001192313764,
+        "oracle_fp32": 0.002902594877681187
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.048315225639271375,
+      "sse": {
+        "archive": 0.008093236484455701,
+        "exact": 0.007924912967609998,
+        "oracle_fp32": 0.007917252044890431
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.037142446690268116,
+      "sse": {
+        "archive": 0.005829861813253956,
+        "exact": 0.005737653427786427,
+        "oracle_fp32": 0.005729152460067985
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06345472487737425,
+      "sse": {
+        "archive": 0.008714593976037577,
+        "exact": 0.008547522156732157,
+        "oracle_fp32": 0.008540549726357219
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.043112408172873984,
+      "sse": {
+        "archive": 0.008161466371802817,
+        "exact": 0.008032958757667075,
+        "oracle_fp32": 0.008018908735682248
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04996854529963457,
+      "sse": {
+        "archive": 0.010003034931287402,
+        "exact": 0.009938900333509082,
+        "oracle_fp32": 0.009934230721377384
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.014129132329920857,
+      "sse": {
+        "archive": 0.0020454826946059157,
+        "exact": 0.0020454826946059157,
+        "oracle_fp32": 0.002037515927141136
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.07157508320740646,
+      "sse": {
+        "archive": 0.014042891930856172,
+        "exact": 0.01396868414811081,
+        "oracle_fp32": 0.013946530401625953
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03873743718997957,
+      "sse": {
+        "archive": 0.005673846663398763,
+        "exact": 0.005673846663398763,
+        "oracle_fp32": 0.0056657042346337574
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.10914502607283794,
+      "sse": {
+        "archive": 0.02022359834609233,
+        "exact": 0.020213227137901413,
+        "oracle_fp32": 0.02020423934045307
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04932884197569365,
+      "sse": {
+        "archive": 0.00573084574079985,
+        "exact": 0.00573084574079985,
+        "oracle_fp32": 0.005716117482419882
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.09613560274374322,
+      "sse": {
+        "archive": 0.024039016516326228,
+        "exact": 0.024021969587920466,
+        "oracle_fp32": 0.023986085866597603
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03513193356411648,
+      "sse": {
+        "archive": 0.004008056992461206,
+        "exact": 0.003914120072295191,
+        "oracle_fp32": 0.003910560443858767
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03663034845249058,
+      "sse": {
+        "archive": 0.006584600695532572,
+        "exact": 0.006523088702124369,
+        "oracle_fp32": 0.0065137653392902
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.011116491264864692,
+      "sse": {
+        "archive": 0.0014072522588222114,
+        "exact": 0.0014072522588222114,
+        "oracle_fp32": 0.0013980053210571348
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.10451198207739765,
+      "sse": {
+        "archive": 0.01563287364844257,
+        "exact": 0.01563287364844257,
+        "oracle_fp32": 0.015602557999892942
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05457633075366175,
+      "sse": {
+        "archive": 0.010046177479125618,
+        "exact": 0.010046177479125618,
+        "oracle_fp32": 0.010031114366592356
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.09781780766934389,
+      "sse": {
+        "archive": 0.016038804526033346,
+        "exact": 0.014939516062440816,
+        "oracle_fp32": 0.014926912571126248
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02712463757598016,
+      "sse": {
+        "archive": 0.0031626763066014973,
+        "exact": 0.0030856671055516927,
+        "oracle_fp32": 0.00307810886329387
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06106343535884662,
+      "sse": {
+        "archive": 0.008069839758718445,
+        "exact": 0.008069839758718445,
+        "oracle_fp32": 0.008064978606235677
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03591743093511468,
+      "sse": {
+        "archive": 0.004438698110789119,
+        "exact": 0.004438698110789119,
+        "oracle_fp32": 0.004429414564088158
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05966139373737178,
+      "sse": {
+        "archive": 0.013135319327886918,
+        "exact": 0.012693768119390825,
+        "oracle_fp32": 0.012678735133847208
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.01640563243381621,
+      "sse": {
+        "archive": 0.002632846770211472,
+        "exact": 0.002632846770211472,
+        "oracle_fp32": 0.0026205161811163266
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.035590610687961544,
+      "sse": {
+        "archive": 0.006396911328067745,
+        "exact": 0.006396911328067745,
+        "oracle_fp32": 0.006390877800562956
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.linear_attn.in_proj_b.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02533859726463561,
+      "sse": {
+        "archive": 0.003450281586992787,
+        "exact": 0.0033578347829461563,
+        "oracle_fp32": 0.003346967907810976
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.linear_attn.in_proj_a.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 32,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.08156896351738396,
+      "sse": {
+        "archive": 0.011888511170582206,
+        "exact": 0.01121164082451287,
+        "oracle_fp32": 0.011207055979007268
+      }
+    },
+    {
+      "name": "model.language_model.layers.1.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.006920891720255895,
+      "sse": {
+        "archive": 0.00010593505521683255,
+        "exact": 0.00010593505521683255,
+        "oracle_fp32": 0.00010510059018997708
+      }
+    },
+    {
+      "name": "model.language_model.layers.12.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.03495540270887432,
+      "sse": {
+        "archive": 0.0019411052235227544,
+        "exact": 0.0019411052235227544,
+        "oracle_fp32": 0.0019395555027585942
+      }
+    },
+    {
+      "name": "model.language_model.layers.17.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.021808067802339792,
+      "sse": {
+        "archive": 0.000574509147554636,
+        "exact": 0.0005740323103964329,
+        "oracle_fp32": 0.0005651735700666904
+      }
+    },
+    {
+      "name": "model.language_model.layers.22.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.014063813290704275,
+      "sse": {
+        "archive": 0.00016174515258171596,
+        "exact": 0.0001613875247130636,
+        "oracle_fp32": 0.0001577404655108694
+      }
+    },
+    {
+      "name": "model.language_model.layers.10.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.010337320869439282,
+      "sse": {
+        "archive": 7.006317900959402e-05,
+        "exact": 7.006317900959402e-05,
+        "oracle_fp32": 6.863266753498465e-05
+      }
+    },
+    {
+      "name": "model.language_model.layers.24.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0699866478680633,
+      "sse": {
+        "archive": 0.0001271431683562696,
+        "exact": 0.0001271431683562696,
+        "oracle_fp32": 0.00012612988939508796
+      }
+    },
+    {
+      "name": "model.language_model.layers.18.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0038189338229130954,
+      "sse": {
+        "archive": 5.1920273108407855e-05,
+        "exact": 5.1920273108407855e-05,
+        "oracle_fp32": 5.066857556812465e-05
+      }
+    },
+    {
+      "name": "model.language_model.layers.13.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0014724486991326557,
+      "sse": {
+        "archive": 4.813610757992137e-05,
+        "exact": 4.813610757992137e-05,
+        "oracle_fp32": 4.7323994294856675e-05
+      }
+    },
+    {
+      "name": "model.language_model.layers.2.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0037394352291366673,
+      "sse": {
+        "archive": 0.00020750239832612039,
+        "exact": 0.00020750239832612039,
+        "oracle_fp32": 0.00020689145071717263
+      }
+    },
+    {
+      "name": "model.language_model.layers.16.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.001749992348777596,
+      "sse": {
+        "archive": 0.0001479387065046467,
+        "exact": 0.0001479387065046467,
+        "oracle_fp32": 0.0001477114637964405
+      }
+    },
+    {
+      "name": "model.language_model.layers.21.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.028742870326425418,
+      "sse": {
+        "archive": 0.0006571617082613557,
+        "exact": 0.0006571617082613557,
+        "oracle_fp32": 0.0006528701738375275
+      }
+    },
+    {
+      "name": "model.language_model.layers.20.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.024435983868897893,
+      "sse": {
+        "archive": 0.001877771588624455,
+        "exact": 0.0018749105656752363,
+        "oracle_fp32": 0.0018688010895857587
+      }
+    },
+    {
+      "name": "model.language_model.layers.14.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.02669898841122631,
+      "sse": {
+        "archive": 0.0006598648760700598,
+        "exact": 0.0006598648760700598,
+        "oracle_fp32": 0.0006577191088581458
+      }
+    },
+    {
+      "name": "model.language_model.layers.29.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.044545821627252735,
+      "sse": {
+        "archive": 0.0036274714075261727,
+        "exact": 0.0036274714075261727,
+        "oracle_fp32": 0.0036136282287770882
+      }
+    },
+    {
+      "name": "model.language_model.layers.8.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.30838987446622923,
+      "sse": {
+        "archive": 0.01973936177091673,
+        "exact": 0.01973936177091673,
+        "oracle_fp32": 0.019736232527066022
+      }
+    },
+    {
+      "name": "model.language_model.layers.4.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.004398166130158643,
+      "sse": {
+        "archive": 0.0001452555161449709,
+        "exact": 0.0001452555161449709,
+        "oracle_fp32": 0.0001445700627300539
+      }
+    },
+    {
+      "name": "model.language_model.layers.25.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.1246133499807911,
+      "sse": {
+        "archive": 0.008985107488115318,
+        "exact": 0.008985107488115318,
+        "oracle_fp32": 0.008950238770921715
+      }
+    },
+    {
+      "name": "model.language_model.layers.28.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.06503728381721885,
+      "sse": {
+        "archive": 0.002421889224933693,
+        "exact": 0.002421889224933693,
+        "oracle_fp32": 0.00239803991644294
+      }
+    },
+    {
+      "name": "model.language_model.layers.26.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.026485922004212625,
+      "sse": {
+        "archive": 0.004229070807923563,
+        "exact": 0.004192831183900125,
+        "oracle_fp32": 0.004192354346741922
+      }
+    },
+    {
+      "name": "model.language_model.layers.5.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.020623567777874996,
+      "sse": {
+        "archive": 0.0002673894941835897,
+        "exact": 0.0002616674482851522,
+        "oracle_fp32": 0.00025767393708520103
+      }
+    },
+    {
+      "name": "model.language_model.layers.6.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.04697875440251664,
+      "sse": {
+        "archive": 0.0007756179584248457,
+        "exact": 0.0007756179584248457,
+        "oracle_fp32": 0.000774410964368144
+      }
+    },
+    {
+      "name": "model.language_model.layers.30.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.05117849570001454,
+      "sse": {
+        "archive": 0.004157583529604381,
+        "exact": 0.004130880648745006,
+        "oracle_fp32": 0.004129748160494273
+      }
+    },
+    {
+      "name": "model.language_model.layers.9.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.0021893038210691884,
+      "sse": {
+        "archive": 0.00020873088215012103,
+        "exact": 0.00020873088215012103,
+        "oracle_fp32": 0.00020803506777156144
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.linear_attn.conv1d.weight",
+      "category": "linear-attention",
+      "panels": 1,
+      "rows": 8192,
+      "sampled_blocks": 3,
+      "equal_objective_reencoded_differences": 0,
+      "signal": 0.025839192433579683,
+      "sse": {
+        "archive": 0.0008586473896343705,
+        "exact": 0.000833851857407808,
+        "oracle_fp32": 0.0008249409630138871
+      }
+    }
+  ]
+}

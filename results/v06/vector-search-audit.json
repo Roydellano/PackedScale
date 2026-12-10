@@ -1,0 +1,779 @@
+{
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "seed": 1729,
+  "device": "cpu",
+  "records": [
+    {
+      "family": "embedding",
+      "tensor": "model.language_model.embed_tokens.weight",
+      "row": 41832,
+      "first_column": 1760,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.007331489481125469,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.0005098000001453329
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.007331489481125469,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.00042079999911948107
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.007692780128885385,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.048925500002951594
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.007331489481125469,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.014611599999625469
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.007384164114576958,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.05015909999929136
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.007384164114576958,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.013947700001153862
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.007418058701667757,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.04994040000019595
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.007418058701667757,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.013126899997587316
+        },
+        "book-float-fast": {
+          "weighted_error": 0.007787070022927463,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.06173999999737134
+        },
+        "book-float-exact": {
+          "weighted_error": 0.00777288606586991,
+          "weighted_energy": 0.05956586597352498,
+          "quantization_seconds": 0.013419799997791415
+        }
+      }
+    },
+    {
+      "family": "embedding",
+      "tensor": "model.visual.pos_embed.weight",
+      "row": 677,
+      "first_column": 40,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.03606848850904498,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.00038560000029974617
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.03558926716505084,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.0003978000022470951
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.037246753126964904,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.00057820000074571
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.03558926716505084,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.015313100000639679
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.024356414229259826,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.0006592999998247251
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.023989726454601623,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.014087600000493694
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.02733235493360553,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.000669599998218473
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.026792575270519592,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.013896500000555534
+        },
+        "book-float-fast": {
+          "weighted_error": 0.02136448731393703,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.0006341999978758395
+        },
+        "book-float-exact": {
+          "weighted_error": 0.019170403545051617,
+          "weighted_energy": 0.16906981602369342,
+          "quantization_seconds": 0.014488900000287686
+        }
+      }
+    },
+    {
+      "family": "full-attention",
+      "tensor": "model.language_model.layers.11.self_attn.v_proj.weight",
+      "row": 490,
+      "first_column": 2440,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.0006192895055288829,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.0003763999993680045
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.0006192895055288829,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.0003732999975909479
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.0005750237127358417,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.0005670999998983461
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.0005750237127358417,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.01299010000002454
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.0006460286260573014,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.000622200001089368
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.0006392480351578769,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.012803699999494711
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.0005984992620323339,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.0006261000016820617
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.0005960966382293122,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.013637899999594083
+        },
+        "book-float-fast": {
+          "weighted_error": 0.0007842251681295915,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.0006534999993164092
+        },
+        "book-float-exact": {
+          "weighted_error": 0.0007217944298486928,
+          "weighted_energy": 0.005555267901641514,
+          "quantization_seconds": 0.014641900001151953
+        }
+      }
+    },
+    {
+      "family": "full-attention",
+      "tensor": "model.language_model.layers.11.self_attn.k_proj.weight",
+      "row": 37,
+      "first_column": 1160,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.00018123828223664794,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.0003691000019898638
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.00018123828223664794,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.00038050000148359686
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.00018443518935612168,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.0005657000001519918
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.00018068818196908786,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.013867599998775404
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.00018154526814889415,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.0006296999999904074
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.0001787658926027361,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.013975700003356906
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.00018312526996627475,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.0006143999999039806
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.00018212647260145963,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.013394699999480508
+        },
+        "book-float-fast": {
+          "weighted_error": 0.00014432687568858793,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.0006542999981320463
+        },
+        "book-float-exact": {
+          "weighted_error": 0.0001439077403331746,
+          "weighted_energy": 0.0011534976630291904,
+          "quantization_seconds": 0.013081799999781651
+        }
+      }
+    },
+    {
+      "family": "linear-attention",
+      "tensor": "model.language_model.layers.6.linear_attn.in_proj_qkv.weight",
+      "row": 7502,
+      "first_column": 1120,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.0005278427015242589,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.00042800000301213004
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.0005232039834266207,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.00040779999835649505
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.0004924566480555033,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.0005743000001530163
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.0004924566480555033,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.014230900000256952
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.0006237662864891664,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.0006419999990612268
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.0006237662864891664,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.012972699998499593
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.000656492833296804,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.0005998000015097205
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.000656492833296804,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.012686900001426693
+        },
+        "book-float-fast": {
+          "weighted_error": 0.000561868589367608,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.000590899999224348
+        },
+        "book-float-exact": {
+          "weighted_error": 0.000561868589367608,
+          "weighted_energy": 0.005277900516687195,
+          "quantization_seconds": 0.013982500000565778
+        }
+      }
+    },
+    {
+      "family": "linear-attention",
+      "tensor": "model.language_model.layers.5.linear_attn.out_proj.weight",
+      "row": 921,
+      "first_column": 440,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 4.353179344312808e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.00035000000207219273
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 4.206478296565697e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.0004078999991179444
+        },
+        "book-legacy-fast": {
+          "weighted_error": 4.160713116329951e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.0005834000003233086
+        },
+        "book-legacy-exact": {
+          "weighted_error": 3.987298055775435e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.01329740000073798
+        },
+        "book-frequency-fast": {
+          "weighted_error": 3.960408372094349e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.0006260000009206124
+        },
+        "book-frequency-exact": {
+          "weighted_error": 3.81273962142944e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.013581600000179606
+        },
+        "book-structured-fast": {
+          "weighted_error": 4.211028390304983e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.0006196000031195581
+        },
+        "book-structured-exact": {
+          "weighted_error": 4.132728169248057e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.013351000001421198
+        },
+        "book-float-fast": {
+          "weighted_error": 3.51074496719624e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.0006864999995741528
+        },
+        "book-float-exact": {
+          "weighted_error": 3.1628699833766407e-06,
+          "weighted_energy": 2.9691297539269357e-05,
+          "quantization_seconds": 0.01368729999740026
+        }
+      }
+    },
+    {
+      "family": "mlp",
+      "tensor": "model.language_model.layers.28.mlp.down_proj.weight",
+      "row": 933,
+      "first_column": 2400,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 5.6487320170771016e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.0003541000005498063
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 5.6089717171468545e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.00038750000021536835
+        },
+        "book-legacy-fast": {
+          "weighted_error": 5.6933150406722144e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.0005636999994749203
+        },
+        "book-legacy-exact": {
+          "weighted_error": 5.6089717171468545e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.013986299996759044
+        },
+        "book-frequency-fast": {
+          "weighted_error": 6.387099992704975e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.0006517000001622364
+        },
+        "book-frequency-exact": {
+          "weighted_error": 5.800582427445239e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.013612800001283176
+        },
+        "book-structured-fast": {
+          "weighted_error": 7.316686138919387e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.0006888000025355723
+        },
+        "book-structured-exact": {
+          "weighted_error": 7.316686138919387e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.01459410000097705
+        },
+        "book-float-fast": {
+          "weighted_error": 5.8572470756932996e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.0007201000007626135
+        },
+        "book-float-exact": {
+          "weighted_error": 5.055201839822781e-05,
+          "weighted_energy": 0.0006490285117055905,
+          "quantization_seconds": 0.01479749999998603
+        }
+      }
+    },
+    {
+      "family": "mlp",
+      "tensor": "model.language_model.layers.11.mlp.up_proj.weight",
+      "row": 1845,
+      "first_column": 1720,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.0003685649771469785,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.00038610000046901405
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.0003685649771469785,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.0003892999993695412
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.00038874710321866685,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.0005864000013389159
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.0003685649771469785,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.013855399996828055
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.00034840206860596806,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.0006444999999075662
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.0003145994479549658,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.012815599999157712
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.0002992424282475143,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.000677799998811679
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.0002950187439190061,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.013782300000457326
+        },
+        "book-float-fast": {
+          "weighted_error": 0.0003330303331334115,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.0006212000007508323
+        },
+        "book-float-exact": {
+          "weighted_error": 0.00029728702164501323,
+          "weighted_energy": 0.002449066854532944,
+          "quantization_seconds": 0.015450399998371722
+        }
+      }
+    },
+    {
+      "family": "multi-token-prediction",
+      "tensor": "mtp.fc.weight",
+      "row": 2423,
+      "first_column": 2000,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.000498978978569653,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.00040439999793306924
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.000498978978569653,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.0003980999972554855
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.0005355762304617429,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.0005825000007462222
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.0004906343283010983,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.013170900001568953
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.00037470329421296356,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.0006619000014325138
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.00037470329421296356,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.013759700002992759
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.0003953861059500241,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.0006573999999091029
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.00038677323477998016,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.012682399999903282
+        },
+        "book-float-fast": {
+          "weighted_error": 0.0003648285418300645,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.0008326999995915685
+        },
+        "book-float-exact": {
+          "weighted_error": 0.00031887954952125597,
+          "weighted_energy": 0.002562223559792187,
+          "quantization_seconds": 0.01408629999787081
+        }
+      }
+    },
+    {
+      "family": "multi-token-prediction",
+      "tensor": "mtp.layers.0.mlp.up_proj.weight",
+      "row": 1251,
+      "first_column": 2440,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.0011164618265553372,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.0003645999968284741
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.0010632944834156888,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.0003777999991143588
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.0010632944834156888,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.0005600999975285958
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.0010632944834156888,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.013480800000252202
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.0009835434687062161,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.0006446999977924861
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.0009835434687062161,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.013402199998381548
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.0009835434687062161,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.0006419999990612268
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.0009835434687062161,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.014482100003078813
+        },
+        "book-float-fast": {
+          "weighted_error": 0.0010234776428821313,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.0006594000005861744
+        },
+        "book-float-exact": {
+          "weighted_error": 0.0009500506721886737,
+          "weighted_energy": 0.007243700100175943,
+          "quantization_seconds": 0.01452419999986887
+        }
+      }
+    },
+    {
+      "family": "vision",
+      "tensor": "model.visual.blocks.7.mlp.linear_fc2.weight",
+      "row": 403,
+      "first_column": 880,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.002033463224506704,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.0003887999992002733
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.001982322439289419,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.0003862000012304634
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.0020648152676585596,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.0005891000000701752
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.001982322439289419,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.013979499999550171
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.002047649129963247,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.0006040000007487833
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.002046695455646841,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.014007900001161033
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.002071252569294302,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.0006138999997347128
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.002071252569294302,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.013598099998489488
+        },
+        "book-float-fast": {
+          "weighted_error": 0.0021039239428164574,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.0006480000010924414
+        },
+        "book-float-exact": {
+          "weighted_error": 0.0020588989246682066,
+          "weighted_energy": 0.015572658285236685,
+          "quantization_seconds": 0.013911499998357613
+        }
+      }
+    },
+    {
+      "family": "vision",
+      "tensor": "model.visual.blocks.23.mlp.linear_fc2.weight",
+      "row": 511,
+      "first_column": 2800,
+      "weight_count": 80,
+      "results": {
+        "mxt-h2-fast": {
+          "weighted_error": 0.001003211816168914,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.0006850999998277985
+        },
+        "mxt-h2-exact": {
+          "weighted_error": 0.001003211816168914,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.0004009000003861729
+        },
+        "book-legacy-fast": {
+          "weighted_error": 0.00104568012557138,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.0005687000011675991
+        },
+        "book-legacy-exact": {
+          "weighted_error": 0.001000380595542083,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.014652000001660781
+        },
+        "book-frequency-fast": {
+          "weighted_error": 0.000952845891333709,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.0006414000017684884
+        },
+        "book-frequency-exact": {
+          "weighted_error": 0.000952845891333709,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.014746800003194949
+        },
+        "book-structured-fast": {
+          "weighted_error": 0.0009397328694831231,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.0006143999999039806
+        },
+        "book-structured-exact": {
+          "weighted_error": 0.0009397328694831231,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.014252400000259513
+        },
+        "book-float-fast": {
+          "weighted_error": 0.0009028739442449446,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.0006456000010075513
+        },
+        "book-float-exact": {
+          "weighted_error": 0.0008913154446652666,
+          "weighted_energy": 0.006879931767798553,
+          "quantization_seconds": 0.014474899999186164
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "mxt-h2-fast": {
+      "weighted_error": 0.04980986980192292,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.005002000001695706,
+      "weighted_nmse": 0.1804648878963636
+    },
+    "mxt-h2-exact": {
+      "weighted_error": 0.049221157307427155,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.0047278999954869505,
+      "weighted_nmse": 0.17833193844789377
+    },
+    "book-legacy-fast": {
+      "weighted_error": 0.05135065587984685,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.055244700004550396,
+      "weighted_nmse": 0.18604727122582349
+    },
+    "book-legacy-exact": {
+      "weighted_error": 0.04913419902785926,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.16743559999667923,
+      "weighted_nmse": 0.178016882089861
+    },
+    "book-frequency-fast": {
+      "weighted_error": 0.0379668937856534,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.05718650000198977,
+      "weighted_nmse": 0.13755689902519228
+    },
+    "book-frequency-exact": {
+      "weighted_error": 0.03754987690517894,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.16371400000934955,
+      "weighted_nmse": 0.13604601564234095
+    },
+    "book-structured-fast": {
+      "weighted_error": 0.04095506633202938,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.05696420000458602,
+      "weighted_nmse": 0.14838327190553086
+    },
+    "book-structured-exact": {
+      "weighted_error": 0.040398970392056,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.1634853000032308,
+      "weighted_nmse": 0.14636849467631904
+    },
+    "book-float-fast": {
+      "weighted_error": 0.03543219559068142,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.06908639999528532,
+      "weighted_nmse": 0.12837349767470183
+    },
+    "book-float-exact": {
+      "weighted_error": 0.03294100687154102,
+      "weighted_energy": 0.27600864845535744,
+      "quantization_seconds": 0.17054699999061995,
+      "weighted_nmse": 0.11934773441299978
+    }
+  },
+  "scale": "e4m4",
+  "ratio": 2.0
+}

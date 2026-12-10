@@ -1,0 +1,4359 @@
+{
+  "d6-f11": {
+    "bytes": 1204837395,
+    "bpw": 2.0684502615368423,
+    "coverage": 0.9998889169557005,
+    "parameters": 4659865088,
+    "higher_precision_bytes": 1042944,
+    "higher_precision_bpw": 0.0017905136398661335,
+    "higher_precision": [
+      {
+        "name": "model.visual.blocks.0.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180511715,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.1.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180519907,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.10.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180528099,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.11.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180536291,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.12.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180544483,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.13.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180552675,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.14.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180560867,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.15.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180569059,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.16.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180577251,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.17.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180585443,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.18.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180593635,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.19.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180601827,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.2.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180610019,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.20.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180618211,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.21.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180626403,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.22.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180634595,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.23.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180642787,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.3.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180650979,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.4.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180659171,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.5.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180667363,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.6.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180675555,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.7.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180683747,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.8.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180691939,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.9.mlp.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180700131,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.merger.linear_fc1.bias",
+        "dtype": "BF16",
+        "shape": [
+          4096
+        ],
+        "category": "vision",
+        "offset": 1180708323,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 8192
+      },
+      {
+        "name": "model.visual.blocks.0.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180716515,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.1.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180722659,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.10.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180728803,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.11.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180734947,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.12.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180741091,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.13.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180747235,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.14.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180753379,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.15.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180759523,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.16.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180765667,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.17.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180771811,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.18.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180777955,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.19.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180784099,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.2.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180790243,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.20.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180796387,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.21.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180802531,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.22.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180808675,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.23.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180814819,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.3.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180820963,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.4.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180827107,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.5.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180833251,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.6.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180839395,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.7.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180845539,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.8.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180851683,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.visual.blocks.9.attn.qkv.bias",
+        "dtype": "BF16",
+        "shape": [
+          3072
+        ],
+        "category": "vision",
+        "offset": 1180857827,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 6144
+      },
+      {
+        "name": "model.language_model.layers.0.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180863971,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.1.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180869091,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.11.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180874211,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.16.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180879331,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.17.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180884451,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.14.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180889571,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.15.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180894691,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.19.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180899811,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.19.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180904931,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.21.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180910051,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.22.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180915171,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.1.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180920291,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.23.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180925411,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.10.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180930531,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.10.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180935651,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.11.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180940771,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.12.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180945891,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.12.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180951011,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.17.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180956131,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.13.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180961251,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.13.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180966371,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.18.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180971491,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.18.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180976611,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.2.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180981731,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.2.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180986851,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.15.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180991971,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.16.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1180997091,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.20.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181002211,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.21.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181007331,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.20.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181012451,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.14.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181017571,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.26.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181022691,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.27.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181027811,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.27.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181032931,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.22.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181038051,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.23.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181043171,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.28.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181048291,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.3.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181053411,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.3.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181058531,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.30.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181063651,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.31.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181068771,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.7.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181073891,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.8.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181079011,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.31.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181084131,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.4.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181089251,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.6.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181094371,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.7.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181099491,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.25.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181104611,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.25.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181109731,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.24.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181114851,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.24.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181119971,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.28.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181125091,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.26.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181130211,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "mtp.layers.0.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "multi-token-prediction",
+        "offset": 1181135331,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "mtp.pre_fc_norm_embedding.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "embedding",
+        "offset": 1181140451,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "mtp.pre_fc_norm_hidden.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "multi-token-prediction",
+        "offset": 1181145571,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "mtp.layers.0.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "multi-token-prediction",
+        "offset": 1181150691,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "mtp.norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "multi-token-prediction",
+        "offset": 1181155811,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.4.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181160931,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.6.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181166051,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.30.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181171171,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.29.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181176291,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.29.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181181411,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.8.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181186531,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.5.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181191651,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.5.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181196771,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.9.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181201891,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.9.post_attention_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181207011,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.layers.0.input_layernorm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181212131,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.language_model.norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "other",
+        "offset": 1181217251,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.visual.merger.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          2560
+        ],
+        "category": "vision",
+        "offset": 1181222371,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 5120
+      },
+      {
+        "name": "model.visual.blocks.0.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181227491,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.0.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181229539,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.0.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181231587,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.0.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181233635,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.0.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181235683,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.0.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181237731,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.1.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181239779,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.1.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181241827,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.1.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181243875,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.1.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181245923,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.1.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181247971,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.1.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181250019,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.10.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181252067,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.10.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181254115,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.10.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181256163,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.10.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181258211,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.10.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181260259,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.10.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181262307,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.11.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181264355,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.11.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181266403,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.11.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181268451,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.11.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181270499,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.11.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181272547,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.11.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181274595,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.12.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181276643,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.12.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181278691,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.12.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181280739,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.12.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181282787,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.12.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181284835,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.12.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181286883,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.13.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181288931,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.13.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181290979,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.13.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181293027,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.13.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181295075,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.13.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181297123,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.13.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181299171,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.14.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181301219,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.14.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181303267,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.14.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181305315,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.14.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181307363,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.14.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181309411,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.14.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181311459,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.15.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181313507,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.15.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181315555,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.15.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181317603,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.15.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181319651,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.15.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181321699,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.15.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181323747,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.16.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181325795,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.16.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181327843,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.16.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181329891,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.16.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181331939,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.16.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181333987,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.16.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181336035,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.17.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181338083,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.17.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181340131,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.17.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181342179,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.17.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181344227,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.17.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181346275,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.17.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181348323,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.18.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181350371,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.18.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181352419,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.18.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181354467,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.18.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181356515,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.18.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181358563,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.18.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181360611,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.19.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181362659,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.19.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181364707,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.19.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181366755,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.19.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181368803,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.19.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181370851,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.19.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181372899,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.2.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181374947,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.2.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181376995,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.2.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181379043,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.2.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181381091,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.2.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181383139,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.2.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181385187,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.20.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181387235,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.20.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181389283,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.20.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181391331,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.20.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181393379,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.20.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181395427,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.20.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181397475,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.21.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181399523,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.21.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181401571,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.21.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181403619,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.21.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181405667,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.21.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181407715,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.21.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181409763,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.22.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181411811,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.22.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181413859,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.22.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181415907,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.22.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181417955,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.22.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181420003,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.22.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181422051,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.23.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181424099,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.23.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181426147,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.23.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181428195,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.23.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181430243,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.23.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181432291,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.23.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181434339,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.3.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181436387,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.3.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181438435,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.3.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181440483,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.3.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181442531,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.3.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181444579,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.3.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181446627,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.4.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181448675,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.4.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181450723,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.4.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181452771,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.4.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181454819,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.4.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181456867,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.4.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181458915,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.5.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181460963,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.5.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181463011,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.5.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181465059,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.5.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181467107,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.5.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181469155,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.5.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181471203,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.6.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181473251,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.6.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181475299,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.6.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181477347,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.6.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181479395,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.6.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181481443,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.6.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181483491,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.7.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181485539,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.7.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181487587,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.7.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181489635,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.7.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181491683,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.7.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181493731,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.7.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181495779,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.8.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181497827,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.8.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181499875,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.8.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181501923,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.8.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181503971,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.8.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181506019,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.8.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181508067,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.9.attn.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181510115,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.9.mlp.linear_fc2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181512163,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.9.norm1.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181514211,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.9.norm1.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181516259,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.9.norm2.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181518307,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.blocks.9.norm2.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181520355,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.merger.norm.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181522403,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.merger.norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "vision",
+        "offset": 1181524451,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.visual.patch_embed.proj.bias",
+        "dtype": "BF16",
+        "shape": [
+          1024
+        ],
+        "category": "embedding",
+        "offset": 1181526499,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 2048
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181528547,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.11.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181529059,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.16.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181529571,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181530083,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181530595,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.19.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181531107,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.21.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181531619,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.1.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181532131,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181532643,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.23.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181533155,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.10.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181533667,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.12.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181534179,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.17.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181534691,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.13.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181535203,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.18.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181535715,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.2.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181536227,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.15.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181536739,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.20.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181537251,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.14.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181537763,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181538275,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.22.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181538787,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.28.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181539299,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181539811,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.3.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181540323,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181540835,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181541347,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.31.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181541859,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.7.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181542371,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.25.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181542883,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.24.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181543395,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.27.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "full-attention",
+        "offset": 1181543907,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.26.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181544419,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "mtp.layers.0.self_attn.k_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "multi-token-prediction",
+        "offset": 1181544931,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "mtp.layers.0.self_attn.q_norm.weight",
+        "dtype": "BF16",
+        "shape": [
+          256
+        ],
+        "category": "multi-token-prediction",
+        "offset": 1181545443,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.4.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181545955,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.6.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181546467,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.30.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181546979,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.29.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181547491,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.8.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181548003,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.5.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181548515,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.9.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181549027,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.0.linear_attn.norm.weight",
+        "dtype": "F32",
+        "shape": [
+          128
+        ],
+        "category": "linear-attention",
+        "offset": 1181549539,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 512
+      },
+      {
+        "name": "model.language_model.layers.1.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181550051,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.12.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181550179,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.17.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181550307,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.2.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181550435,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.22.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181550563,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.10.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181550691,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.24.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181550819,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.18.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181550947,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.13.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181551075,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.16.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181551203,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.21.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181551331,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.20.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181551459,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.14.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181551587,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.29.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181551715,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.8.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181551843,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.4.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181551971,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.25.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181552099,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.28.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181552227,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.26.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181552355,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.5.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181552483,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.6.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181552611,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.30.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181552739,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.9.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181552867,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.0.linear_attn.A_log",
+        "dtype": "F32",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181552995,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 128
+      },
+      {
+        "name": "model.language_model.layers.1.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553123,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.17.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553187,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.22.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553251,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.10.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553315,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.24.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553379,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.12.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553443,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.13.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553507,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.18.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553571,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.2.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553635,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.16.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553699,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.21.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553763,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.20.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553827,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.14.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553891,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.29.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181553955,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.8.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554019,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.4.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554083,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.25.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554147,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.28.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554211,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.26.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554275,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.6.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554339,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.30.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554403,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.5.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554467,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.9.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554531,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      },
+      {
+        "name": "model.language_model.layers.0.linear_attn.dt_bias",
+        "dtype": "BF16",
+        "shape": [
+          32
+        ],
+        "category": "linear-attention",
+        "offset": 1181554595,
+        "encoding": "raw",
+        "reason": "non-matrix or non-floating-point tensor",
+        "bytes": 64
+      }
+    ],
+    "scalar_metadata": {
+      "layout": {
+        "dimension": 6,
+        "group": 48,
+        "widths": [
+          11
+        ],
+        "mode": "flat",
+        "scale_bits": 8,
+        "dtype": "f2"
+      },
+      "nominal_bpw": 2.0,
+      "unique_books": 1,
+      "bytes": 24576
+    },
+    "peak_quantization_allocated_bytes": 39617024,
+    "seconds": 3716.6541415999964
+  },
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "calibration": {
+    "dataset": [
+      "HuggingFaceFW/fineweb-edu",
+      "sample-10BT",
+      "train"
+    ],
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "seed": 1729,
+    "sequences": 128,
+    "length": 512,
+    "sequential": false,
+    "format": "mxt-h2",
+    "scale": "e4m4",
+    "ratio": 2.0,
+    "method": "fast"
+  },
+  "seconds": 3721.1301316000026,
+  "layouts": {
+    "d6-f11": {
+      "dimension": 6,
+      "group": 48,
+      "widths": [
+        11
+      ],
+      "mode": "flat",
+      "scale_bits": 8,
+      "dtype": "f2"
+    }
+  },
+  "settings": {
+    "stage": "pack",
+    "model": ".cache\\qwen35-4b-base",
+    "diagonal": "results\\model\\diagonal.npz",
+    "device": "cuda",
+    "objective": "diagonal",
+    "seed": 1729,
+    "training": 28000,
+    "iterations": 5,
+    "per_family": 6,
+    "labels": "d6-f11",
+    "books": "results\\v072\\books.json",
+    "output": "results\\v072\\archives.json"
+  },
+  "peak_allocated_bytes": 39617024
+}

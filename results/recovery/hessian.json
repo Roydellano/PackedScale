@@ -1,0 +1,76 @@
+{
+  "settings": {
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "device": "cuda",
+    "search_device": "cpu",
+    "calibration": ".cache\\recovery\\calibration.json",
+    "evaluation": ".cache\\recovery\\wikitext2.json",
+    "projection": [
+      "model.language_model.layers.3.self_attn.o_proj",
+      "model.language_model.layers.0.linear_attn.out_proj"
+    ],
+    "all_text": false,
+    "count": 16,
+    "eval_count": 8,
+    "length": 512,
+    "collect_width": 640,
+    "widths": [
+      40,
+      80,
+      160,
+      320,
+      640
+    ],
+    "method": "fast",
+    "sweeps": 2,
+    "damp": 0.01,
+    "rows": 32,
+    "bank": ".cache\\recovery\\hessian",
+    "output": "results\\recovery\\hessian.json"
+  },
+  "counts": {
+    "model.language_model.layers.0.linear_attn.out_proj": 8192,
+    "model.language_model.layers.3.self_attn.o_proj": 8192
+  },
+  "projections": {
+    "model.language_model.layers.3.self_attn.o_proj": {
+      "tokens": 4096,
+      "rows": 32,
+      "output_nmse": {
+        "mse": 0.052822145503518735,
+        "diagonal": 0.0036348605134889373,
+        "hessian-40-sequential": 0.003570384014550269,
+        "hessian-40-ordered-refined": 0.002719066885295716,
+        "hessian-80-sequential": 0.002305252576508765,
+        "hessian-80-ordered-refined": 0.0017886760757317023,
+        "hessian-160-sequential": 0.0019138114115111746,
+        "hessian-160-ordered-refined": 0.0016078012405915166,
+        "hessian-320-sequential": 0.001376178348918736,
+        "hessian-320-ordered-refined": 0.0014383468627017163,
+        "hessian-640-sequential": 0.0011988611807653084,
+        "hessian-640-ordered-refined": 0.001351380151701074
+      }
+    },
+    "model.language_model.layers.0.linear_attn.out_proj": {
+      "tokens": 4096,
+      "rows": 32,
+      "output_nmse": {
+        "mse": 0.008190443263760585,
+        "diagonal": 0.0007218670669955554,
+        "hessian-40-sequential": 0.0007195736424060827,
+        "hessian-40-ordered-refined": 0.0006230810313706577,
+        "hessian-80-sequential": 0.0007769455000682991,
+        "hessian-80-ordered-refined": 0.0005783798128168076,
+        "hessian-160-sequential": 0.0007355035976594253,
+        "hessian-160-ordered-refined": 0.00042935301839527667,
+        "hessian-320-sequential": 0.0005480828436744828,
+        "hessian-320-ordered-refined": 0.0003646072064325774,
+        "hessian-640-sequential": 0.00042734769118836914,
+        "hessian-640-ordered-refined": 0.0003745917700029269
+      }
+    }
+  },
+  "seconds": 26.00603570000021,
+  "peak_cuda_allocated_bytes": 9221343232
+}

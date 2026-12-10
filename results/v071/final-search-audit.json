@@ -1,0 +1,5100 @@
+{
+  "totals": {
+    "q5-6x14-g24-s6": {
+      "fast": 0.14154586964931706,
+      "fast_seconds": 0.006639800012635533,
+      "exact": 0.14153992747231653,
+      "exact_seconds": 0.00468890000047395,
+      "float32-oracle": 0.14070793461864403,
+      "float32-oracle_seconds": 0.015800399993167957,
+      "weight-only": 0.1421717221193883,
+      "weight-only_seconds": 0.006362299998727394,
+      "energy": 1.6167697897883722
+    },
+    "i2-learned-tensor-asymmetric": {
+      "fast": 0.1229602496349695,
+      "fast_seconds": 0.006273700004385319,
+      "exact": 0.12258129176452509,
+      "exact_seconds": 0.00814449999234057,
+      "float32-oracle": 0.12239964740617132,
+      "float32-oracle_seconds": 0.01353660000677337,
+      "weight-only": 0.1244239294636641,
+      "weight-only_seconds": 0.00549029999456252,
+      "energy": 1.0559781459942243
+    },
+    "mx6-dense-g30-learned": {
+      "fast": 0.11000338042370232,
+      "fast_seconds": 0.005933500000537606,
+      "exact": 0.10956582722264464,
+      "exact_seconds": 0.012804500005586306,
+      "float32-oracle": 0.10929645331298196,
+      "float32-oracle_seconds": 0.015054100007546367,
+      "weight-only": 0.11006366476678961,
+      "weight-only_seconds": 0.0061156000119808596,
+      "energy": 1.765664373836173
+    },
+    "mx7-g80-learned": {
+      "fast": 0.6497790799668071,
+      "fast_seconds": 0.010126699999091215,
+      "exact": 0.6448270533923683,
+      "exact_seconds": 0.03331050000633695,
+      "float32-oracle": 0.6419366823527857,
+      "float32-oracle_seconds": 0.05084119999446557,
+      "weight-only": 0.6568073509314947,
+      "weight-only_seconds": 0.01102780000292114,
+      "energy": 12.298015298279093
+    },
+    "mx7-g20-learned": {
+      "fast": 0.03197452642698338,
+      "fast_seconds": 0.005946699980995618,
+      "exact": 0.031613509480601876,
+      "exact_seconds": 0.009522699983790517,
+      "float32-oracle": 0.031418276818692505,
+      "float32-oracle_seconds": 0.016848099992785137,
+      "weight-only": 0.032949360496307284,
+      "weight-only_seconds": 0.0064512000026297756,
+      "energy": 1.0301470716211867
+    },
+    "int3-g40": {
+      "fast": 0.16853313516285223,
+      "fast_seconds": 0.007843500025046524,
+      "exact": 0.16853313516285223,
+      "exact_seconds": 0.017586499998287763,
+      "float32-oracle": 0.16309221434312812,
+      "float32-oracle_seconds": 0.027120099992316682,
+      "weight-only": 0.2200798314219004,
+      "weight-only_seconds": 0.00799330000882037,
+      "energy": 6.152596822359406
+    }
+  },
+  "records": [
+    {
+      "tensor": "model.language_model.layers.17.mlp.down_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        182,
+        752,
+        1475
+      ],
+      "first_column": 4392,
+      "energy": 8.904012793209404e-05,
+      "fast": {
+        "sse": 7.014965656787484e-06,
+        "seconds": 0.00040920000174082816
+      },
+      "exact": {
+        "sse": 7.014965656787484e-06,
+        "seconds": 0.0004087000015715603
+      },
+      "float32-oracle": {
+        "sse": 6.959246674150484e-06,
+        "seconds": 0.0010485000020707957
+      },
+      "weight-only": {
+        "sse": 7.323447799360254e-06,
+        "seconds": 0.00017579999985173345
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.down_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        182,
+        752,
+        1475
+      ],
+      "first_column": 8960,
+      "energy": 3.927748912246898e-05,
+      "fast": {
+        "sse": 3.9080073519649406e-06,
+        "seconds": 0.00021350000315578654
+      },
+      "exact": {
+        "sse": 3.9080073519649406e-06,
+        "seconds": 0.0002803999996103812
+      },
+      "float32-oracle": {
+        "sse": 3.894861628016534e-06,
+        "seconds": 0.0004292999983590562
+      },
+      "weight-only": {
+        "sse": 4.001479501418995e-06,
+        "seconds": 0.00017329999900539406
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.down_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        182,
+        752,
+        1475
+      ],
+      "first_column": 300,
+      "energy": 0.00018730515148490667,
+      "fast": {
+        "sse": 9.85571464183889e-06,
+        "seconds": 0.00019669999892357737
+      },
+      "exact": {
+        "sse": 9.85571464183889e-06,
+        "seconds": 0.0003905000012309756
+      },
+      "float32-oracle": {
+        "sse": 9.809525135744402e-06,
+        "seconds": 0.00047339999946416356
+      },
+      "weight-only": {
+        "sse": 1.1003836850581093e-05,
+        "seconds": 0.00018679999993764795
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.down_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        182,
+        752,
+        1475
+      ],
+      "first_column": 4240,
+      "energy": 0.00029137334786355495,
+      "fast": {
+        "sse": 1.3706656154113747e-05,
+        "seconds": 0.0002872000004572328
+      },
+      "exact": {
+        "sse": 1.340273956306544e-05,
+        "seconds": 0.0010221000011370052
+      },
+      "float32-oracle": {
+        "sse": 1.3380439859091166e-05,
+        "seconds": 0.001487599998654332
+      },
+      "weight-only": {
+        "sse": 1.3690269869697474e-05,
+        "seconds": 0.0003018000024894718
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.down_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        182,
+        752,
+        1475
+      ],
+      "first_column": 5280,
+      "energy": 5.804236570838839e-05,
+      "fast": {
+        "sse": 2.0987743843357634e-06,
+        "seconds": 0.0001779000012902543
+      },
+      "exact": {
+        "sse": 2.0987743843357634e-06,
+        "seconds": 0.00027489999774843454
+      },
+      "float32-oracle": {
+        "sse": 2.090140307961308e-06,
+        "seconds": 0.0004659999976865947
+      },
+      "weight-only": {
+        "sse": 2.1930780014330693e-06,
+        "seconds": 0.00017490000027464703
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.down_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        182,
+        752,
+        1475
+      ],
+      "first_column": 1280,
+      "energy": 0.00023672395036555827,
+      "fast": {
+        "sse": 8.822245656788564e-06,
+        "seconds": 0.00021189999824855477
+      },
+      "exact": {
+        "sse": 8.822245656788564e-06,
+        "seconds": 0.00043300000106683
+      },
+      "float32-oracle": {
+        "sse": 8.319928505134188e-06,
+        "seconds": 0.0007417999986500945
+      },
+      "weight-only": {
+        "sse": 1.0292629038784796e-05,
+        "seconds": 0.00022329999774228781
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.0.mlp.down_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        386,
+        1164,
+        2343
+      ],
+      "first_column": 480,
+      "energy": 3.592093435145216e-06,
+      "fast": {
+        "sse": 2.3684227526770568e-07,
+        "seconds": 0.00018400000044493936
+      },
+      "exact": {
+        "sse": 2.3684227526770568e-07,
+        "seconds": 0.00011969999832217582
+      },
+      "float32-oracle": {
+        "sse": 2.3618281925578097e-07,
+        "seconds": 0.0004120999983570073
+      },
+      "weight-only": {
+        "sse": 2.858187345743949e-07,
+        "seconds": 0.0001604999997653067
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.0.mlp.down_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        386,
+        1164,
+        2343
+      ],
+      "first_column": 5480,
+      "energy": 2.6227735361317173e-06,
+      "fast": {
+        "sse": 2.23870657208033e-07,
+        "seconds": 0.0002021000000240747
+      },
+      "exact": {
+        "sse": 2.23870657208033e-07,
+        "seconds": 0.00025889999960782006
+      },
+      "float32-oracle": {
+        "sse": 2.2206624925805714e-07,
+        "seconds": 0.0004374000018287916
+      },
+      "weight-only": {
+        "sse": 2.592302013194362e-07,
+        "seconds": 0.000170899998920504
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.0.mlp.down_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        386,
+        1164,
+        2343
+      ],
+      "first_column": 1470,
+      "energy": 3.1977442631614394e-06,
+      "fast": {
+        "sse": 1.443745667711124e-07,
+        "seconds": 0.00018509999790694565
+      },
+      "exact": {
+        "sse": 1.3962055383798475e-07,
+        "seconds": 0.00039539999852422625
+      },
+      "float32-oracle": {
+        "sse": 1.3845631740304516e-07,
+        "seconds": 0.0004673000003094785
+      },
+      "weight-only": {
+        "sse": 1.4672525314743744e-07,
+        "seconds": 0.0001812999980757013
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.0.mlp.down_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        386,
+        1164,
+        2343
+      ],
+      "first_column": 3280,
+      "energy": 7.92132686910918e-06,
+      "fast": {
+        "sse": 3.683032509183241e-07,
+        "seconds": 0.0003023999997822102
+      },
+      "exact": {
+        "sse": 3.578928041397828e-07,
+        "seconds": 0.0009503999972366728
+      },
+      "float32-oracle": {
+        "sse": 3.571613373785605e-07,
+        "seconds": 0.0014726000008522533
+      },
+      "weight-only": {
+        "sse": 4.1182352277205243e-07,
+        "seconds": 0.00030420000257436186
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.0.mlp.down_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        386,
+        1164,
+        2343
+      ],
+      "first_column": 2400,
+      "energy": 2.0014226720377337e-06,
+      "fast": {
+        "sse": 6.850517976513204e-08,
+        "seconds": 0.00017459999799029902
+      },
+      "exact": {
+        "sse": 6.847518560712324e-08,
+        "seconds": 0.00029429999995045364
+      },
+      "float32-oracle": {
+        "sse": 6.795703980215934e-08,
+        "seconds": 0.00046239999937824905
+      },
+      "weight-only": {
+        "sse": 7.572750278549706e-08,
+        "seconds": 0.00019489999976940453
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.0.mlp.down_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        386,
+        1164,
+        2343
+      ],
+      "first_column": 1800,
+      "energy": 3.7488707675947808e-06,
+      "fast": {
+        "sse": 1.1641660790304064e-07,
+        "seconds": 0.0003155999984301161
+      },
+      "exact": {
+        "sse": 1.1641660790304064e-07,
+        "seconds": 0.0005645000019285362
+      },
+      "float32-oracle": {
+        "sse": 1.1058190933391119e-07,
+        "seconds": 0.0008927999988372903
+      },
+      "weight-only": {
+        "sse": 1.1641660790304064e-07,
+        "seconds": 0.0009247000016330276
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.down_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        952,
+        1305,
+        1754
+      ],
+      "first_column": 3672,
+      "energy": 7.135086343623698e-05,
+      "fast": {
+        "sse": 3.864304031984647e-06,
+        "seconds": 0.00019430000247666612
+      },
+      "exact": {
+        "sse": 3.864304031984647e-06,
+        "seconds": 0.00012210000204504468
+      },
+      "float32-oracle": {
+        "sse": 3.8149964934430175e-06,
+        "seconds": 0.0006142999991425313
+      },
+      "weight-only": {
+        "sse": 3.94044770876463e-06,
+        "seconds": 0.00020619999850168824
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.down_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        952,
+        1305,
+        1754
+      ],
+      "first_column": 1240,
+      "energy": 4.419241668074392e-05,
+      "fast": {
+        "sse": 4.936895939490771e-06,
+        "seconds": 0.00020319999748608097
+      },
+      "exact": {
+        "sse": 4.936895939490771e-06,
+        "seconds": 0.00025459999960730784
+      },
+      "float32-oracle": {
+        "sse": 4.9308821342095766e-06,
+        "seconds": 0.0004079999998793937
+      },
+      "weight-only": {
+        "sse": 5.13399828210041e-06,
+        "seconds": 0.00017320000188192353
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.down_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        952,
+        1305,
+        1754
+      ],
+      "first_column": 9000,
+      "energy": 8.3945706137456e-05,
+      "fast": {
+        "sse": 4.046991332069745e-06,
+        "seconds": 0.00018559999807621352
+      },
+      "exact": {
+        "sse": 4.046991332069745e-06,
+        "seconds": 0.000396399998862762
+      },
+      "float32-oracle": {
+        "sse": 4.028515538673529e-06,
+        "seconds": 0.00046290000318549573
+      },
+      "weight-only": {
+        "sse": 4.148580253017828e-06,
+        "seconds": 0.00018450000061420724
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.down_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        952,
+        1305,
+        1754
+      ],
+      "first_column": 3280,
+      "energy": 0.00021930060756858438,
+      "fast": {
+        "sse": 1.043360522301663e-05,
+        "seconds": 0.0002829000004567206
+      },
+      "exact": {
+        "sse": 1.0150258951653942e-05,
+        "seconds": 0.0009711999991850462
+      },
+      "float32-oracle": {
+        "sse": 1.011313254906901e-05,
+        "seconds": 0.0014687999973830301
+      },
+      "weight-only": {
+        "sse": 1.1134403036539935e-05,
+        "seconds": 0.0006895999977132306
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.down_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        952,
+        1305,
+        1754
+      ],
+      "first_column": 4240,
+      "energy": 4.006733070127666e-05,
+      "fast": {
+        "sse": 1.1652359028750264e-06,
+        "seconds": 0.0002246999974886421
+      },
+      "exact": {
+        "sse": 1.1652359028750264e-06,
+        "seconds": 0.00028759999986505136
+      },
+      "float32-oracle": {
+        "sse": 1.1477288263479753e-06,
+        "seconds": 0.0004808999983652029
+      },
+      "weight-only": {
+        "sse": 1.1726924382470267e-06,
+        "seconds": 0.00017329999900539406
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.down_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        952,
+        1305,
+        1754
+      ],
+      "first_column": 2960,
+      "energy": 0.00010141490201931447,
+      "fast": {
+        "sse": 3.7409015258960206e-06,
+        "seconds": 0.0002082999999402091
+      },
+      "exact": {
+        "sse": 3.7409015258960206e-06,
+        "seconds": 0.0004445999984454829
+      },
+      "float32-oracle": {
+        "sse": 3.48486939089963e-06,
+        "seconds": 0.0007368000005953945
+      },
+      "weight-only": {
+        "sse": 3.763272753100075e-06,
+        "seconds": 0.00021779999951831996
+      }
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        14511,
+        162027,
+        195233
+      ],
+      "first_column": 552,
+      "energy": 0.1727524995803833,
+      "fast": {
+        "sse": 0.012642435767290664,
+        "seconds": 0.00021319999723345973
+      },
+      "exact": {
+        "sse": 0.012642435767290664,
+        "seconds": 0.00012229999992996454
+      },
+      "float32-oracle": {
+        "sse": 0.012551609891928757,
+        "seconds": 0.00043139999979757704
+      },
+      "weight-only": {
+        "sse": 0.013256642407227452,
+        "seconds": 0.0001650000012887176
+      }
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        14511,
+        162027,
+        195233
+      ],
+      "first_column": 980,
+      "energy": 0.12302638590335846,
+      "fast": {
+        "sse": 0.011024836564910906,
+        "seconds": 0.0002167999991797842
+      },
+      "exact": {
+        "sse": 0.011024836564910906,
+        "seconds": 0.0002521999995224178
+      },
+      "float32-oracle": {
+        "sse": 0.011009652209780741,
+        "seconds": 0.00040219999937107787
+      },
+      "weight-only": {
+        "sse": 0.011028160006866081,
+        "seconds": 0.0001553999973111786
+      }
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        14511,
+        162027,
+        195233
+      ],
+      "first_column": 2280,
+      "energy": 0.15395379066467285,
+      "fast": {
+        "sse": 0.00767556291606392,
+        "seconds": 0.00019160000010742806
+      },
+      "exact": {
+        "sse": 0.00767556291606392,
+        "seconds": 0.00041150000106426887
+      },
+      "float32-oracle": {
+        "sse": 0.007652988033302851,
+        "seconds": 0.0004695999996329192
+      },
+      "weight-only": {
+        "sse": 0.007694661504644321,
+        "seconds": 0.00018650000129127875
+      }
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        14511,
+        162027,
+        195233
+      ],
+      "first_column": 1040,
+      "energy": 0.6091650128364563,
+      "fast": {
+        "sse": 0.030750087916363397,
+        "seconds": 0.0002953000002889894
+      },
+      "exact": {
+        "sse": 0.02943181206377109,
+        "seconds": 0.0010545000004640315
+      },
+      "float32-oracle": {
+        "sse": 0.02933191639024133,
+        "seconds": 0.0014917000007699244
+      },
+      "weight-only": {
+        "sse": 0.031173566326579374,
+        "seconds": 0.00030759999935980886
+      }
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        14511,
+        162027,
+        195233
+      ],
+      "first_column": 140,
+      "energy": 0.30024009943008423,
+      "fast": {
+        "sse": 0.008189263037696735,
+        "seconds": 0.00016999999934341758
+      },
+      "exact": {
+        "sse": 0.008189263037696735,
+        "seconds": 0.0002826999989338219
+      },
+      "float32-oracle": {
+        "sse": 0.008109611074591178,
+        "seconds": 0.00043290000030538067
+      },
+      "weight-only": {
+        "sse": 0.008874880283052984,
+        "seconds": 0.00016680000044289045
+      }
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "variant": "int3-g40",
+      "rows": [
+        14511,
+        162027,
+        195233
+      ],
+      "first_column": 120,
+      "energy": 3.812269687652588,
+      "fast": {
+        "sse": 0.03352156081071815,
+        "seconds": 0.00021410000044852495
+      },
+      "exact": {
+        "sse": 0.03352156081071815,
+        "seconds": 0.00045429999954649247
+      },
+      "float32-oracle": {
+        "sse": 0.029017868312575707,
+        "seconds": 0.0007355000016104896
+      },
+      "weight-only": {
+        "sse": 0.0827984045636673,
+        "seconds": 0.0002061000013782177
+      }
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        113,
+        371,
+        541
+      ],
+      "first_column": 816,
+      "energy": 0.01982652832329279,
+      "fast": {
+        "sse": 0.0013996096420658736,
+        "seconds": 0.0001823999991756864
+      },
+      "exact": {
+        "sse": 0.0013996096420658736,
+        "seconds": 0.00011360000280546956
+      },
+      "float32-oracle": {
+        "sse": 0.0013878534185263753,
+        "seconds": 0.0004078999991179444
+      },
+      "weight-only": {
+        "sse": 0.0013996096420658736,
+        "seconds": 0.00015910000001895241
+      }
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        113,
+        371,
+        541
+      ],
+      "first_column": 980,
+      "energy": 0.0134257587554103,
+      "fast": {
+        "sse": 0.001550147204319785,
+        "seconds": 0.0002175999979954213
+      },
+      "exact": {
+        "sse": 0.001550147204319785,
+        "seconds": 0.00028279999969527125
+      },
+      "float32-oracle": {
+        "sse": 0.0015455238289347165,
+        "seconds": 0.0005510000009962823
+      },
+      "weight-only": {
+        "sse": 0.001550147204319785,
+        "seconds": 0.00018659999841474928
+      }
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        113,
+        371,
+        541
+      ],
+      "first_column": 990,
+      "energy": 0.020110723051338653,
+      "fast": {
+        "sse": 0.001344310285677608,
+        "seconds": 0.00019260000044596381
+      },
+      "exact": {
+        "sse": 0.0013273211766353654,
+        "seconds": 0.00039149999793153256
+      },
+      "float32-oracle": {
+        "sse": 0.0013230921094349903,
+        "seconds": 0.0004974999974365346
+      },
+      "weight-only": {
+        "sse": 0.001344310285677608,
+        "seconds": 0.00018950000230688602
+      }
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        113,
+        371,
+        541
+      ],
+      "first_column": 480,
+      "energy": 0.0696139474163476,
+      "fast": {
+        "sse": 0.003557005428011715,
+        "seconds": 0.0002865000024030451
+      },
+      "exact": {
+        "sse": 0.0035490845447486465,
+        "seconds": 0.0009752000005391892
+      },
+      "float32-oracle": {
+        "sse": 0.0035350785615636568,
+        "seconds": 0.0018257999981869943
+      },
+      "weight-only": {
+        "sse": 0.003557005428011715,
+        "seconds": 0.00040580000131740235
+      }
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        113,
+        371,
+        541
+      ],
+      "first_column": 1340,
+      "energy": 0.010351259418541758,
+      "fast": {
+        "sse": 0.0003970760959788322,
+        "seconds": 0.00024480000138282776
+      },
+      "exact": {
+        "sse": 0.00038004629273302726,
+        "seconds": 0.000406000002840301
+      },
+      "float32-oracle": {
+        "sse": 0.00037901906905559823,
+        "seconds": 0.0006136000010883436
+      },
+      "weight-only": {
+        "sse": 0.0003970760959788322,
+        "seconds": 0.00023320000036619604
+      }
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        113,
+        371,
+        541
+      ],
+      "first_column": 280,
+      "energy": 0.021680040758202068,
+      "fast": {
+        "sse": 0.0006862790399289054,
+        "seconds": 0.00028329999986453913
+      },
+      "exact": {
+        "sse": 0.0006862790399289054,
+        "seconds": 0.0006666000008408446
+      },
+      "float32-oracle": {
+        "sse": 0.0006730643405754492,
+        "seconds": 0.0010165999992750585
+      },
+      "weight-only": {
+        "sse": 0.0006862790399289054,
+        "seconds": 0.0002858000007108785
+      }
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        836,
+        1113,
+        1788
+      ],
+      "first_column": 120,
+      "energy": 0.9350291550254042,
+      "fast": {
+        "sse": 0.09284535625008158,
+        "seconds": 0.00022730000273440965
+      },
+      "exact": {
+        "sse": 0.09284535625008158,
+        "seconds": 0.00015940000230330043
+      },
+      "float32-oracle": {
+        "sse": 0.09234451785878345,
+        "seconds": 0.0005883000012545381
+      },
+      "weight-only": {
+        "sse": 0.09284535625008158,
+        "seconds": 0.00021440000273287296
+      }
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        836,
+        1113,
+        1788
+      ],
+      "first_column": 280,
+      "energy": 0.2669943806831725,
+      "fast": {
+        "sse": 0.04468730354275863,
+        "seconds": 0.0001852000023063738
+      },
+      "exact": {
+        "sse": 0.044374887428034526,
+        "seconds": 0.00024390000180574134
+      },
+      "float32-oracle": {
+        "sse": 0.04435040551302097,
+        "seconds": 0.0003882000019075349
+      },
+      "weight-only": {
+        "sse": 0.04468730354275863,
+        "seconds": 0.0001545999984955415
+      }
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        836,
+        1113,
+        1788
+      ],
+      "first_column": 480,
+      "energy": 0.8663081272427462,
+      "fast": {
+        "sse": 0.0650696997297473,
+        "seconds": 0.00019249999968451448
+      },
+      "exact": {
+        "sse": 0.0650696997297473,
+        "seconds": 0.0004085000000486616
+      },
+      "float32-oracle": {
+        "sse": 0.06495712433176962,
+        "seconds": 0.0004653000032703858
+      },
+      "weight-only": {
+        "sse": 0.0650696997297473,
+        "seconds": 0.0001866000020527281
+      }
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        836,
+        1113,
+        1788
+      ],
+      "first_column": 320,
+      "energy": 9.579508471617409,
+      "fast": {
+        "sse": 0.52176445003537,
+        "seconds": 0.00028450000172597356
+      },
+      "exact": {
+        "sse": 0.52176445003537,
+        "seconds": 0.0010699000013119075
+      },
+      "float32-oracle": {
+        "sse": 0.5193000596474429,
+        "seconds": 0.0021326999994926155
+      },
+      "weight-only": {
+        "sse": 0.52176445003537,
+        "seconds": 0.00048099999912665226
+      }
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        836,
+        1113,
+        1788
+      ],
+      "first_column": 380,
+      "energy": 0.22923360906133894,
+      "fast": {
+        "sse": 0.007922127662425282,
+        "seconds": 0.0002829999975801911
+      },
+      "exact": {
+        "sse": 0.007861610369047867,
+        "seconds": 0.00043089999962830916
+      },
+      "float32-oracle": {
+        "sse": 0.007839822681256062,
+        "seconds": 0.0007575999989057891
+      },
+      "weight-only": {
+        "sse": 0.007922127662425282,
+        "seconds": 0.00029100000028847717
+      }
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "variant": "int3-g40",
+      "rows": [
+        836,
+        1113,
+        1788
+      ],
+      "first_column": 480,
+      "energy": 1.0200450882914538,
+      "fast": {
+        "sse": 0.08171920633344598,
+        "seconds": 0.00032020000071497634
+      },
+      "exact": {
+        "sse": 0.08171920633344598,
+        "seconds": 0.0007719000022916589
+      },
+      "float32-oracle": {
+        "sse": 0.08161351056725068,
+        "seconds": 0.0011094000001321547
+      },
+      "weight-only": {
+        "sse": 0.08171920633344598,
+        "seconds": 0.00020740000036312267
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        89,
+        92,
+        492
+      ],
+      "first_column": 1992,
+      "energy": 0.0040733846835792065,
+      "fast": {
+        "sse": 0.00028936246037380373,
+        "seconds": 0.00017550000120536424
+      },
+      "exact": {
+        "sse": 0.00028936246037380373,
+        "seconds": 0.00011649999942164868
+      },
+      "float32-oracle": {
+        "sse": 0.0002869534330936257,
+        "seconds": 0.000427700000727782
+      },
+      "weight-only": {
+        "sse": 0.000289658903125927,
+        "seconds": 0.00016210000103455968
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        89,
+        92,
+        492
+      ],
+      "first_column": 840,
+      "energy": 0.012056156992912292,
+      "fast": {
+        "sse": 0.0011725024868251852,
+        "seconds": 0.00026200000138487667
+      },
+      "exact": {
+        "sse": 0.0011725024868251852,
+        "seconds": 0.00036719999843626283
+      },
+      "float32-oracle": {
+        "sse": 0.0011701819407006926,
+        "seconds": 0.0005677000008290634
+      },
+      "weight-only": {
+        "sse": 0.0012138240648091594,
+        "seconds": 0.00023330000112764537
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        89,
+        92,
+        492
+      ],
+      "first_column": 1530,
+      "energy": 0.00524840597063303,
+      "fast": {
+        "sse": 0.00023063085650052592,
+        "seconds": 0.0002519000008760486
+      },
+      "exact": {
+        "sse": 0.00021821846370874708,
+        "seconds": 0.0005789999995613471
+      },
+      "float32-oracle": {
+        "sse": 0.0002165807020846074,
+        "seconds": 0.0006993000024522189
+      },
+      "weight-only": {
+        "sse": 0.00023063085650052592,
+        "seconds": 0.00028029999884893186
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        89,
+        92,
+        492
+      ],
+      "first_column": 2240,
+      "energy": 0.014280347153544426,
+      "fast": {
+        "sse": 0.0005740372197988544,
+        "seconds": 0.0004158000010647811
+      },
+      "exact": {
+        "sse": 0.0005675535480148966,
+        "seconds": 0.0016206000000238419
+      },
+      "float32-oracle": {
+        "sse": 0.0005655926329051647,
+        "seconds": 0.001868599996669218
+      },
+      "weight-only": {
+        "sse": 0.0005740372197988544,
+        "seconds": 0.0003276999996160157
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        89,
+        92,
+        492
+      ],
+      "first_column": 1460,
+      "energy": 0.0036580408923327923,
+      "fast": {
+        "sse": 9.733819632728408e-05,
+        "seconds": 0.00020980000044801272
+      },
+      "exact": {
+        "sse": 9.733819632728408e-05,
+        "seconds": 0.00027570000020205043
+      },
+      "float32-oracle": {
+        "sse": 9.644132720325633e-05,
+        "seconds": 0.000596199999563396
+      },
+      "weight-only": {
+        "sse": 9.745266760350502e-05,
+        "seconds": 0.00018030000137514435
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        89,
+        92,
+        492
+      ],
+      "first_column": 2360,
+      "energy": 0.005667717661708593,
+      "fast": {
+        "sse": 0.00016623136357916783,
+        "seconds": 0.0002503000032447744
+      },
+      "exact": {
+        "sse": 0.00016623136357916783,
+        "seconds": 0.0005137000007380266
+      },
+      "float32-oracle": {
+        "sse": 0.00015535283756401894,
+        "seconds": 0.000989699998172
+      },
+      "weight-only": {
+        "sse": 0.00016623136357916783,
+        "seconds": 0.00024000000121304765
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.v_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        264,
+        718,
+        727
+      ],
+      "first_column": 792,
+      "energy": 0.046252038329839706,
+      "fast": {
+        "sse": 0.003067651379466614,
+        "seconds": 0.0002829000004567206
+      },
+      "exact": {
+        "sse": 0.003067651379466614,
+        "seconds": 0.00017120000120485201
+      },
+      "float32-oracle": {
+        "sse": 0.0030460212568368095,
+        "seconds": 0.0004919999992125668
+      },
+      "weight-only": {
+        "sse": 0.0030770504939156146,
+        "seconds": 0.00017070000103558414
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.v_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        264,
+        718,
+        727
+      ],
+      "first_column": 180,
+      "energy": 0.11556828767061234,
+      "fast": {
+        "sse": 0.00995238027503448,
+        "seconds": 0.0001976000021386426
+      },
+      "exact": {
+        "sse": 0.00995238027503448,
+        "seconds": 0.00024159999884432182
+      },
+      "float32-oracle": {
+        "sse": 0.009933843652800934,
+        "seconds": 0.00039959999776328914
+      },
+      "weight-only": {
+        "sse": 0.011192070510830458,
+        "seconds": 0.00015309999798773788
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.v_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        264,
+        718,
+        727
+      ],
+      "first_column": 2250,
+      "energy": 0.03789418935775757,
+      "fast": {
+        "sse": 0.0017266876117925593,
+        "seconds": 0.0001923000017995946
+      },
+      "exact": {
+        "sse": 0.0017266876117925593,
+        "seconds": 0.0004044999986945186
+      },
+      "float32-oracle": {
+        "sse": 0.0017252439545135316,
+        "seconds": 0.0005048000020906329
+      },
+      "weight-only": {
+        "sse": 0.001731576686923292,
+        "seconds": 0.00019330000213813037
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.v_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        264,
+        718,
+        727
+      ],
+      "first_column": 80,
+      "energy": 0.3952939510345459,
+      "fast": {
+        "sse": 0.01605830565217227,
+        "seconds": 0.0002997999981744215
+      },
+      "exact": {
+        "sse": 0.01594657853861707,
+        "seconds": 0.0010179000018979423
+      },
+      "float32-oracle": {
+        "sse": 0.015888648673854318,
+        "seconds": 0.0014880000017001294
+      },
+      "weight-only": {
+        "sse": 0.022444494200856736,
+        "seconds": 0.00030329999935929663
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.v_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        264,
+        718,
+        727
+      ],
+      "first_column": 120,
+      "energy": 0.09474553167819977,
+      "fast": {
+        "sse": 0.0027542619481865267,
+        "seconds": 0.00018889999773819
+      },
+      "exact": {
+        "sse": 0.0027538259219008192,
+        "seconds": 0.00027739999859477393
+      },
+      "float32-oracle": {
+        "sse": 0.0027407146446591273,
+        "seconds": 0.0004393999988678843
+      },
+      "weight-only": {
+        "sse": 0.0030371509157107153,
+        "seconds": 0.00016980000145849772
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.v_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        264,
+        718,
+        727
+      ],
+      "first_column": 80,
+      "energy": 0.2084769904613495,
+      "fast": {
+        "sse": 0.006818325161777383,
+        "seconds": 0.00021070000002509914
+      },
+      "exact": {
+        "sse": 0.006818325161777383,
+        "seconds": 0.0009293999974033795
+      },
+      "float32-oracle": {
+        "sse": 0.006684912516350067,
+        "seconds": 0.0007882999998400919
+      },
+      "weight-only": {
+        "sse": 0.0073331693516144325,
+        "seconds": 0.0002150999971490819
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.v_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        9,
+        87,
+        915
+      ],
+      "first_column": 2280,
+      "energy": 0.017359036952257156,
+      "fast": {
+        "sse": 0.0009403213918133243,
+        "seconds": 0.00018150000323657878
+      },
+      "exact": {
+        "sse": 0.0009403213918133243,
+        "seconds": 0.0001201999984914437
+      },
+      "float32-oracle": {
+        "sse": 0.0009357806284568176,
+        "seconds": 0.00043960000039078295
+      },
+      "weight-only": {
+        "sse": 0.0009403213918133243,
+        "seconds": 0.00016429999959655106
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.v_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        9,
+        87,
+        915
+      ],
+      "first_column": 2040,
+      "energy": 0.01409684494137764,
+      "fast": {
+        "sse": 0.0013395754336949757,
+        "seconds": 0.00019890000112354755
+      },
+      "exact": {
+        "sse": 0.0013222360218305778,
+        "seconds": 0.00025209999876096845
+      },
+      "float32-oracle": {
+        "sse": 0.0013195909463678322,
+        "seconds": 0.00039739999920129776
+      },
+      "weight-only": {
+        "sse": 0.0013397985986691226,
+        "seconds": 0.0003039999974134844
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.v_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        9,
+        87,
+        915
+      ],
+      "first_column": 1440,
+      "energy": 0.026270922273397446,
+      "fast": {
+        "sse": 0.0012337163089745236,
+        "seconds": 0.0001953999999386724
+      },
+      "exact": {
+        "sse": 0.0012172012062082837,
+        "seconds": 0.0003845999999612104
+      },
+      "float32-oracle": {
+        "sse": 0.0012148228371414136,
+        "seconds": 0.0004687999971793033
+      },
+      "weight-only": {
+        "sse": 0.001221058500327632,
+        "seconds": 0.0001827000014600344
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.v_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        9,
+        87,
+        915
+      ],
+      "first_column": 1360,
+      "energy": 0.06654466688632965,
+      "fast": {
+        "sse": 0.002938476798145877,
+        "seconds": 0.00030169999809004366
+      },
+      "exact": {
+        "sse": 0.002799163770779611,
+        "seconds": 0.001002200002403697
+      },
+      "float32-oracle": {
+        "sse": 0.00279129695541258,
+        "seconds": 0.001470399998652283
+      },
+      "weight-only": {
+        "sse": 0.0029348742878512434,
+        "seconds": 0.00029510000240406953
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.v_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        9,
+        87,
+        915
+      ],
+      "first_column": 1300,
+      "energy": 0.01835602894425392,
+      "fast": {
+        "sse": 0.00048135918847558464,
+        "seconds": 0.0001702999979897868
+      },
+      "exact": {
+        "sse": 0.0004797826558705937,
+        "seconds": 0.00027009999757865444
+      },
+      "float32-oracle": {
+        "sse": 0.0004747673671483049,
+        "seconds": 0.0004310000003897585
+      },
+      "weight-only": {
+        "sse": 0.00048135918847558464,
+        "seconds": 0.00017909999951370992
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.v_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        9,
+        87,
+        915
+      ],
+      "first_column": 40,
+      "energy": 0.1980821192264557,
+      "fast": {
+        "sse": 0.01105799060172137,
+        "seconds": 0.00020060000315424986
+      },
+      "exact": {
+        "sse": 0.01105799060172137,
+        "seconds": 0.00042519999988144264
+      },
+      "float32-oracle": {
+        "sse": 0.010858753266275677,
+        "seconds": 0.0009181999994325452
+      },
+      "weight-only": {
+        "sse": 0.01126377681158948,
+        "seconds": 0.0002137000010407064
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.16.mlp.gate_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        5257,
+        5949,
+        6239
+      ],
+      "first_column": 1128,
+      "energy": 0.00564985116943717,
+      "fast": {
+        "sse": 0.000366732332516443,
+        "seconds": 0.00017859999934444204
+      },
+      "exact": {
+        "sse": 0.000366732332516443,
+        "seconds": 0.00011959999756072648
+      },
+      "float32-oracle": {
+        "sse": 0.00036322161745157674,
+        "seconds": 0.00041059999784920365
+      },
+      "weight-only": {
+        "sse": 0.00036722529762099886,
+        "seconds": 0.00015519999942625873
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.16.mlp.gate_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        5257,
+        5949,
+        6239
+      ],
+      "first_column": 2360,
+      "energy": 0.0034032545518130064,
+      "fast": {
+        "sse": 0.0003385921356088248,
+        "seconds": 0.0002942000028269831
+      },
+      "exact": {
+        "sse": 0.0003385921356088248,
+        "seconds": 0.00035179999758838676
+      },
+      "float32-oracle": {
+        "sse": 0.00033692362468397765,
+        "seconds": 0.0005041000003984664
+      },
+      "weight-only": {
+        "sse": 0.0003385921356088248,
+        "seconds": 0.00020220000078552403
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.16.mlp.gate_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        5257,
+        5949,
+        6239
+      ],
+      "first_column": 480,
+      "energy": 0.011899411678314209,
+      "fast": {
+        "sse": 0.0004231368835464455,
+        "seconds": 0.000258100000792183
+      },
+      "exact": {
+        "sse": 0.0004231368835464455,
+        "seconds": 0.0005910999971092679
+      },
+      "float32-oracle": {
+        "sse": 0.00041909929079583135,
+        "seconds": 0.0008302999995066784
+      },
+      "weight-only": {
+        "sse": 0.00043165898335440856,
+        "seconds": 0.0002936999990197364
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.16.mlp.gate_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        5257,
+        5949,
+        6239
+      ],
+      "first_column": 2160,
+      "energy": 0.013755498453974724,
+      "fast": {
+        "sse": 0.0006237222292223544,
+        "seconds": 0.0004195000001345761
+      },
+      "exact": {
+        "sse": 0.0005908799342239249,
+        "seconds": 0.0012692000018432736
+      },
+      "float32-oracle": {
+        "sse": 0.0005893137418893804,
+        "seconds": 0.0018161999978474341
+      },
+      "weight-only": {
+        "sse": 0.0006237895875657501,
+        "seconds": 0.0003724999987753108
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.16.mlp.gate_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        5257,
+        5949,
+        6239
+      ],
+      "first_column": 2320,
+      "energy": 0.0032774831634014845,
+      "fast": {
+        "sse": 9.65120041879581e-05,
+        "seconds": 0.00021419999757199548
+      },
+      "exact": {
+        "sse": 9.65120041879581e-05,
+        "seconds": 0.0003361999988555908
+      },
+      "float32-oracle": {
+        "sse": 9.569137442497617e-05,
+        "seconds": 0.0005415000014181715
+      },
+      "weight-only": {
+        "sse": 9.693288514451447e-05,
+        "seconds": 0.0002046999979938846
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.16.mlp.gate_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        5257,
+        5949,
+        6239
+      ],
+      "first_column": 1360,
+      "energy": 0.007048324216157198,
+      "fast": {
+        "sse": 0.00038621459311040173,
+        "seconds": 0.00024510000002919696
+      },
+      "exact": {
+        "sse": 0.00038621459311040173,
+        "seconds": 0.0005447000003186986
+      },
+      "float32-oracle": {
+        "sse": 0.0003736139512935363,
+        "seconds": 0.0008936000012909062
+      },
+      "weight-only": {
+        "sse": 0.0003878070059972878,
+        "seconds": 0.00024960000155260786
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.gate_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        5954,
+        7192,
+        7213
+      ],
+      "first_column": 816,
+      "energy": 0.0045670703984797,
+      "fast": {
+        "sse": 0.0002699874220800165,
+        "seconds": 0.00021919999926467426
+      },
+      "exact": {
+        "sse": 0.0002699874220800165,
+        "seconds": 0.0001430000011168886
+      },
+      "float32-oracle": {
+        "sse": 0.00026822520759072133,
+        "seconds": 0.0005340999996406026
+      },
+      "weight-only": {
+        "sse": 0.00027021048964305744,
+        "seconds": 0.00019919999976991676
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.gate_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        5954,
+        7192,
+        7213
+      ],
+      "first_column": 100,
+      "energy": 0.00675328029319644,
+      "fast": {
+        "sse": 0.0006665993347850851,
+        "seconds": 0.0001940000001923181
+      },
+      "exact": {
+        "sse": 0.0006665993347850851,
+        "seconds": 0.0002519000008760486
+      },
+      "float32-oracle": {
+        "sse": 0.0006622626409829577,
+        "seconds": 0.00040360000275541097
+      },
+      "weight-only": {
+        "sse": 0.0006676647565358983,
+        "seconds": 0.00017420000222045928
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.gate_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        5954,
+        7192,
+        7213
+      ],
+      "first_column": 1140,
+      "energy": 0.0044993069022893906,
+      "fast": {
+        "sse": 0.0002045875721918385,
+        "seconds": 0.00018670000281417742
+      },
+      "exact": {
+        "sse": 0.0001980594588577235,
+        "seconds": 0.0003885000005539041
+      },
+      "float32-oracle": {
+        "sse": 0.0001973066980563683,
+        "seconds": 0.0004609000025084242
+      },
+      "weight-only": {
+        "sse": 0.0002045875721918385,
+        "seconds": 0.00018759999875328504
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.gate_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        5954,
+        7192,
+        7213
+      ],
+      "first_column": 320,
+      "energy": 0.018565090373158455,
+      "fast": {
+        "sse": 0.0006846126375556808,
+        "seconds": 0.00030390000029001385
+      },
+      "exact": {
+        "sse": 0.0006433177740854613,
+        "seconds": 0.0010387999973318074
+      },
+      "float32-oracle": {
+        "sse": 0.000642792586054155,
+        "seconds": 0.0016982000015559606
+      },
+      "weight-only": {
+        "sse": 0.000676728757044547,
+        "seconds": 0.000383399998099776
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.gate_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        5954,
+        7192,
+        7213
+      ],
+      "first_column": 740,
+      "energy": 0.0037295848596841097,
+      "fast": {
+        "sse": 0.00011550270712302576,
+        "seconds": 0.00022009999884176068
+      },
+      "exact": {
+        "sse": 0.00011548116606097494,
+        "seconds": 0.0003347999991092365
+      },
+      "float32-oracle": {
+        "sse": 0.00011431271731069229,
+        "seconds": 0.0005713999998988584
+      },
+      "weight-only": {
+        "sse": 0.00011550270712302576,
+        "seconds": 0.00020510000103968196
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.gate_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        5954,
+        7192,
+        7213
+      ],
+      "first_column": 2480,
+      "energy": 0.007149212062358856,
+      "fast": {
+        "sse": 0.0002892385448274183,
+        "seconds": 0.0002448999985062983
+      },
+      "exact": {
+        "sse": 0.0002892385448274183,
+        "seconds": 0.0005512999996426515
+      },
+      "float32-oracle": {
+        "sse": 0.0002779151306222627,
+        "seconds": 0.000881299998582108
+      },
+      "weight-only": {
+        "sse": 0.00028937387495763146,
+        "seconds": 0.00024449999909847975
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.12.mlp.gate_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        372,
+        711,
+        2860
+      ],
+      "first_column": 1416,
+      "energy": 0.005270699504762888,
+      "fast": {
+        "sse": 0.0003737914299604898,
+        "seconds": 0.0002263000023958739
+      },
+      "exact": {
+        "sse": 0.0003737914299604898,
+        "seconds": 0.00014589999773306772
+      },
+      "float32-oracle": {
+        "sse": 0.0003726875080485445,
+        "seconds": 0.000506899999891175
+      },
+      "weight-only": {
+        "sse": 0.0003737914299604898,
+        "seconds": 0.00019350000002305023
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.12.mlp.gate_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        372,
+        711,
+        2860
+      ],
+      "first_column": 760,
+      "energy": 0.004634251818060875,
+      "fast": {
+        "sse": 0.00045780000617299534,
+        "seconds": 0.00019629999951575883
+      },
+      "exact": {
+        "sse": 0.00045780000617299534,
+        "seconds": 0.00024420000045211054
+      },
+      "float32-oracle": {
+        "sse": 0.000456037373905412,
+        "seconds": 0.0004239999980200082
+      },
+      "weight-only": {
+        "sse": 0.00045853854768576895,
+        "seconds": 0.00016060000052675605
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.12.mlp.gate_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        372,
+        711,
+        2860
+      ],
+      "first_column": 2190,
+      "energy": 0.009564080275595188,
+      "fast": {
+        "sse": 0.00047610994205013777,
+        "seconds": 0.0001854999973147642
+      },
+      "exact": {
+        "sse": 0.00045824745519794033,
+        "seconds": 0.0005735999984608497
+      },
+      "float32-oracle": {
+        "sse": 0.0004569351082826982,
+        "seconds": 0.0004780999988724943
+      },
+      "weight-only": {
+        "sse": 0.00047345689949249023,
+        "seconds": 0.00022110000281827524
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.12.mlp.gate_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        372,
+        711,
+        2860
+      ],
+      "first_column": 1120,
+      "energy": 0.019348544999957085,
+      "fast": {
+        "sse": 0.0007833881325384462,
+        "seconds": 0.00043199999709031545
+      },
+      "exact": {
+        "sse": 0.0007295256163924391,
+        "seconds": 0.001036100002238527
+      },
+      "float32-oracle": {
+        "sse": 0.000726950827803995,
+        "seconds": 0.0016505999992659781
+      },
+      "weight-only": {
+        "sse": 0.0007778958137897439,
+        "seconds": 0.00044780000098398887
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.12.mlp.gate_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        372,
+        711,
+        2860
+      ],
+      "first_column": 2040,
+      "energy": 0.00660975044593215,
+      "fast": {
+        "sse": 0.0002300829285303009,
+        "seconds": 0.00021159999960218556
+      },
+      "exact": {
+        "sse": 0.0002300829285303009,
+        "seconds": 0.00034020000020973384
+      },
+      "float32-oracle": {
+        "sse": 0.00022917029712639633,
+        "seconds": 0.0005516999990504701
+      },
+      "weight-only": {
+        "sse": 0.00023032384094832025,
+        "seconds": 0.00021330000163288787
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.12.mlp.gate_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        372,
+        711,
+        2860
+      ],
+      "first_column": 1440,
+      "energy": 0.011593055911362171,
+      "fast": {
+        "sse": 0.0005330220250594981,
+        "seconds": 0.0002466000005370006
+      },
+      "exact": {
+        "sse": 0.0005330220250594981,
+        "seconds": 0.0005243999985395931
+      },
+      "float32-oracle": {
+        "sse": 0.0005229102890979666,
+        "seconds": 0.0008707999986654613
+      },
+      "weight-only": {
+        "sse": 0.0005330220250594981,
+        "seconds": 0.0002569999996921979
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.20.linear_attn.in_proj_z.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        646,
+        1198,
+        3197
+      ],
+      "first_column": 2304,
+      "energy": 0.016977787017822266,
+      "fast": {
+        "sse": 0.000988671253052996,
+        "seconds": 0.00018599999748403206
+      },
+      "exact": {
+        "sse": 0.000988671253052996,
+        "seconds": 0.00012079999942216091
+      },
+      "float32-oracle": {
+        "sse": 0.000978076970996024,
+        "seconds": 0.0004415000003064051
+      },
+      "weight-only": {
+        "sse": 0.000988671253052996,
+        "seconds": 0.00016970000069704838
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.20.linear_attn.in_proj_z.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        646,
+        1198,
+        3197
+      ],
+      "first_column": 60,
+      "energy": 0.1394045352935791,
+      "fast": {
+        "sse": 0.01236085312918523,
+        "seconds": 0.00027159999808645807
+      },
+      "exact": {
+        "sse": 0.01236085312918523,
+        "seconds": 0.00027430000045569614
+      },
+      "float32-oracle": {
+        "sse": 0.012318065293100517,
+        "seconds": 0.0005572999980358873
+      },
+      "weight-only": {
+        "sse": 0.012532837557525869,
+        "seconds": 0.00026539999817032367
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.20.linear_attn.in_proj_z.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        646,
+        1198,
+        3197
+      ],
+      "first_column": 150,
+      "energy": 0.10087457299232483,
+      "fast": {
+        "sse": 0.004904713314062338,
+        "seconds": 0.000252800000453135
+      },
+      "exact": {
+        "sse": 0.004904713314062338,
+        "seconds": 0.00043430000005173497
+      },
+      "float32-oracle": {
+        "sse": 0.004879599880505231,
+        "seconds": 0.000511399997776607
+      },
+      "weight-only": {
+        "sse": 0.004940228238531722,
+        "seconds": 0.00027129999944008887
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.20.linear_attn.in_proj_z.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        646,
+        1198,
+        3197
+      ],
+      "first_column": 320,
+      "energy": 0.1272416114807129,
+      "fast": {
+        "sse": 0.005058154269158395,
+        "seconds": 0.0003297000002930872
+      },
+      "exact": {
+        "sse": 0.005021660876373416,
+        "seconds": 0.0012456000004021917
+      },
+      "float32-oracle": {
+        "sse": 0.004998109187599592,
+        "seconds": 0.0018715000005613547
+      },
+      "weight-only": {
+        "sse": 0.005265159811158535,
+        "seconds": 0.00037770000199088827
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.20.linear_attn.in_proj_z.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        646,
+        1198,
+        3197
+      ],
+      "first_column": 1100,
+      "energy": 0.015508664771914482,
+      "fast": {
+        "sse": 0.0004518471827584374,
+        "seconds": 0.00018339999951422215
+      },
+      "exact": {
+        "sse": 0.0004170080197483779,
+        "seconds": 0.0003614999986893963
+      },
+      "float32-oracle": {
+        "sse": 0.0004148980873355414,
+        "seconds": 0.0006829999983892776
+      },
+      "weight-only": {
+        "sse": 0.0004537592616801652,
+        "seconds": 0.00023130000045057386
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.20.linear_attn.in_proj_z.weight",
+      "variant": "int3-g40",
+      "rows": [
+        646,
+        1198,
+        3197
+      ],
+      "first_column": 2120,
+      "energy": 0.031082287430763245,
+      "fast": {
+        "sse": 0.0009377191689072745,
+        "seconds": 0.0002753000007942319
+      },
+      "exact": {
+        "sse": 0.0009377191689072745,
+        "seconds": 0.0005772999975306448
+      },
+      "float32-oracle": {
+        "sse": 0.0009255389681111915,
+        "seconds": 0.0008005999989109114
+      },
+      "weight-only": {
+        "sse": 0.0009377191689072745,
+        "seconds": 0.00024000000121304765
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        9,
+        29,
+        30
+      ],
+      "first_column": 1488,
+      "energy": 0.012478794902563095,
+      "fast": {
+        "sse": 0.0007979890119393228,
+        "seconds": 0.0002365000000281725
+      },
+      "exact": {
+        "sse": 0.0007979890119393228,
+        "seconds": 0.0001664000010350719
+      },
+      "float32-oracle": {
+        "sse": 0.0007917824687955985,
+        "seconds": 0.0006566999982169364
+      },
+      "weight-only": {
+        "sse": 0.0007979890119393228,
+        "seconds": 0.000393000002077315
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        9,
+        29,
+        30
+      ],
+      "first_column": 1600,
+      "energy": 0.011236262507736683,
+      "fast": {
+        "sse": 0.0010694350877597568,
+        "seconds": 0.0002499999973224476
+      },
+      "exact": {
+        "sse": 0.0010693456651347454,
+        "seconds": 0.00033030000122380443
+      },
+      "float32-oracle": {
+        "sse": 0.0010680056784749814,
+        "seconds": 0.00043420000292826444
+      },
+      "weight-only": {
+        "sse": 0.0010694350877597568,
+        "seconds": 0.0001669000012043398
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        9,
+        29,
+        30
+      ],
+      "first_column": 1830,
+      "energy": 0.01480050664395094,
+      "fast": {
+        "sse": 0.0006084291506573325,
+        "seconds": 0.00019180000163032673
+      },
+      "exact": {
+        "sse": 0.0006070659666075535,
+        "seconds": 0.00042690000191214494
+      },
+      "float32-oracle": {
+        "sse": 0.0006052810483826223,
+        "seconds": 0.0004734999965876341
+      },
+      "weight-only": {
+        "sse": 0.0006084291506573325,
+        "seconds": 0.00018990000171470456
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        9,
+        29,
+        30
+      ],
+      "first_column": 1920,
+      "energy": 0.04086357727646828,
+      "fast": {
+        "sse": 0.0019285289686113618,
+        "seconds": 0.0007630000000062864
+      },
+      "exact": {
+        "sse": 0.0018756323110971833,
+        "seconds": 0.0015292999996745493
+      },
+      "float32-oracle": {
+        "sse": 0.0018732588239371438,
+        "seconds": 0.00155570000060834
+      },
+      "weight-only": {
+        "sse": 0.001949905414431209,
+        "seconds": 0.00031680000029155053
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        9,
+        29,
+        30
+      ],
+      "first_column": 1340,
+      "energy": 0.009489472955465317,
+      "fast": {
+        "sse": 0.000252008038408805,
+        "seconds": 0.00018450000061420724
+      },
+      "exact": {
+        "sse": 0.0002505349611588391,
+        "seconds": 0.000298099999781698
+      },
+      "float32-oracle": {
+        "sse": 0.0002455780321753626,
+        "seconds": 0.0004636000012396835
+      },
+      "weight-only": {
+        "sse": 0.00025382694906120903,
+        "seconds": 0.00016799999866634607
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.1.linear_attn.in_proj_a.weight",
+      "variant": "int3-g40",
+      "rows": [
+        9,
+        29,
+        30
+      ],
+      "first_column": 280,
+      "energy": 0.1404874324798584,
+      "fast": {
+        "sse": 0.0040658120666575235,
+        "seconds": 0.00021270000070217066
+      },
+      "exact": {
+        "sse": 0.0040658120666575235,
+        "seconds": 0.00047279999853344634
+      },
+      "float32-oracle": {
+        "sse": 0.0040240018873644425,
+        "seconds": 0.0007573000002594199
+      },
+      "weight-only": {
+        "sse": 0.005607179959582107,
+        "seconds": 0.00020669999867095612
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.2.linear_attn.in_proj_z.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        1304,
+        2293,
+        4073
+      ],
+      "first_column": 2376,
+      "energy": 0.005189066287130117,
+      "fast": {
+        "sse": 0.0003362177276160513,
+        "seconds": 0.00018199999976786785
+      },
+      "exact": {
+        "sse": 0.0003362177276160513,
+        "seconds": 0.00013479999688570388
+      },
+      "float32-oracle": {
+        "sse": 0.0003333475884984254,
+        "seconds": 0.0004181000003882218
+      },
+      "weight-only": {
+        "sse": 0.0003370183656031574,
+        "seconds": 0.00016110000069602393
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.2.linear_attn.in_proj_z.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        1304,
+        2293,
+        4073
+      ],
+      "first_column": 2100,
+      "energy": 0.0051339431665837765,
+      "fast": {
+        "sse": 0.0005207955397516467,
+        "seconds": 0.00018339999951422215
+      },
+      "exact": {
+        "sse": 0.0005188618495965763,
+        "seconds": 0.00025430000096093863
+      },
+      "float32-oracle": {
+        "sse": 0.0005184614751028276,
+        "seconds": 0.0004063000014866702
+      },
+      "weight-only": {
+        "sse": 0.0005207955397516467,
+        "seconds": 0.0001539999975648243
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.2.linear_attn.in_proj_z.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        1304,
+        2293,
+        4073
+      ],
+      "first_column": 960,
+      "energy": 0.007797657512128353,
+      "fast": {
+        "sse": 0.0003368362474245041,
+        "seconds": 0.00018320000162930228
+      },
+      "exact": {
+        "sse": 0.00033363427337687005,
+        "seconds": 0.0003882000019075349
+      },
+      "float32-oracle": {
+        "sse": 0.000331967853632843,
+        "seconds": 0.0004571999998006504
+      },
+      "weight-only": {
+        "sse": 0.0003368647840283006,
+        "seconds": 0.0001953999999386724
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.2.linear_attn.in_proj_z.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        1304,
+        2293,
+        4073
+      ],
+      "first_column": 1280,
+      "energy": 0.022721998393535614,
+      "fast": {
+        "sse": 0.0010335250791644914,
+        "seconds": 0.0003775999975914601
+      },
+      "exact": {
+        "sse": 0.0009889479673560856,
+        "seconds": 0.001398600001266459
+      },
+      "float32-oracle": {
+        "sse": 0.00098614484472113,
+        "seconds": 0.002183699998568045
+      },
+      "weight-only": {
+        "sse": 0.0010335250791644914,
+        "seconds": 0.00048149999929592013
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.2.linear_attn.in_proj_z.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        1304,
+        2293,
+        4073
+      ],
+      "first_column": 1180,
+      "energy": 0.005114232189953327,
+      "fast": {
+        "sse": 0.00015429580966253438,
+        "seconds": 0.00021329999799490906
+      },
+      "exact": {
+        "sse": 0.0001523455092402156,
+        "seconds": 0.0002826999989338219
+      },
+      "float32-oracle": {
+        "sse": 0.00015151975882373277,
+        "seconds": 0.00043960000039078295
+      },
+      "weight-only": {
+        "sse": 0.00015429580966253438,
+        "seconds": 0.00017329999900539406
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.2.linear_attn.in_proj_z.weight",
+      "variant": "int3-g40",
+      "rows": [
+        1304,
+        2293,
+        4073
+      ],
+      "first_column": 1600,
+      "energy": 0.009431827813386917,
+      "fast": {
+        "sse": 0.0003280844370970228,
+        "seconds": 0.00021210000340943225
+      },
+      "exact": {
+        "sse": 0.0003280844370970228,
+        "seconds": 0.00045170000157668255
+      },
+      "float32-oracle": {
+        "sse": 0.0003194723562337105,
+        "seconds": 0.0007342999997490551
+      },
+      "weight-only": {
+        "sse": 0.0003280844370970228,
+        "seconds": 0.00020740000036312267
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.21.mlp.linear_fc1.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        726,
+        999,
+        1143
+      ],
+      "first_column": 552,
+      "energy": 0.022462082911488324,
+      "fast": {
+        "sse": 0.001736268975919642,
+        "seconds": 0.00017719999959808774
+      },
+      "exact": {
+        "sse": 0.001736268975919642,
+        "seconds": 0.00011649999942164868
+      },
+      "float32-oracle": {
+        "sse": 0.0017254374742943566,
+        "seconds": 0.00040359999911743216
+      },
+      "weight-only": {
+        "sse": 0.001736268975919642,
+        "seconds": 0.00015949999942677096
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.21.mlp.linear_fc1.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        726,
+        999,
+        1143
+      ],
+      "first_column": 200,
+      "energy": 0.01850668270640199,
+      "fast": {
+        "sse": 0.0018633639230642984,
+        "seconds": 0.00019880000036209822
+      },
+      "exact": {
+        "sse": 0.0018616724243400995,
+        "seconds": 0.0002648999980010558
+      },
+      "float32-oracle": {
+        "sse": 0.0018560202364140267,
+        "seconds": 0.0004484000019147061
+      },
+      "weight-only": {
+        "sse": 0.0018633639230642984,
+        "seconds": 0.0001737000020511914
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.21.mlp.linear_fc1.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        726,
+        999,
+        1143
+      ],
+      "first_column": 480,
+      "energy": 0.03254156586558565,
+      "fast": {
+        "sse": 0.001564492698193476,
+        "seconds": 0.00019629999951575883
+      },
+      "exact": {
+        "sse": 0.001564492698193476,
+        "seconds": 0.00042780000148923136
+      },
+      "float32-oracle": {
+        "sse": 0.0015579980521968216,
+        "seconds": 0.00048289999904227443
+      },
+      "weight-only": {
+        "sse": 0.001564492698193476,
+        "seconds": 0.00019769999926211312
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.21.mlp.linear_fc1.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        726,
+        999,
+        1143
+      ],
+      "first_column": 640,
+      "energy": 0.07893312573981248,
+      "fast": {
+        "sse": 0.003313174849669309,
+        "seconds": 0.0003133999998681247
+      },
+      "exact": {
+        "sse": 0.0032357585018338852,
+        "seconds": 0.0016789999972388614
+      },
+      "float32-oracle": {
+        "sse": 0.0032311511354618967,
+        "seconds": 0.0015602000021317508
+      },
+      "weight-only": {
+        "sse": 0.003313174849669309,
+        "seconds": 0.0003262999998696614
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.21.mlp.linear_fc1.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        726,
+        999,
+        1143
+      ],
+      "first_column": 780,
+      "energy": 0.01800269458232151,
+      "fast": {
+        "sse": 0.0007116253463976818,
+        "seconds": 0.00017730000035953708
+      },
+      "exact": {
+        "sse": 0.0006871995097270656,
+        "seconds": 0.00030639999749837443
+      },
+      "float32-oracle": {
+        "sse": 0.0006827273549536355,
+        "seconds": 0.000464000000647502
+      },
+      "weight-only": {
+        "sse": 0.0007116253463976818,
+        "seconds": 0.00017040000238921493
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.21.mlp.linear_fc1.weight",
+      "variant": "int3-g40",
+      "rows": [
+        726,
+        999,
+        1143
+      ],
+      "first_column": 0,
+      "energy": 0.039678715394813935,
+      "fast": {
+        "sse": 0.0019464122522663274,
+        "seconds": 0.0002199000009568408
+      },
+      "exact": {
+        "sse": 0.0019464122522663274,
+        "seconds": 0.0004645000008167699
+      },
+      "float32-oracle": {
+        "sse": 0.001929906108932096,
+        "seconds": 0.0007473000005120412
+      },
+      "weight-only": {
+        "sse": 0.0019464122522663274,
+        "seconds": 0.00022030000036465935
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.11.mlp.linear_fc1.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        1426,
+        1723,
+        2899
+      ],
+      "first_column": 528,
+      "energy": 0.03357853268971667,
+      "fast": {
+        "sse": 0.002793596765597161,
+        "seconds": 0.00026330000036978163
+      },
+      "exact": {
+        "sse": 0.002793596765597161,
+        "seconds": 0.00015519999942625873
+      },
+      "float32-oracle": {
+        "sse": 0.0027806046966527068,
+        "seconds": 0.0004647999994631391
+      },
+      "weight-only": {
+        "sse": 0.002793596765597161,
+        "seconds": 0.00016599999798927456
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.11.mlp.linear_fc1.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        1426,
+        1723,
+        2899
+      ],
+      "first_column": 0,
+      "energy": 0.026170373759910603,
+      "fast": {
+        "sse": 0.003119426222227162,
+        "seconds": 0.00017609999849810265
+      },
+      "exact": {
+        "sse": 0.0031110202117048402,
+        "seconds": 0.0002418000003672205
+      },
+      "float32-oracle": {
+        "sse": 0.003109527843215479,
+        "seconds": 0.00038610000046901405
+      },
+      "weight-only": {
+        "sse": 0.003119426222227162,
+        "seconds": 0.00014740000187885016
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.11.mlp.linear_fc1.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        1426,
+        1723,
+        2899
+      ],
+      "first_column": 720,
+      "energy": 0.043859649707883364,
+      "fast": {
+        "sse": 0.0018101704750677072,
+        "seconds": 0.0001818999990064185
+      },
+      "exact": {
+        "sse": 0.0017818439064427594,
+        "seconds": 0.0003859000025840942
+      },
+      "float32-oracle": {
+        "sse": 0.0017747446820517514,
+        "seconds": 0.0004717999981949106
+      },
+      "weight-only": {
+        "sse": 0.0018101704750677072,
+        "seconds": 0.0001875000016298145
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.11.mlp.linear_fc1.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        1426,
+        1723,
+        2899
+      ],
+      "first_column": 240,
+      "energy": 0.11680060313594343,
+      "fast": {
+        "sse": 0.005162333060895641,
+        "seconds": 0.0002857999970728997
+      },
+      "exact": {
+        "sse": 0.005075587629932876,
+        "seconds": 0.0009777999985089991
+      },
+      "float32-oracle": {
+        "sse": 0.005044208888809178,
+        "seconds": 0.0027656000020215288
+      },
+      "weight-only": {
+        "sse": 0.005162333060895641,
+        "seconds": 0.0005696000007446855
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.11.mlp.linear_fc1.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        1426,
+        1723,
+        2899
+      ],
+      "first_column": 320,
+      "energy": 0.03382458590385795,
+      "fast": {
+        "sse": 0.0011965343522177818,
+        "seconds": 0.00020319999748608097
+      },
+      "exact": {
+        "sse": 0.0011299919656551083,
+        "seconds": 0.0003200000028300565
+      },
+      "float32-oracle": {
+        "sse": 0.0011268736755525774,
+        "seconds": 0.0010240999981760979
+      },
+      "weight-only": {
+        "sse": 0.0011965343522177818,
+        "seconds": 0.00025909999749273993
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.11.mlp.linear_fc1.weight",
+      "variant": "int3-g40",
+      "rows": [
+        1426,
+        1723,
+        2899
+      ],
+      "first_column": 920,
+      "energy": 0.06473895906765392,
+      "fast": {
+        "sse": 0.002292543643306999,
+        "seconds": 0.000535300001502037
+      },
+      "exact": {
+        "sse": 0.002292543643306999,
+        "seconds": 0.0010801999997056555
+      },
+      "float32-oracle": {
+        "sse": 0.00227605153579738,
+        "seconds": 0.0011059000025852583
+      },
+      "weight-only": {
+        "sse": 0.002292543643306999,
+        "seconds": 0.0002392999995208811
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.4.mlp.linear_fc1.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        410,
+        1248,
+        3939
+      ],
+      "first_column": 384,
+      "energy": 0.05025579497873878,
+      "fast": {
+        "sse": 0.003250955160956757,
+        "seconds": 0.00021660000129486434
+      },
+      "exact": {
+        "sse": 0.003250955160956757,
+        "seconds": 0.00018599999748403206
+      },
+      "float32-oracle": {
+        "sse": 0.0032177301132061305,
+        "seconds": 0.0006501000025309622
+      },
+      "weight-only": {
+        "sse": 0.003250955160956757,
+        "seconds": 0.0007371000028797425
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.4.mlp.linear_fc1.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        410,
+        1248,
+        3939
+      ],
+      "first_column": 900,
+      "energy": 0.03151533249911154,
+      "fast": {
+        "sse": 0.003472691071067402,
+        "seconds": 0.00023520000104326755
+      },
+      "exact": {
+        "sse": 0.003472691071067402,
+        "seconds": 0.0003364000003784895
+      },
+      "float32-oracle": {
+        "sse": 0.003469540604415144,
+        "seconds": 0.0005665000026056077
+      },
+      "weight-only": {
+        "sse": 0.003472691071067402,
+        "seconds": 0.00022790000002714805
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.4.mlp.linear_fc1.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        410,
+        1248,
+        3939
+      ],
+      "first_column": 630,
+      "energy": 0.04185592644375902,
+      "fast": {
+        "sse": 0.0019726476237451607,
+        "seconds": 0.00022159999934956431
+      },
+      "exact": {
+        "sse": 0.0019613687733937013,
+        "seconds": 0.0004302000015741214
+      },
+      "float32-oracle": {
+        "sse": 0.00195858311671661,
+        "seconds": 0.0005576000003202353
+      },
+      "weight-only": {
+        "sse": 0.0019726476237451607,
+        "seconds": 0.00023020000298856758
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.4.mlp.linear_fc1.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        410,
+        1248,
+        3939
+      ],
+      "first_column": 240,
+      "energy": 0.13724983127578128,
+      "fast": {
+        "sse": 0.005431174567618768,
+        "seconds": 0.00037769999835290946
+      },
+      "exact": {
+        "sse": 0.005146697790522126,
+        "seconds": 0.0012028999990434386
+      },
+      "float32-oracle": {
+        "sse": 0.005107501878166859,
+        "seconds": 0.0017007999995257705
+      },
+      "weight-only": {
+        "sse": 0.005431174567618768,
+        "seconds": 0.00038219999987632036
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.4.mlp.linear_fc1.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        410,
+        1248,
+        3939
+      ],
+      "first_column": 120,
+      "energy": 0.03305613080534897,
+      "fast": {
+        "sse": 0.0010989689868523556,
+        "seconds": 0.000185500000952743
+      },
+      "exact": {
+        "sse": 0.0010801599953111918,
+        "seconds": 0.00029269999868120067
+      },
+      "float32-oracle": {
+        "sse": 0.0010751498062098429,
+        "seconds": 0.0004971000016666949
+      },
+      "weight-only": {
+        "sse": 0.0010989689868523556,
+        "seconds": 0.0002426999999443069
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.4.mlp.linear_fc1.weight",
+      "variant": "int3-g40",
+      "rows": [
+        410,
+        1248,
+        3939
+      ],
+      "first_column": 0,
+      "energy": 0.07614071794159827,
+      "fast": {
+        "sse": 0.0029069346965115983,
+        "seconds": 0.00024979999943752773
+      },
+      "exact": {
+        "sse": 0.0029069346965115983,
+        "seconds": 0.0006245999975362793
+      },
+      "float32-oracle": {
+        "sse": 0.0028646734781820624,
+        "seconds": 0.0010353999969083816
+      },
+      "weight-only": {
+        "sse": 0.0029069346965115983,
+        "seconds": 0.00024090000079013407
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.12.mlp.linear_fc2.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        275,
+        325,
+        840
+      ],
+      "first_column": 744,
+      "energy": 0.03047534972080257,
+      "fast": {
+        "sse": 0.002041698512352962,
+        "seconds": 0.00022950000129640102
+      },
+      "exact": {
+        "sse": 0.002041698512352962,
+        "seconds": 0.00014820000069448724
+      },
+      "float32-oracle": {
+        "sse": 0.002031096939889002,
+        "seconds": 0.0005237999976088759
+      },
+      "weight-only": {
+        "sse": 0.002041698512352962,
+        "seconds": 0.00020180000137770548
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.12.mlp.linear_fc2.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        275,
+        325,
+        840
+      ],
+      "first_column": 4040,
+      "energy": 0.02306721519767052,
+      "fast": {
+        "sse": 0.001856932904331643,
+        "seconds": 0.00020009999934700318
+      },
+      "exact": {
+        "sse": 0.001856932904331643,
+        "seconds": 0.0002563999987614807
+      },
+      "float32-oracle": {
+        "sse": 0.0018539722769916375,
+        "seconds": 0.00042609999945852906
+      },
+      "weight-only": {
+        "sse": 0.001856932904331643,
+        "seconds": 0.0001548000000184402
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.12.mlp.linear_fc2.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        275,
+        325,
+        840
+      ],
+      "first_column": 2940,
+      "energy": 0.04183414420185727,
+      "fast": {
+        "sse": 0.0021465516335865686,
+        "seconds": 0.00018450000061420724
+      },
+      "exact": {
+        "sse": 0.002117275981390776,
+        "seconds": 0.0003896000016538892
+      },
+      "float32-oracle": {
+        "sse": 0.0021117115609156694,
+        "seconds": 0.00045170000157668255
+      },
+      "weight-only": {
+        "sse": 0.0021465516335865686,
+        "seconds": 0.00018490000002202578
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.12.mlp.linear_fc2.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        275,
+        325,
+        840
+      ],
+      "first_column": 240,
+      "energy": 0.08718065255493457,
+      "fast": {
+        "sse": 0.00409971808377918,
+        "seconds": 0.00030250000054365955
+      },
+      "exact": {
+        "sse": 0.003871906571475847,
+        "seconds": 0.001008499999443302
+      },
+      "float32-oracle": {
+        "sse": 0.0038619811507126646,
+        "seconds": 0.0014650999983132351
+      },
+      "weight-only": {
+        "sse": 0.00409971808377918,
+        "seconds": 0.00029240000003483146
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.12.mlp.linear_fc2.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        275,
+        325,
+        840
+      ],
+      "first_column": 500,
+      "energy": 0.02613866961110034,
+      "fast": {
+        "sse": 0.0007768284359315203,
+        "seconds": 0.000167199999850709
+      },
+      "exact": {
+        "sse": 0.0007752354583772103,
+        "seconds": 0.00027290000070934184
+      },
+      "float32-oracle": {
+        "sse": 0.0007681036720911549,
+        "seconds": 0.0004468000006454531
+      },
+      "weight-only": {
+        "sse": 0.0007768284359315203,
+        "seconds": 0.00016390000018873252
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.12.mlp.linear_fc2.weight",
+      "variant": "int3-g40",
+      "rows": [
+        275,
+        325,
+        840
+      ],
+      "first_column": 3400,
+      "energy": 0.053880248418465726,
+      "fast": {
+        "sse": 0.0022257903725062533,
+        "seconds": 0.00020150000273133628
+      },
+      "exact": {
+        "sse": 0.0022257903725062533,
+        "seconds": 0.00043089999962830916
+      },
+      "float32-oracle": {
+        "sse": 0.0022060831632270926,
+        "seconds": 0.0007192999983089976
+      },
+      "weight-only": {
+        "sse": 0.0022257903725062533,
+        "seconds": 0.00020200000290060416
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.mlp.linear_fc2.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        403,
+        505,
+        911
+      ],
+      "first_column": 1416,
+      "energy": 0.031611985524250485,
+      "fast": {
+        "sse": 0.0023192317935403434,
+        "seconds": 0.0001765000015439
+      },
+      "exact": {
+        "sse": 0.0023192317935403434,
+        "seconds": 0.00011869999798364006
+      },
+      "float32-oracle": {
+        "sse": 0.0023105576556542483,
+        "seconds": 0.0004119000004720874
+      },
+      "weight-only": {
+        "sse": 0.0023192317935403434,
+        "seconds": 0.00015979999807314016
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.mlp.linear_fc2.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        403,
+        505,
+        911
+      ],
+      "first_column": 1280,
+      "energy": 0.03262770974856721,
+      "fast": {
+        "sse": 0.004430106638096731,
+        "seconds": 0.00019109999993816018
+      },
+      "exact": {
+        "sse": 0.00442570404844389,
+        "seconds": 0.00025010000172187574
+      },
+      "float32-oracle": {
+        "sse": 0.004418850339457142,
+        "seconds": 0.0003961000002163928
+      },
+      "weight-only": {
+        "sse": 0.004430106638096731,
+        "seconds": 0.00017640000078245066
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.mlp.linear_fc2.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        403,
+        505,
+        911
+      ],
+      "first_column": 2160,
+      "energy": 0.040800711132590095,
+      "fast": {
+        "sse": 0.0020782520933266824,
+        "seconds": 0.00019489999976940453
+      },
+      "exact": {
+        "sse": 0.0020782520933266824,
+        "seconds": 0.00039149999793153256
+      },
+      "float32-oracle": {
+        "sse": 0.002070595457255266,
+        "seconds": 0.00046800000200164504
+      },
+      "weight-only": {
+        "sse": 0.0020782520933266824,
+        "seconds": 0.00018959999943035655
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.mlp.linear_fc2.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        403,
+        505,
+        911
+      ],
+      "first_column": 160,
+      "energy": 0.12706538028493242,
+      "fast": {
+        "sse": 0.007095465828967917,
+        "seconds": 0.00029690000155824237
+      },
+      "exact": {
+        "sse": 0.0068582142860122985,
+        "seconds": 0.001015699999697972
+      },
+      "float32-oracle": {
+        "sse": 0.006848140994985233,
+        "seconds": 0.0017154000015580095
+      },
+      "weight-only": {
+        "sse": 0.007095465828967917,
+        "seconds": 0.0003088999983447138
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.mlp.linear_fc2.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        403,
+        505,
+        911
+      ],
+      "first_column": 3040,
+      "energy": 0.0381871484032672,
+      "fast": {
+        "sse": 0.0012367610460728429,
+        "seconds": 0.0001756999990902841
+      },
+      "exact": {
+        "sse": 0.0012081427828434244,
+        "seconds": 0.00029229999927338213
+      },
+      "float32-oracle": {
+        "sse": 0.0012036428016538095,
+        "seconds": 0.0005132000005687587
+      },
+      "weight-only": {
+        "sse": 0.0012367610460728429,
+        "seconds": 0.00031660000240663067
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.mlp.linear_fc2.weight",
+      "variant": "int3-g40",
+      "rows": [
+        403,
+        505,
+        911
+      ],
+      "first_column": 760,
+      "energy": 0.06184784915330965,
+      "fast": {
+        "sse": 0.003317578099995444,
+        "seconds": 0.0003119000029982999
+      },
+      "exact": {
+        "sse": 0.003317578099995444,
+        "seconds": 0.0007163999980548397
+      },
+      "float32-oracle": {
+        "sse": 0.003273307265434168,
+        "seconds": 0.0012526999998954125
+      },
+      "weight-only": {
+        "sse": 0.003317578099995444,
+        "seconds": 0.0003376000022399239
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc2.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        428,
+        470,
+        531
+      ],
+      "first_column": 2568,
+      "energy": 0.022283372615178543,
+      "fast": {
+        "sse": 0.0014689961565252801,
+        "seconds": 0.0002815999978338368
+      },
+      "exact": {
+        "sse": 0.001463053979524751,
+        "seconds": 0.00019830000019283034
+      },
+      "float32-oracle": {
+        "sse": 0.0014510182984785068,
+        "seconds": 0.0007827000008546747
+      },
+      "weight-only": {
+        "sse": 0.0014689961565252801,
+        "seconds": 0.00026989999969373457
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc2.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        428,
+        470,
+        531
+      ],
+      "first_column": 3220,
+      "energy": 0.026646537855413044,
+      "fast": {
+        "sse": 0.003285166975587117,
+        "seconds": 0.00019869999960064888
+      },
+      "exact": {
+        "sse": 0.0032532904872368817,
+        "seconds": 0.0002659999991010409
+      },
+      "float32-oracle": {
+        "sse": 0.0032498463278492484,
+        "seconds": 0.0004112999995413702
+      },
+      "weight-only": {
+        "sse": 0.003285166975587117,
+        "seconds": 0.0001520000005257316
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc2.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        428,
+        470,
+        531
+      ],
+      "first_column": 3270,
+      "energy": 0.047030811021841146,
+      "fast": {
+        "sse": 0.003001898317506857,
+        "seconds": 0.0001810000030673109
+      },
+      "exact": {
+        "sse": 0.0029599071372103936,
+        "seconds": 0.000407300001825206
+      },
+      "float32-oracle": {
+        "sse": 0.002949724514610885,
+        "seconds": 0.00047370000174851157
+      },
+      "weight-only": {
+        "sse": 0.003001898317506857,
+        "seconds": 0.00018980000095325522
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc2.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        428,
+        470,
+        531
+      ],
+      "first_column": 720,
+      "energy": 0.09916086733212737,
+      "fast": {
+        "sse": 0.006320448661906397,
+        "seconds": 0.00029630000062752515
+      },
+      "exact": {
+        "sse": 0.005641801038859029,
+        "seconds": 0.001054100001056213
+      },
+      "float32-oracle": {
+        "sse": 0.005622915095371444,
+        "seconds": 0.001482799998484552
+      },
+      "weight-only": {
+        "sse": 0.006320448661906397,
+        "seconds": 0.00030390000029001385
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc2.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        428,
+        470,
+        531
+      ],
+      "first_column": 1680,
+      "energy": 0.025675948997559317,
+      "fast": {
+        "sse": 0.0009237176578977824,
+        "seconds": 0.00021469999774126336
+      },
+      "exact": {
+        "sse": 0.0009237176578977824,
+        "seconds": 0.0003026999984285794
+      },
+      "float32-oracle": {
+        "sse": 0.0009170510201463133,
+        "seconds": 0.0009295999989262782
+      },
+      "weight-only": {
+        "sse": 0.0009237176578977824,
+        "seconds": 0.0003012000015587546
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc2.weight",
+      "variant": "int3-g40",
+      "rows": [
+        428,
+        470,
+        531
+      ],
+      "first_column": 560,
+      "energy": 0.04107206282880682,
+      "fast": {
+        "sse": 0.0022791844394483007,
+        "seconds": 0.0003007000013894867
+      },
+      "exact": {
+        "sse": 0.0022791844394483007,
+        "seconds": 0.0007129000005079433
+      },
+      "float32-oracle": {
+        "sse": 0.00224206997347461,
+        "seconds": 0.001194799999211682
+      },
+      "weight-only": {
+        "sse": 0.0022791844394483007,
+        "seconds": 0.00025520000053802505
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.v_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        18,
+        982,
+        1005
+      ],
+      "first_column": 792,
+      "energy": 0.06504677201155573,
+      "fast": {
+        "sse": 0.004752301340034566,
+        "seconds": 0.0002113999980792869
+      },
+      "exact": {
+        "sse": 0.004752301340034566,
+        "seconds": 0.00014210000153980218
+      },
+      "float32-oracle": {
+        "sse": 0.004721561524399109,
+        "seconds": 0.0005001999998057727
+      },
+      "weight-only": {
+        "sse": 0.004752301340034566,
+        "seconds": 0.00019590000010794029
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.v_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        18,
+        982,
+        1005
+      ],
+      "first_column": 2000,
+      "energy": 0.06102279604237992,
+      "fast": {
+        "sse": 0.006846181763421555,
+        "seconds": 0.00019350000002305023
+      },
+      "exact": {
+        "sse": 0.006846181763421555,
+        "seconds": 0.00025240000104531646
+      },
+      "float32-oracle": {
+        "sse": 0.00683414572864148,
+        "seconds": 0.00040780000199447386
+      },
+      "weight-only": {
+        "sse": 0.006846181763421555,
+        "seconds": 0.00015639999764971435
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.v_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        18,
+        982,
+        1005
+      ],
+      "first_column": 960,
+      "energy": 0.10741619156152638,
+      "fast": {
+        "sse": 0.005639930556128547,
+        "seconds": 0.0001843999998527579
+      },
+      "exact": {
+        "sse": 0.005518186479605447,
+        "seconds": 0.00040779999835649505
+      },
+      "float32-oracle": {
+        "sse": 0.005502286202093407,
+        "seconds": 0.000482300001749536
+      },
+      "weight-only": {
+        "sse": 0.005639930556128547,
+        "seconds": 0.00018990000171470456
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.v_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        18,
+        982,
+        1005
+      ],
+      "first_column": 1680,
+      "energy": 0.2312984610640001,
+      "fast": {
+        "sse": 0.009550064547909187,
+        "seconds": 0.00030110000079730526
+      },
+      "exact": {
+        "sse": 0.009282236519027265,
+        "seconds": 0.0010488999978406355
+      },
+      "float32-oracle": {
+        "sse": 0.009260399389202253,
+        "seconds": 0.0014777999967918731
+      },
+      "weight-only": {
+        "sse": 0.009550064547909187,
+        "seconds": 0.000301799998851493
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.v_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        18,
+        982,
+        1005
+      ],
+      "first_column": 420,
+      "energy": 0.058897928702208446,
+      "fast": {
+        "sse": 0.002070793350924305,
+        "seconds": 0.00016939999841270037
+      },
+      "exact": {
+        "sse": 0.0019750338165636094,
+        "seconds": 0.0002906000008806586
+      },
+      "float32-oracle": {
+        "sse": 0.001964374634194665,
+        "seconds": 0.00044329999946057796
+      },
+      "weight-only": {
+        "sse": 0.002070793350924305,
+        "seconds": 0.0001640999980736524
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.v_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        18,
+        982,
+        1005
+      ],
+      "first_column": 400,
+      "energy": 0.12061437419311005,
+      "fast": {
+        "sse": 0.003288591417231146,
+        "seconds": 0.00020899999799439684
+      },
+      "exact": {
+        "sse": 0.003288591417231146,
+        "seconds": 0.00045030000183032826
+      },
+      "float32-oracle": {
+        "sse": 0.003244972521657055,
+        "seconds": 0.00076949999856879
+      },
+      "weight-only": {
+        "sse": 0.003288591417231146,
+        "seconds": 0.00020709999807877466
+      }
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        546,
+        685,
+        1084
+      ],
+      "first_column": 504,
+      "energy": 0.00589150055670018,
+      "fast": {
+        "sse": 0.00043237067860929583,
+        "seconds": 0.00019550000070012175
+      },
+      "exact": {
+        "sse": 0.00043237067860929583,
+        "seconds": 0.00012450000212993473
+      },
+      "float32-oracle": {
+        "sse": 0.0004281321515012247,
+        "seconds": 0.0004117999997106381
+      },
+      "weight-only": {
+        "sse": 0.00043237067860929583,
+        "seconds": 0.00020310000036261044
+      }
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        546,
+        685,
+        1084
+      ],
+      "first_column": 100,
+      "energy": 0.004729784640005619,
+      "fast": {
+        "sse": 0.0005260236192983214,
+        "seconds": 0.0002061000013782177
+      },
+      "exact": {
+        "sse": 0.0005260236192983214,
+        "seconds": 0.000260199998592725
+      },
+      "float32-oracle": {
+        "sse": 0.0005232349029688807,
+        "seconds": 0.00039370000013150275
+      },
+      "weight-only": {
+        "sse": 0.0005260236192983214,
+        "seconds": 0.00015759999951114878
+      }
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        546,
+        685,
+        1084
+      ],
+      "first_column": 120,
+      "energy": 0.006343052555223494,
+      "fast": {
+        "sse": 0.0003064385730340291,
+        "seconds": 0.0001847000021371059
+      },
+      "exact": {
+        "sse": 0.0003053486076396439,
+        "seconds": 0.00041369999962626025
+      },
+      "float32-oracle": {
+        "sse": 0.0003023877934658526,
+        "seconds": 0.0004642999992938712
+      },
+      "weight-only": {
+        "sse": 0.0003064385730340291,
+        "seconds": 0.00018709999858401716
+      }
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        546,
+        685,
+        1084
+      ],
+      "first_column": 2080,
+      "energy": 0.013633236567034857,
+      "fast": {
+        "sse": 0.0005725431089054211,
+        "seconds": 0.000298400002066046
+      },
+      "exact": {
+        "sse": 0.0005485144381545126,
+        "seconds": 0.00102100000003702
+      },
+      "float32-oracle": {
+        "sse": 0.0005455770097745872,
+        "seconds": 0.0015187999997579027
+      },
+      "weight-only": {
+        "sse": 0.0005725431089054211,
+        "seconds": 0.0003283000005467329
+      }
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        546,
+        685,
+        1084
+      ],
+      "first_column": 2920,
+      "energy": 0.00445717053480621,
+      "fast": {
+        "sse": 0.0001216973461168891,
+        "seconds": 0.00017350000052829273
+      },
+      "exact": {
+        "sse": 0.0001216973461168891,
+        "seconds": 0.00027630000113276765
+      },
+      "float32-oracle": {
+        "sse": 0.000119352248412135,
+        "seconds": 0.0004392000009829644
+      },
+      "weight-only": {
+        "sse": 0.0001216973461168891,
+        "seconds": 0.0001655000014579855
+      }
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "variant": "int3-g40",
+      "rows": [
+        546,
+        685,
+        1084
+      ],
+      "first_column": 1040,
+      "energy": 0.007199049452992767,
+      "fast": {
+        "sse": 0.0002686683933461609,
+        "seconds": 0.00020199999926262535
+      },
+      "exact": {
+        "sse": 0.0002686683933461609,
+        "seconds": 0.00045400000090012327
+      },
+      "float32-oracle": {
+        "sse": 0.00025183196152536204,
+        "seconds": 0.0007217000020318665
+      },
+      "weight-only": {
+        "sse": 0.0002686683933461609,
+        "seconds": 0.00019500000053085387
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        337,
+        2428,
+        4969
+      ],
+      "first_column": 792,
+      "energy": 0.026210034231986867,
+      "fast": {
+        "sse": 0.0017569719164363916,
+        "seconds": 0.0001726000009512063
+      },
+      "exact": {
+        "sse": 0.0017569719164363916,
+        "seconds": 0.00011449999874457717
+      },
+      "float32-oracle": {
+        "sse": 0.0017405215510750832,
+        "seconds": 0.00038780000249971636
+      },
+      "weight-only": {
+        "sse": 0.0017569719164363916,
+        "seconds": 0.0001559999982418958
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        337,
+        2428,
+        4969
+      ],
+      "first_column": 0,
+      "energy": 0.04273160907712281,
+      "fast": {
+        "sse": 0.004273386337217744,
+        "seconds": 0.00018479999926057644
+      },
+      "exact": {
+        "sse": 0.004273386337217744,
+        "seconds": 0.00024899999698391184
+      },
+      "float32-oracle": {
+        "sse": 0.004267902658054308,
+        "seconds": 0.00040330000047106296
+      },
+      "weight-only": {
+        "sse": 0.004273386337217744,
+        "seconds": 0.0001750999981595669
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        337,
+        2428,
+        4969
+      ],
+      "first_column": 900,
+      "energy": 0.03367684709155583,
+      "fast": {
+        "sse": 0.0015530707485709172,
+        "seconds": 0.0001919999995152466
+      },
+      "exact": {
+        "sse": 0.001459325739972428,
+        "seconds": 0.00042070000199601054
+      },
+      "float32-oracle": {
+        "sse": 0.0014468787259628675,
+        "seconds": 0.0004716000003099907
+      },
+      "weight-only": {
+        "sse": 0.0015530707485709172,
+        "seconds": 0.0001874999979918357
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        337,
+        2428,
+        4969
+      ],
+      "first_column": 1120,
+      "energy": 0.10713781740832928,
+      "fast": {
+        "sse": 0.00477918705769298,
+        "seconds": 0.000298400002066046
+      },
+      "exact": {
+        "sse": 0.004594377439815389,
+        "seconds": 0.0009994000029109884
+      },
+      "float32-oracle": {
+        "sse": 0.004577523611808661,
+        "seconds": 0.002049400001851609
+      },
+      "weight-only": {
+        "sse": 0.00477918705769298,
+        "seconds": 0.0004115999981877394
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        337,
+        2428,
+        4969
+      ],
+      "first_column": 1540,
+      "energy": 0.029624103379319422,
+      "fast": {
+        "sse": 0.0008271527629801767,
+        "seconds": 0.00025100000129896216
+      },
+      "exact": {
+        "sse": 0.0008271527629801767,
+        "seconds": 0.00040529999751015566
+      },
+      "float32-oracle": {
+        "sse": 0.0008224897535523568,
+        "seconds": 0.0006252999992284458
+      },
+      "weight-only": {
+        "sse": 0.0008271527629801767,
+        "seconds": 0.00024399999892921187
+      }
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        337,
+        2428,
+        4969
+      ],
+      "first_column": 840,
+      "energy": 0.05169663287961157,
+      "fast": {
+        "sse": 0.00181901909672888,
+        "seconds": 0.00032560000181547366
+      },
+      "exact": {
+        "sse": 0.00181901909672888,
+        "seconds": 0.0007191999975475483
+      },
+      "float32-oracle": {
+        "sse": 0.0017881434510075185,
+        "seconds": 0.0010685000015655532
+      },
+      "weight-only": {
+        "sse": 0.00181901909672888,
+        "seconds": 0.0003040000010514632
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        2265,
+        4770,
+        5601
+      ],
+      "first_column": 2328,
+      "energy": 0.005998403299599886,
+      "fast": {
+        "sse": 0.00039598668072768524,
+        "seconds": 0.0002624000007926952
+      },
+      "exact": {
+        "sse": 0.00039598668072768524,
+        "seconds": 0.00017120000120485201
+      },
+      "float32-oracle": {
+        "sse": 0.00039270074178788936,
+        "seconds": 0.0006023999994795304
+      },
+      "weight-only": {
+        "sse": 0.00039598668072768524,
+        "seconds": 0.00023099999816622585
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        2265,
+        4770,
+        5601
+      ],
+      "first_column": 1460,
+      "energy": 0.003921582829207182,
+      "fast": {
+        "sse": 0.00033475671453316643,
+        "seconds": 0.00018990000171470456
+      },
+      "exact": {
+        "sse": 0.00033475671453316643,
+        "seconds": 0.00026699999943957664
+      },
+      "float32-oracle": {
+        "sse": 0.00033440832786455453,
+        "seconds": 0.0006629999988945201
+      },
+      "weight-only": {
+        "sse": 0.00033475671453316643,
+        "seconds": 0.00017750000188243575
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        2265,
+        4770,
+        5601
+      ],
+      "first_column": 990,
+      "energy": 0.005851036868989468,
+      "fast": {
+        "sse": 0.0003038286205372058,
+        "seconds": 0.0002088999972329475
+      },
+      "exact": {
+        "sse": 0.00030145720349193065,
+        "seconds": 0.0005597999988822266
+      },
+      "float32-oracle": {
+        "sse": 0.00029888203779245915,
+        "seconds": 0.000637799999822164
+      },
+      "weight-only": {
+        "sse": 0.0003080526137723208,
+        "seconds": 0.00029990000257384963
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        2265,
+        4770,
+        5601
+      ],
+      "first_column": 560,
+      "energy": 0.015482689253985882,
+      "fast": {
+        "sse": 0.000614820689509201,
+        "seconds": 0.0004824999996344559
+      },
+      "exact": {
+        "sse": 0.0006083959175213806,
+        "seconds": 0.0010421000006317627
+      },
+      "float32-oracle": {
+        "sse": 0.0006027868977696331,
+        "seconds": 0.0015733000000182074
+      },
+      "weight-only": {
+        "sse": 0.0006212261268867905,
+        "seconds": 0.00033460000122431666
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        2265,
+        4770,
+        5601
+      ],
+      "first_column": 2040,
+      "energy": 0.004299335181713104,
+      "fast": {
+        "sse": 0.0001275658779219925,
+        "seconds": 0.00018090000230586156
+      },
+      "exact": {
+        "sse": 0.0001275658779219925,
+        "seconds": 0.00029569999969680794
+      },
+      "float32-oracle": {
+        "sse": 0.00012619791035404262,
+        "seconds": 0.00044300000081420876
+      },
+      "weight-only": {
+        "sse": 0.0001275658779219925,
+        "seconds": 0.0001647000026423484
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        2265,
+        4770,
+        5601
+      ],
+      "first_column": 1360,
+      "energy": 0.008114182390272617,
+      "fast": {
+        "sse": 0.00029966544791756937,
+        "seconds": 0.00021660000129486434
+      },
+      "exact": {
+        "sse": 0.00029966544791756937,
+        "seconds": 0.0006881000008434057
+      },
+      "float32-oracle": {
+        "sse": 0.00029227573739629516,
+        "seconds": 0.0007608999985677656
+      },
+      "weight-only": {
+        "sse": 0.00029966544791756937,
+        "seconds": 0.00021530000230995938
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.up_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        2580,
+        3180,
+        5699
+      ],
+      "first_column": 1248,
+      "energy": 0.004055546596646309,
+      "fast": {
+        "sse": 0.00020232566813064906,
+        "seconds": 0.00018369999816059135
+      },
+      "exact": {
+        "sse": 0.00020232566813064906,
+        "seconds": 0.0001239000011992175
+      },
+      "float32-oracle": {
+        "sse": 0.0002010675238879812,
+        "seconds": 0.0004197999987809453
+      },
+      "weight-only": {
+        "sse": 0.00020232566813064906,
+        "seconds": 0.00016659999891999178
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.up_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        2580,
+        3180,
+        5699
+      ],
+      "first_column": 1420,
+      "energy": 0.00401452649384737,
+      "fast": {
+        "sse": 0.0004432191053760934,
+        "seconds": 0.000183599997399142
+      },
+      "exact": {
+        "sse": 0.0004424164615498317,
+        "seconds": 0.00024280000070575625
+      },
+      "float32-oracle": {
+        "sse": 0.0004406629023924794,
+        "seconds": 0.00040209999860962853
+      },
+      "weight-only": {
+        "sse": 0.00044822618772101595,
+        "seconds": 0.0001548000000184402
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.up_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        2580,
+        3180,
+        5699
+      ],
+      "first_column": 930,
+      "energy": 0.005939376540482044,
+      "fast": {
+        "sse": 0.0002814251799353308,
+        "seconds": 0.00018289999934495427
+      },
+      "exact": {
+        "sse": 0.00026923419298866046,
+        "seconds": 0.00038520000089192763
+      },
+      "float32-oracle": {
+        "sse": 0.00026712005406437535,
+        "seconds": 0.00047310000081779435
+      },
+      "weight-only": {
+        "sse": 0.00028349109458369057,
+        "seconds": 0.0001843999998527579
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.up_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        2580,
+        3180,
+        5699
+      ],
+      "first_column": 1280,
+      "energy": 0.015469007194042206,
+      "fast": {
+        "sse": 0.0005689462918741427,
+        "seconds": 0.0002918999998655636
+      },
+      "exact": {
+        "sse": 0.0005643519000304606,
+        "seconds": 0.0010131000017281622
+      },
+      "float32-oracle": {
+        "sse": 0.0005608913339874583,
+        "seconds": 0.0014583999982278328
+      },
+      "weight-only": {
+        "sse": 0.0005689462918741427,
+        "seconds": 0.0003157999999530148
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.up_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        2580,
+        3180,
+        5699
+      ],
+      "first_column": 1200,
+      "energy": 0.004272060934454203,
+      "fast": {
+        "sse": 0.0001289862914994138,
+        "seconds": 0.00018450000061420724
+      },
+      "exact": {
+        "sse": 0.0001289862914994138,
+        "seconds": 0.00046749999819439836
+      },
+      "float32-oracle": {
+        "sse": 0.00012773926115502987,
+        "seconds": 0.0005074000000604428
+      },
+      "weight-only": {
+        "sse": 0.00013069791124246507,
+        "seconds": 0.00017749999824445695
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.6.mlp.up_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        2580,
+        3180,
+        5699
+      ],
+      "first_column": 680,
+      "energy": 0.009880155324935913,
+      "fast": {
+        "sse": 0.00037663432908225275,
+        "seconds": 0.00020820000281673856
+      },
+      "exact": {
+        "sse": 0.00037663432908225275,
+        "seconds": 0.00045419999878504314
+      },
+      "float32-oracle": {
+        "sse": 0.0003648535063478449,
+        "seconds": 0.0007389999991573859
+      },
+      "weight-only": {
+        "sse": 0.0003812680449252804,
+        "seconds": 0.00021109999943291768
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.7.mlp.up_proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        2770,
+        2976,
+        8630
+      ],
+      "first_column": 600,
+      "energy": 0.003606025129556656,
+      "fast": {
+        "sse": 0.0002658013777902823,
+        "seconds": 0.0001861000018834602
+      },
+      "exact": {
+        "sse": 0.0002658013777902823,
+        "seconds": 0.00029439999707392417
+      },
+      "float32-oracle": {
+        "sse": 0.00026496193012439154,
+        "seconds": 0.00045709999903920107
+      },
+      "weight-only": {
+        "sse": 0.0002658013777902823,
+        "seconds": 0.00018060000002151355
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.7.mlp.up_proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        2770,
+        2976,
+        8630
+      ],
+      "first_column": 2360,
+      "energy": 0.004805980250239372,
+      "fast": {
+        "sse": 0.0005203856586067897,
+        "seconds": 0.0001947999990079552
+      },
+      "exact": {
+        "sse": 0.0005203856586067897,
+        "seconds": 0.0002525999989302363
+      },
+      "float32-oracle": {
+        "sse": 0.0005181477413943474,
+        "seconds": 0.0003953000014007557
+      },
+      "weight-only": {
+        "sse": 0.0005203856586067897,
+        "seconds": 0.0001536999989184551
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.7.mlp.up_proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        2770,
+        2976,
+        8630
+      ],
+      "first_column": 1350,
+      "energy": 0.005570210516452789,
+      "fast": {
+        "sse": 0.0002662530242049227,
+        "seconds": 0.00020020000010845251
+      },
+      "exact": {
+        "sse": 0.0002581931393913874,
+        "seconds": 0.00040050000097835436
+      },
+      "float32-oracle": {
+        "sse": 0.00025561215602481753,
+        "seconds": 0.00047529999937978573
+      },
+      "weight-only": {
+        "sse": 0.0002662530242049227,
+        "seconds": 0.00018619999900693074
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.7.mlp.up_proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        2770,
+        2976,
+        8630
+      ],
+      "first_column": 1760,
+      "energy": 0.01605713926255703,
+      "fast": {
+        "sse": 0.0008371517385765356,
+        "seconds": 0.0003131000012217555
+      },
+      "exact": {
+        "sse": 0.0007803572950985025,
+        "seconds": 0.0010530999970796984
+      },
+      "float32-oracle": {
+        "sse": 0.000778356617923558,
+        "seconds": 0.0014981000022089574
+      },
+      "weight-only": {
+        "sse": 0.0008371517385765356,
+        "seconds": 0.00031260000105248764
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.7.mlp.up_proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        2770,
+        2976,
+        8630
+      ],
+      "first_column": 1740,
+      "energy": 0.0038639553822577,
+      "fast": {
+        "sse": 0.00011953179898651693,
+        "seconds": 0.00017169999773614109
+      },
+      "exact": {
+        "sse": 0.00011953179898651693,
+        "seconds": 0.0002778999987640418
+      },
+      "float32-oracle": {
+        "sse": 0.00011815559606842476,
+        "seconds": 0.0006127000015112571
+      },
+      "weight-only": {
+        "sse": 0.00011953179898651693,
+        "seconds": 0.00039929999911691993
+      }
+    },
+    {
+      "tensor": "model.language_model.layers.7.mlp.up_proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        2770,
+        2976,
+        8630
+      ],
+      "first_column": 240,
+      "energy": 0.009027771651744843,
+      "fast": {
+        "sse": 0.00035051109056968735,
+        "seconds": 0.00037880000309087336
+      },
+      "exact": {
+        "sse": 0.00035051109056968735,
+        "seconds": 0.0006544000025314745
+      },
+      "float32-oracle": {
+        "sse": 0.0003358326358745038,
+        "seconds": 0.0012657000006583985
+      },
+      "weight-only": {
+        "sse": 0.00035051109056968735,
+        "seconds": 0.0004374999989522621
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.0.attn.qkv.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        228,
+        1008,
+        2033
+      ],
+      "first_column": 792,
+      "energy": 0.02125297801421766,
+      "fast": {
+        "sse": 0.0017497337799814987,
+        "seconds": 0.00032909999936237
+      },
+      "exact": {
+        "sse": 0.0017497337799814987,
+        "seconds": 0.0002069000001938548
+      },
+      "float32-oracle": {
+        "sse": 0.001737112265508928,
+        "seconds": 0.0007802000000083353
+      },
+      "weight-only": {
+        "sse": 0.0017497337799814987,
+        "seconds": 0.00025099999766098335
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.0.attn.qkv.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        228,
+        1008,
+        2033
+      ],
+      "first_column": 620,
+      "energy": 0.021080436442389328,
+      "fast": {
+        "sse": 0.0023637486304437516,
+        "seconds": 0.00017300000035902485
+      },
+      "exact": {
+        "sse": 0.0023637486304437516,
+        "seconds": 0.00024529999791411683
+      },
+      "float32-oracle": {
+        "sse": 0.0023603521680047586,
+        "seconds": 0.00039199999810080044
+      },
+      "weight-only": {
+        "sse": 0.0023637486304437516,
+        "seconds": 0.00015580000035697594
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.0.attn.qkv.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        228,
+        1008,
+        2033
+      ],
+      "first_column": 300,
+      "energy": 0.03425794453855943,
+      "fast": {
+        "sse": 0.0023439168621946817,
+        "seconds": 0.00018060000002151355
+      },
+      "exact": {
+        "sse": 0.002336502508590719,
+        "seconds": 0.0004079999998793937
+      },
+      "float32-oracle": {
+        "sse": 0.002333685734218761,
+        "seconds": 0.00048009999954956584
+      },
+      "weight-only": {
+        "sse": 0.0023439168621946817,
+        "seconds": 0.0001874999979918357
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.0.attn.qkv.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        228,
+        1008,
+        2033
+      ],
+      "first_column": 400,
+      "energy": 0.08660747452368245,
+      "fast": {
+        "sse": 0.007495466043828891,
+        "seconds": 0.0003003999991051387
+      },
+      "exact": {
+        "sse": 0.00724055394712142,
+        "seconds": 0.0009840000020631123
+      },
+      "float32-oracle": {
+        "sse": 0.007227610163550252,
+        "seconds": 0.0014770000016142149
+      },
+      "weight-only": {
+        "sse": 0.007495466043828891,
+        "seconds": 0.00030360000164364465
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.0.attn.qkv.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        228,
+        1008,
+        2033
+      ],
+      "first_column": 820,
+      "energy": 0.01664235949488102,
+      "fast": {
+        "sse": 0.0006212376493124339,
+        "seconds": 0.00016969999705906957
+      },
+      "exact": {
+        "sse": 0.000613812460102281,
+        "seconds": 0.0002733000001171604
+      },
+      "float32-oracle": {
+        "sse": 0.0006103517240703311,
+        "seconds": 0.000801799997134367
+      },
+      "weight-only": {
+        "sse": 0.0006212376493124339,
+        "seconds": 0.00028899999961140566
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.0.attn.qkv.weight",
+      "variant": "int3-g40",
+      "rows": [
+        228,
+        1008,
+        2033
+      ],
+      "first_column": 600,
+      "energy": 0.04761023997070879,
+      "fast": {
+        "sse": 0.0031515526652583503,
+        "seconds": 0.0003279000011389144
+      },
+      "exact": {
+        "sse": 0.0031515526652583503,
+        "seconds": 0.0007652999993297271
+      },
+      "float32-oracle": {
+        "sse": 0.0031206516997694623,
+        "seconds": 0.0013275999990582932
+      },
+      "weight-only": {
+        "sse": 0.0031515526652583503,
+        "seconds": 0.0003431999975873623
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.attn.proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        73,
+        583,
+        931
+      ],
+      "first_column": 840,
+      "energy": 0.028699418720179892,
+      "fast": {
+        "sse": 0.0022794412160506523,
+        "seconds": 0.00029370000265771523
+      },
+      "exact": {
+        "sse": 0.0022794412160506523,
+        "seconds": 0.00018290000298293307
+      },
+      "float32-oracle": {
+        "sse": 0.002271073414613402,
+        "seconds": 0.0007679000009375159
+      },
+      "weight-only": {
+        "sse": 0.0022794412160506523,
+        "seconds": 0.000274800000624964
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.attn.proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        73,
+        583,
+        931
+      ],
+      "first_column": 840,
+      "energy": 0.024951865821321917,
+      "fast": {
+        "sse": 0.0027418035818413955,
+        "seconds": 0.00017460000162827782
+      },
+      "exact": {
+        "sse": 0.0027418035818413955,
+        "seconds": 0.00024359999952139333
+      },
+      "float32-oracle": {
+        "sse": 0.0027357683283115598,
+        "seconds": 0.00040660000013303943
+      },
+      "weight-only": {
+        "sse": 0.0027418035818413955,
+        "seconds": 0.00015310000162571669
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.attn.proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        73,
+        583,
+        931
+      ],
+      "first_column": 330,
+      "energy": 0.031511114568942455,
+      "fast": {
+        "sse": 0.0013757533727552507,
+        "seconds": 0.00018289999934495427
+      },
+      "exact": {
+        "sse": 0.00137304261288268,
+        "seconds": 0.0003968999990320299
+      },
+      "float32-oracle": {
+        "sse": 0.0013690049946039097,
+        "seconds": 0.0004622000014933292
+      },
+      "weight-only": {
+        "sse": 0.0013757533727552507,
+        "seconds": 0.0001889000013761688
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.attn.proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        73,
+        583,
+        931
+      ],
+      "first_column": 320,
+      "energy": 0.10089011428225053,
+      "fast": {
+        "sse": 0.004222256143122716,
+        "seconds": 0.0002868999981728848
+      },
+      "exact": {
+        "sse": 0.003775782242697867,
+        "seconds": 0.001001100001303712
+      },
+      "float32-oracle": {
+        "sse": 0.003754063000305087,
+        "seconds": 0.0021221000024524983
+      },
+      "weight-only": {
+        "sse": 0.004222256143122716,
+        "seconds": 0.00043400000140536577
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.attn.proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        73,
+        583,
+        931
+      ],
+      "first_column": 660,
+      "energy": 0.01905022986102267,
+      "fast": {
+        "sse": 0.00047645441615884465,
+        "seconds": 0.0002812000020639971
+      },
+      "exact": {
+        "sse": 0.00047645441615884465,
+        "seconds": 0.00041649999911896884
+      },
+      "float32-oracle": {
+        "sse": 0.00047241460354448836,
+        "seconds": 0.0007335999980568886
+      },
+      "weight-only": {
+        "sse": 0.00047645441615884465,
+        "seconds": 0.0002693999995244667
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.3.attn.proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        73,
+        583,
+        931
+      ],
+      "first_column": 520,
+      "energy": 0.054567210097957286,
+      "fast": {
+        "sse": 0.0022889894444233505,
+        "seconds": 0.00029709999944316223
+      },
+      "exact": {
+        "sse": 0.0022889894444233505,
+        "seconds": 0.0006049000003258698
+      },
+      "float32-oracle": {
+        "sse": 0.0022713689712055085,
+        "seconds": 0.0007938000017020386
+      },
+      "weight-only": {
+        "sse": 0.0022889894444233505,
+        "seconds": 0.00021770000239484943
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.attn.proj.weight",
+      "variant": "q5-6x14-g24-s6",
+      "rows": [
+        242,
+        791,
+        880
+      ],
+      "first_column": 648,
+      "energy": 0.019752097527998558,
+      "fast": {
+        "sse": 0.0017709474464426645,
+        "seconds": 0.00018170000112149864
+      },
+      "exact": {
+        "sse": 0.0017709474464426645,
+        "seconds": 0.00012140000035287812
+      },
+      "float32-oracle": {
+        "sse": 0.001763270062577495,
+        "seconds": 0.0004065999964950606
+      },
+      "weight-only": {
+        "sse": 0.0017709474464426645,
+        "seconds": 0.00015939999866532162
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.attn.proj.weight",
+      "variant": "i2-learned-tensor-asymmetric",
+      "rows": [
+        242,
+        791,
+        880
+      ],
+      "first_column": 280,
+      "energy": 0.014366277373483172,
+      "fast": {
+        "sse": 0.0017331669751001755,
+        "seconds": 0.00028700000257231295
+      },
+      "exact": {
+        "sse": 0.0017331669751001755,
+        "seconds": 0.0003755000034288969
+      },
+      "float32-oracle": {
+        "sse": 0.0017292650323282425,
+        "seconds": 0.0007279999990714714
+      },
+      "weight-only": {
+        "sse": 0.0017331669751001755,
+        "seconds": 0.00034640000012586825
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.attn.proj.weight",
+      "variant": "mx6-dense-g30-learned",
+      "rows": [
+        242,
+        791,
+        880
+      ],
+      "first_column": 720,
+      "energy": 0.02767964805389056,
+      "fast": {
+        "sse": 0.0011102827456852538,
+        "seconds": 0.00021489999926416203
+      },
+      "exact": {
+        "sse": 0.0011078053657911369,
+        "seconds": 0.00041510000301059335
+      },
+      "float32-oracle": {
+        "sse": 0.0011032198861140898,
+        "seconds": 0.0004814000021724496
+      },
+      "weight-only": {
+        "sse": 0.0011102827456852538,
+        "seconds": 0.0001940000001923181
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.attn.proj.weight",
+      "variant": "mx7-g80-learned",
+      "rows": [
+        242,
+        791,
+        880
+      ],
+      "first_column": 0,
+      "energy": 0.0876275851949373,
+      "fast": {
+        "sse": 0.003937526361809773,
+        "seconds": 0.0002996000002895016
+      },
+      "exact": {
+        "sse": 0.0036700000021170354,
+        "seconds": 0.0010082000007969327
+      },
+      "float32-oracle": {
+        "sse": 0.0036605615777860626,
+        "seconds": 0.0014942999987397343
+      },
+      "weight-only": {
+        "sse": 0.003937526361809773,
+        "seconds": 0.00030639999749837443
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.attn.proj.weight",
+      "variant": "mx7-g20-learned",
+      "rows": [
+        242,
+        791,
+        880
+      ],
+      "first_column": 260,
+      "energy": 0.013740880916884635,
+      "fast": {
+        "sse": 0.0003916637924845645,
+        "seconds": 0.00017010000010486692
+      },
+      "exact": {
+        "sse": 0.0003916637924845645,
+        "seconds": 0.0002795000000332948
+      },
+      "float32-oracle": {
+        "sse": 0.0003888004994493558,
+        "seconds": 0.00043619999996735714
+      },
+      "weight-only": {
+        "sse": 0.0003916637924845645,
+        "seconds": 0.00016479999976581894
+      }
+    },
+    {
+      "tensor": "model.visual.blocks.6.attn.proj.weight",
+      "variant": "int3-g40",
+      "rows": [
+        242,
+        791,
+        880
+      ],
+      "first_column": 720,
+      "energy": 0.03317298190462736,
+      "fast": {
+        "sse": 0.0011986960636392041,
+        "seconds": 0.000207500001124572
+      },
+      "exact": {
+        "sse": 0.0011986960636392041,
+        "seconds": 0.0004412000016600359
+      },
+      "float32-oracle": {
+        "sse": 0.0011713625301770698,
+        "seconds": 0.0007509999995818362
+      },
+      "weight-only": {
+        "sse": 0.0011986960636392041,
+        "seconds": 0.0002280000007885974
+      }
+    }
+  ],
+  "settings": {
+    "stage": "audit",
+    "output": "results\\v071\\final-search-audit.json",
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "diagonal": "results\\model\\diagonal.npz",
+    "device": "cpu",
+    "seed": 1729,
+    "fit_rows": 8,
+    "rows": 2,
+    "tensors_per_family": 0,
+    "count": 1000000,
+    "variants": "q5-6x14-g24-s6,i2-learned-tensor-asymmetric,mx6-dense-g30-learned,mx7-g80-learned,mx7-g20-learned,int3-g40",
+    "root": "checkpoints"
+  },
+  "variants": {
+    "q5-6x14-g24-s6": {
+      "layout": {
+        "family": "mxq-scalar",
+        "group": 24,
+        "scale_bits": 6,
+        "packing": "6x14",
+        "scale": "log-relative",
+        "external": "tensor"
+      },
+      "levels": [
+        -2.8284271247461903,
+        -1,
+        0,
+        1,
+        2.8284271247461903
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "i2-learned-tensor-asymmetric": {
+      "layout": {
+        "family": "mxi2",
+        "group": 20,
+        "scale_bits": 8,
+        "packing": "direct",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -3,
+        -1,
+        1,
+        3
+      ],
+      "scope": "tensor",
+      "learning": "asymmetric",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "mx6-dense-g30-learned": {
+      "layout": {
+        "family": "mx6",
+        "group": 30,
+        "scale_bits": 8,
+        "packing": "5x13",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -6,
+        -3,
+        -1,
+        1,
+        3,
+        6
+      ],
+      "scope": "family",
+      "learning": "symmetric",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "mx7-g80-learned": {
+      "layout": {
+        "family": "mx7",
+        "group": 80,
+        "scale_bits": 8,
+        "packing": "10x29",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -6,
+        -3,
+        -1,
+        0,
+        1,
+        3,
+        6
+      ],
+      "scope": "family",
+      "learning": "symmetric",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "mx7-g20-learned": {
+      "layout": {
+        "family": "mx7",
+        "group": 20,
+        "scale_bits": 8,
+        "packing": "10x29",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -6,
+        -3,
+        -1,
+        0,
+        1,
+        3,
+        6
+      ],
+      "scope": "family",
+      "learning": "symmetric",
+      "weighted": true,
+      "ratio_search": []
+    },
+    "int3-g40": {
+      "layout": {
+        "family": "int3",
+        "group": 40,
+        "scale_bits": 8,
+        "packing": "direct",
+        "scale": "e4m4",
+        "external": "tensor"
+      },
+      "levels": [
+        -4,
+        -3,
+        -2,
+        -1,
+        0,
+        1,
+        2,
+        3
+      ],
+      "scope": "fixed",
+      "learning": "",
+      "weighted": true,
+      "ratio_search": []
+    }
+  },
+  "wall_seconds": 10.83500759999879,
+  "calibration": {
+    "dataset": [
+      "HuggingFaceFW/fineweb-edu",
+      "sample-10BT",
+      "train"
+    ],
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "seed": 1729,
+    "sequences": 128,
+    "length": 512,
+    "sequential": false,
+    "format": "mxt-h2",
+    "scale": "e4m4",
+    "ratio": 2.0,
+    "method": "fast"
+  }
+}

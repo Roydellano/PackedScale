@@ -1,0 +1,65 @@
+{
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "python": "3.12.10",
+  "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "gpu_driver_and_memory": "NVIDIA GeForce RTX 5060 Ti, 610.47, 16311 MiB",
+  "packages": {
+    "numpy": "2.5.5",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "lm-eval": "0.4.12",
+    "datasets": "4.8.5",
+    "safetensors": "0.8.0",
+    "matplotlib": "3.11.2"
+  },
+  "inputs": {
+    ".cache/qwen35-4b-base/model.safetensors-00001-of-00002.safetensors": {
+      "bytes": 5329398712,
+      "sha256": "df547074dce70532a0493e5433152bd17a65efb89088cfabc2e7e2371a93d712"
+    },
+    ".cache/qwen35-4b-base/model.safetensors-00002-of-00002.safetensors": {
+      "bytes": 3990429344,
+      "sha256": "590fbaac095dd31db886c322d9d2f7df47777966391acf306ddddc3e4e3a15ef"
+    },
+    "results/model/diagonal.npz": {
+      "bytes": 3695306,
+      "sha256": "79cd013f00ed4538072edd0ba75aa67c212099ac83127acb7f03d43158f3e81c"
+    },
+    ".cache/recovery/wikitext2.json": {
+      "bytes": 207121,
+      "sha256": "bd8efa7d443942c5179e0a8694eb24c981acbeb9cce62f768a6ddb743f448100"
+    },
+    ".cache/recovery/c4.json": {
+      "bytes": 207102,
+      "sha256": "808baa2c33d8f5c72ff63240ec63005bd5a23213d5ab3e5300945880923b743f"
+    },
+    ".cache/recovery/calibration.json": {
+      "bytes": 828569,
+      "sha256": "6e6f424c745e5014acb4e7574f7188aa69c55c24b02d7a6a8f57f14ab68d052c"
+    },
+    ".cache/qwen35-4b-base/tokenizer.json": {
+      "bytes": 12807196,
+      "sha256": "fe000e3ed39ed12b8d2481d527d44f93c65d37e87645d2dcc80d1bf9d50d2927"
+    },
+    "results/v06/quality.json": {
+      "bytes": 3697348,
+      "sha256": "1e323ca0ff45dae537c44bca56f1a87929fadabd5a3ceeacedad0c6388e64993"
+    },
+    "results/v06/quality-tasks-16-humaneval.json": {
+      "bytes": 1108673,
+      "sha256": "e94b33863f38bac1ec5db6f3aa2d9987c5c65133b121faaeb998cb312b408281"
+    },
+    ".cache/llama-b12977-vulkan.zip": {
+      "bytes": 38599391,
+      "sha256": "7eb25d19b6279242eadcd6bca45a1ffb2660b7de7fe074014ae6e2dc739c511f"
+    },
+    ".cache/v071-gguf/imatrix.gguf": {
+      "bytes": 6261952,
+      "sha256": "81984056027964135cf8453d9948ff84035bdb3e97c0259ebeab0bde06e2b6f7"
+    }
+  },
+  "llama_cpp_source": "1579b02545274244eb159d204218d8dfab37baf0",
+  "llama_cpp_binary": "b12977 Vulkan x64"
+}

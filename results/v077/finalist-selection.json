@@ -1,0 +1,32 @@
+[
+  {
+    "Key": "mxda26",
+    "Archive": "mxda26=checkpoints/v074-da26",
+    "BPW": 2.649427368142723,
+    "GeometricPPL": 18.01209658840053
+  },
+  {
+    "Key": "mxda28",
+    "Archive": "mxda28=checkpoints/v074-da28",
+    "BPW": 2.849427311145365,
+    "GeometricPPL": 16.737205275820894
+  },
+  {
+    "Key": "mxda30",
+    "Archive": "mxda30=checkpoints/v074-da30",
+    "BPW": 3.0494201483628873,
+    "GeometricPPL": 15.740112464327385
+  },
+  {
+    "Key": "mxda32",
+    "Archive": "mxda32=checkpoints/v074-da32",
+    "BPW": 3.2493950056607304,
+    "GeometricPPL": 15.038068145838876
+  },
+  {
+    "Key": "mxda-layer28",
+    "Archive": "mxda-layer28=checkpoints/v074-layer28",
+    "BPW": 2.8494146481178126,
+    "GeometricPPL": 16.683507871818428
+  }
+]

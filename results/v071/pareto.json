@@ -1,0 +1,3177 @@
+{
+  "points": [
+    {
+      "name": "bf16",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 10.049714318423277,
+        "c4": 13.30771926513859
+      },
+      "mean_ppl": 11.564548276712783,
+      "nominal_bpw": 16.0,
+      "archive_bpw": 16.0396185959279,
+      "archive_bytes": 9342807340,
+      "coverage": 0.0,
+      "quantization_seconds": null,
+      "inference_wall_seconds": 32.21106679999957,
+      "peak_quantization_allocated": null,
+      "peak_inference_allocated": 9243740672,
+      "peak_inference_reserved": 9319743488,
+      "ci95": {
+        "wikitext2": [
+          8.613725231958508,
+          11.69667104619223
+        ],
+        "c4": [
+          11.274016494535006,
+          15.41800393889493
+        ]
+      },
+      "kl": 0.0,
+      "top1": 1.0,
+      "top5": 1.0,
+      "greedy_position_agreement": 1.0,
+      "last_layer_nmse": 0.0
+    },
+    {
+      "name": "mxfp4",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 11.27695783744525,
+        "c4": 14.529333010446706
+      },
+      "mean_ppl": 12.800260769414386,
+      "nominal_bpw": 4.25,
+      "archive_bpw": 4.297204709116248,
+      "archive_bytes": 2503049275,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": null,
+      "inference_wall_seconds": 134.4302563000001,
+      "peak_quantization_allocated": null,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          9.665679531665914,
+          13.054945838543189
+        ],
+        "c4": [
+          12.361735246337144,
+          16.82585575062107
+        ]
+      },
+      "kl": 0.11330955586225348,
+      "top1": 0.8125,
+      "top5": 0.80625,
+      "greedy_position_agreement": 0.46875,
+      "last_layer_nmse": 0.12466890596444985
+    },
+    {
+      "name": "mxt-h2-diagonal",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 101.96644959215645,
+        "c4": 95.31329072532543
+      },
+      "mean_ppl": 98.58376060085378,
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.048925486831605,
+      "archive_bytes": 1193464543,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": null,
+      "inference_wall_seconds": 122.23880850000023,
+      "peak_quantization_allocated": null,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          80.25340953423513,
+          126.82514009830673
+        ],
+        "c4": [
+          75.8159972935592,
+          119.4821684723225
+        ]
+      },
+      "kl": 1.942621060589452,
+      "top1": 0.28125,
+      "top5": 0.38125,
+      "greedy_position_agreement": 0.15625,
+      "last_layer_nmse": 0.7093853656860866
+    },
+    {
+      "name": "mxfp8",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 10.125437616009792,
+        "c4": 13.404557274979393
+      },
+      "mean_ppl": 11.650193494446093,
+      "nominal_bpw": 8.25,
+      "archive_bpw": 8.30149361268375,
+      "archive_bytes": 4835480033,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": null,
+      "inference_wall_seconds": 144.05639139999948,
+      "peak_quantization_allocated": null,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          8.675664036811543,
+          11.775261315005366
+        ],
+        "c4": [
+          11.359322431304243,
+          15.52258511694835
+        ]
+      },
+      "kl": 0.009659107233426643,
+      "top1": 0.9375,
+      "top5": 0.94375,
+      "greedy_position_agreement": 0.71875,
+      "last_layer_nmse": 0.008035873825738895
+    },
+    {
+      "name": "nvfp4",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 10.704705734092995,
+        "c4": 14.01464099294975
+      },
+      "mean_ppl": 12.248371638649928,
+      "nominal_bpw": 4.5,
+      "archive_bpw": 4.544579642559815,
+      "archive_bytes": 2647141002,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": null,
+      "inference_wall_seconds": 209.19818290000057,
+      "peak_quantization_allocated": null,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          9.168006756126609,
+          12.43321606524982
+        ],
+        "c4": [
+          11.869192381360818,
+          16.308095280452825
+        ]
+      },
+      "kl": 0.05776905030025113,
+      "top1": 0.90625,
+      "top5": 0.89375,
+      "greedy_position_agreement": 0.6875,
+      "last_layer_nmse": 0.05280904393702381
+    },
+    {
+      "name": "t158-opt",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 11302.78432054099,
+        "c4": 12430.860639633163
+      },
+      "mean_ppl": 11853.41034168968,
+      "nominal_bpw": 1.8,
+      "archive_bpw": 1.8666818673356407,
+      "archive_bytes": 1087310708,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": null,
+      "inference_wall_seconds": 138.3774700999993,
+      "peak_quantization_allocated": null,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          9001.716837585876,
+          14036.95227613231
+        ],
+        "c4": [
+          11080.481144827947,
+          13660.529543783254
+        ]
+      },
+      "kl": 6.0419540010772135,
+      "top1": 0.0625,
+      "top5": 0.06875,
+      "greedy_position_agreement": 0.0,
+      "last_layer_nmse": 1.063100856982758
+    },
+    {
+      "name": "mxt-h2.3",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 41.68822765838431,
+        "c4": 45.50248338005249
+      },
+      "mean_ppl": 43.553620815834314,
+      "nominal_bpw": 2.3,
+      "archive_bpw": 2.3498809174108004,
+      "archive_bytes": 1368766006,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": null,
+      "inference_wall_seconds": 95.84403670000029,
+      "peak_quantization_allocated": null,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          34.06983275686159,
+          50.88992551887502
+        ],
+        "c4": [
+          36.11204428721985,
+          57.62212544278863
+        ]
+      },
+      "kl": 1.2939972549559493,
+      "top1": 0.46875,
+      "top5": 0.45625,
+      "greedy_position_agreement": 0.0625,
+      "last_layer_nmse": 0.5487008621548961
+    },
+    {
+      "name": "mxt2-h2",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 94.32820062721929,
+        "c4": 90.9931895820456
+      },
+      "mean_ppl": 92.64568982206241,
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.0489341892294717,
+      "archive_bytes": 1193469612,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 913.7944869000003,
+      "inference_wall_seconds": 101.56411809999918,
+      "peak_quantization_allocated": 31539200,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          75.89305683488097,
+          114.54836979036324
+        ],
+        "c4": [
+          70.068465841526,
+          116.78497634010141
+        ]
+      },
+      "kl": 1.7497823430535462,
+      "top1": 0.3125,
+      "top5": 0.425,
+      "greedy_position_agreement": 0.15625,
+      "last_layer_nmse": 0.6722842969930481
+    },
+    {
+      "name": "mxt2-da2",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 87.18708299307568,
+        "c4": 85.12462847300561
+      },
+      "mean_ppl": 86.14968396593613,
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.048943118243341,
+      "archive_bytes": 1193474813,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 3553.2366723000014,
+      "inference_wall_seconds": 168.0089368000008,
+      "peak_quantization_allocated": 31539200,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          69.24515772957145,
+          108.10634053420051
+        ],
+        "c4": [
+          66.8693646599625,
+          106.02824607515207
+        ]
+      },
+      "kl": 1.7548426912113984,
+      "top1": 0.375,
+      "top5": 0.44375,
+      "greedy_position_agreement": 0.15625,
+      "last_layer_nmse": 0.6626049492923
+    },
+    {
+      "name": "mxt2-h2-cb-frequency",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 73.60568349115609,
+        "c4": 69.27516360068161
+      },
+      "mean_ppl": 71.40760299708867,
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.049029127600357,
+      "archive_bytes": 1193524912,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 566.6324676999975,
+      "inference_wall_seconds": 109.81962919999933,
+      "peak_quantization_allocated": 109091840,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          60.5446344944094,
+          88.48529398714548
+        ],
+        "c4": [
+          55.23345095987338,
+          85.27102748911588
+        ]
+      },
+      "kl": 1.5373594313505723,
+      "top1": 0.5,
+      "top5": 0.4625,
+      "greedy_position_agreement": 0.21875,
+      "last_layer_nmse": 0.6269090038529535
+    },
+    {
+      "name": "mxq-2.5",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 27.25601115334378,
+        "c4": 30.27978577342079
+      },
+      "mean_ppl": 28.728142626372794,
+      "nominal_bpw": 2.5,
+      "archive_bpw": 2.559035176942874,
+      "archive_bytes": 1490594835,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 329.07322009999916,
+      "inference_wall_seconds": 109.43664239999998,
+      "peak_quantization_allocated": 128385024,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          22.620983384490017,
+          32.64352878648616
+        ],
+        "c4": [
+          24.939795134778365,
+          36.60084313561203
+        ]
+      },
+      "kl": 1.0325485656649853,
+      "top1": 0.53125,
+      "top5": 0.51875,
+      "greedy_position_agreement": 0.15625,
+      "last_layer_nmse": 0.42714093950923937
+    },
+    {
+      "name": "mxq-2.6-rsqrt8",
+      "family": "historical",
+      "perplexity": {
+        "wikitext2": 19.36860550404679,
+        "c4": 24.935844010820038
+      },
+      "mean_ppl": 21.976635901703,
+      "nominal_bpw": 2.6,
+      "archive_bpw": 2.650922556494408,
+      "archive_bytes": 1544117684,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 381.35061700000006,
+      "inference_wall_seconds": 108.6015445999983,
+      "peak_quantization_allocated": 63897600,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          16.256625424068528,
+          22.713613713551236
+        ],
+        "c4": [
+          20.759654046381367,
+          29.56792496539082
+        ]
+      },
+      "kl": 0.5167696345405577,
+      "top1": 0.5625,
+      "top5": 0.61875,
+      "greedy_position_agreement": 0.125,
+      "last_layer_nmse": 0.24521573364415053
+    },
+    {
+      "name": "i2-ratio-tensor",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 72.56666542838305,
+        "c4": 95.41285317480104
+      },
+      "mean_ppl": 83.20932996907992,
+      "nominal_bpw": 2.2,
+      "archive_bpw": 2.2506843391256566,
+      "archive_bytes": 1310985672,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 115.7815331999991,
+      "inference_wall_seconds": 93.52268120000008,
+      "peak_quantization_allocated": 68119552,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          58.582344530581565,
+          88.5021079141833
+        ],
+        "c4": [
+          79.0378399585224,
+          115.7848641816731
+        ]
+      },
+      "kl": 1.536363487874053,
+      "top1": 0.4375,
+      "top5": 0.425,
+      "greedy_position_agreement": 0.21875,
+      "last_layer_nmse": 0.6441918867101043,
+      "group": 40,
+      "layout": {
+        "levels": 4,
+        "word_bits": 2,
+        "digits_per_word": 1,
+        "words_per_4096_weights": 4096.0,
+        "scales_per_4096_weights": 102.4,
+        "possible_unaligned_word_offsets": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "byte_straddling_direct_codes_fraction": 0.0,
+        "naive_look_up_bytes": 4,
+        "serial_digit_extractions_per_word": 0
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.2,
+        "unique_books": 6,
+        "bytes": 32
+      }
+    },
+    {
+      "name": "i2-g16-s8-r4",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 39.175176166474984,
+        "c4": 49.271408309634616
+      },
+      "mean_ppl": 43.93422470580601,
+      "nominal_bpw": 2.5,
+      "archive_bpw": 2.5447923972171447,
+      "archive_bytes": 1482298656,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 113.36751699999877,
+      "inference_wall_seconds": 149.69076750000022,
+      "peak_quantization_allocated": 70156800,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          32.41643658993031,
+          46.74941007980962
+        ],
+        "c4": [
+          40.68843223302751,
+          59.64001760746009
+        ]
+      },
+      "kl": 1.1924823003033391,
+      "top1": 0.5625,
+      "top5": 0.50625,
+      "greedy_position_agreement": 0.09375,
+      "last_layer_nmse": 0.5527437276004685,
+      "group": 16,
+      "layout": {
+        "levels": 4,
+        "word_bits": 2,
+        "digits_per_word": 1,
+        "words_per_4096_weights": 4096.0,
+        "scales_per_4096_weights": 256.0,
+        "possible_unaligned_word_offsets": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "byte_straddling_direct_codes_fraction": 0.0,
+        "naive_look_up_bytes": 4,
+        "serial_digit_extractions_per_word": 0
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 16,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.5,
+        "unique_books": 1,
+        "bytes": 4
+      }
+    },
+    {
+      "name": "i2-g20-s4-r4",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 86.10396599122038,
+        "c4": 126.91756649911586
+      },
+      "mean_ppl": 104.53758094354548,
+      "nominal_bpw": 2.2,
+      "archive_bpw": 2.2471900113516763,
+      "archive_bytes": 1308950285,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 110.27454230000149,
+      "inference_wall_seconds": 168.78957840000294,
+      "peak_quantization_allocated": 69475840,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          69.22359844691434,
+          105.94184973339138
+        ],
+        "c4": [
+          100.08801764155534,
+          158.92976169449935
+        ]
+      },
+      "kl": 1.510351297519232,
+      "top1": 0.34375,
+      "top5": 0.41875,
+      "greedy_position_agreement": 0.09375,
+      "last_layer_nmse": 0.6167566949998837,
+      "group": 20,
+      "layout": {
+        "levels": 4,
+        "word_bits": 2,
+        "digits_per_word": 1,
+        "words_per_4096_weights": 4096.0,
+        "scales_per_4096_weights": 204.8,
+        "possible_unaligned_word_offsets": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "byte_straddling_direct_codes_fraction": 0.0,
+        "naive_look_up_bytes": 4,
+        "serial_digit_extractions_per_word": 0
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 4,
+          "packing": "direct",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.2,
+        "unique_books": 1,
+        "bytes": 4
+      }
+    },
+    {
+      "name": "i2-r8",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 158.47059572176636,
+        "c4": 139.93855933728062
+      },
+      "mean_ppl": 148.91657685638833,
+      "nominal_bpw": 2.2,
+      "archive_bpw": 2.2506840129359555,
+      "archive_bytes": 1310985482,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 117.41166220000014,
+      "inference_wall_seconds": 130.7693321000006,
+      "peak_quantization_allocated": 68119552,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          123.12466580890423,
+          199.16872399090727
+        ],
+        "c4": [
+          108.81212687546234,
+          174.78587798389026
+        ]
+      },
+      "kl": 2.190518551385541,
+      "top1": 0.28125,
+      "top5": 0.34375,
+      "greedy_position_agreement": 0.125,
+      "last_layer_nmse": 0.7163661020769705,
+      "group": 40,
+      "layout": {
+        "levels": 4,
+        "word_bits": 2,
+        "digits_per_word": 1,
+        "words_per_4096_weights": 4096.0,
+        "scales_per_4096_weights": 102.4,
+        "possible_unaligned_word_offsets": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "byte_straddling_direct_codes_fraction": 0.0,
+        "naive_look_up_bytes": 4,
+        "serial_digit_extractions_per_word": 0
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.2,
+        "unique_books": 1,
+        "bytes": 4
+      }
+    },
+    {
+      "name": "q5-6x14-g24-s6",
+      "family": "mxq-scalar",
+      "perplexity": {
+        "wikitext2": 16.77980999476948,
+        "c4": 20.396484092946565
+      },
+      "mean_ppl": 18.499976422714205,
+      "nominal_bpw": 2.5833333333333335,
+      "archive_bpw": 2.636316597155527,
+      "archive_bytes": 1535609959,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 254.86808129999918,
+      "inference_wall_seconds": 130.64328930000192,
+      "peak_quantization_allocated": 69025792,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          14.28304620035029,
+          19.57527210519953
+        ],
+        "c4": [
+          17.078396506968183,
+          23.953377787560047
+        ]
+      },
+      "kl": 0.37923659851625957,
+      "top1": 0.65625,
+      "top5": 0.66875,
+      "greedy_position_agreement": 0.0625,
+      "last_layer_nmse": 0.18180005652683784,
+      "group": 24,
+      "layout": {
+        "levels": 5,
+        "word_bits": 14,
+        "digits_per_word": 6,
+        "words_per_4096_weights": 682.6666666666666,
+        "scales_per_4096_weights": 170.66666666666666,
+        "possible_unaligned_word_offsets": [
+          0,
+          6,
+          4,
+          2
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 93750,
+        "serial_digit_extractions_per_word": 5
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 24,
+          "scale_bits": 6,
+          "packing": "6x14",
+          "scale": "log-relative",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.5833333333333335,
+        "unique_books": 1,
+        "bytes": 10
+      }
+    },
+    {
+      "name": "q5-g80-ratio-tensor",
+      "family": "mxq-scalar",
+      "perplexity": {
+        "wikitext2": 21.454065406297303,
+        "c4": 26.0457457583924
+      },
+      "mean_ppl": 23.638678750225044,
+      "nominal_bpw": 2.5,
+      "archive_bpw": 2.560243850561881,
+      "archive_bytes": 1491298867,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 213.81960510000135,
+      "inference_wall_seconds": 116.09622939999826,
+      "peak_quantization_allocated": 67441664,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          18.245258683846888,
+          24.9824002276323
+        ],
+        "c4": [
+          21.715071070701732,
+          30.828499800102797
+        ]
+      },
+      "kl": 0.5603837890833411,
+      "top1": 0.6875,
+      "top5": 0.55625,
+      "greedy_position_agreement": 0.125,
+      "last_layer_nmse": 0.31948166877492407,
+      "group": 80,
+      "layout": {
+        "levels": 5,
+        "word_bits": 12,
+        "digits_per_word": 5,
+        "words_per_4096_weights": 819.2,
+        "scales_per_4096_weights": 51.2,
+        "possible_unaligned_word_offsets": [
+          0,
+          4
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 15625,
+        "serial_digit_extractions_per_word": 4
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.5,
+        "unique_books": 9,
+        "bytes": 65
+      }
+    },
+    {
+      "name": "q5-g40-ratio-tensor",
+      "family": "mxq-scalar",
+      "perplexity": {
+        "wikitext2": 18.439125402833522,
+        "c4": 23.457665774693655
+      },
+      "mean_ppl": 20.79756814815935,
+      "nominal_bpw": 2.6,
+      "archive_bpw": 2.652019408850319,
+      "archive_bytes": 1544756582,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 208.7778873999996,
+      "inference_wall_seconds": 107.66338669999823,
+      "peak_quantization_allocated": 68119552,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          15.533003559059916,
+          21.69316038736119
+        ],
+        "c4": [
+          19.36240336404732,
+          27.95569166687924
+        ]
+      },
+      "kl": 0.4636897031289783,
+      "top1": 0.6875,
+      "top5": 0.63125,
+      "greedy_position_agreement": 0.15625,
+      "last_layer_nmse": 0.24784670670377612,
+      "group": 40,
+      "layout": {
+        "levels": 5,
+        "word_bits": 12,
+        "digits_per_word": 5,
+        "words_per_4096_weights": 819.2,
+        "scales_per_4096_weights": 102.4,
+        "possible_unaligned_word_offsets": [
+          0,
+          4
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 15625,
+        "serial_digit_extractions_per_word": 4
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x12",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.6,
+        "unique_books": 9,
+        "bytes": 65
+      }
+    },
+    {
+      "name": "q5-6x14-g36-s8",
+      "family": "mxq-scalar",
+      "perplexity": {
+        "wikitext2": 18.48175031146214,
+        "c4": 22.987674145265636
+      },
+      "mean_ppl": 20.61194929631968,
+      "nominal_bpw": 2.555555555555556,
+      "archive_bpw": 2.627198231881515,
+      "archive_bytes": 1530298665,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 286.0802831000001,
+      "inference_wall_seconds": 113.19191689999934,
+      "peak_quantization_allocated": 67388416,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          15.629048018553233,
+          21.684498490949924
+        ],
+        "c4": [
+          19.19474613636374,
+          27.26955727702453
+        ]
+      },
+      "kl": 0.4068021376118823,
+      "top1": 0.5625,
+      "top5": 0.63125,
+      "greedy_position_agreement": 0.15625,
+      "last_layer_nmse": 0.21180733515329553,
+      "group": 36,
+      "layout": {
+        "levels": 5,
+        "word_bits": 14,
+        "digits_per_word": 6,
+        "words_per_4096_weights": 682.6666666666666,
+        "scales_per_4096_weights": 113.77777777777777,
+        "possible_unaligned_word_offsets": [
+          0,
+          6,
+          4,
+          2
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 93750,
+        "serial_digit_extractions_per_word": 5
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 36,
+          "scale_bits": 8,
+          "packing": "6x14",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.555555555555556,
+        "unique_books": 1,
+        "bytes": 10
+      }
+    },
+    {
+      "name": "q5-3x7-g45-s8",
+      "family": "mxq-scalar",
+      "perplexity": {
+        "wikitext2": 19.58049379285862,
+        "c4": 23.551487048393163
+      },
+      "mean_ppl": 21.474397452865876,
+      "nominal_bpw": 2.511111111111111,
+      "archive_bpw": 2.5667794371990196,
+      "archive_bytes": 1495105736,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 250.38382210000054,
+      "inference_wall_seconds": 109.53487899999891,
+      "peak_quantization_allocated": 67085824,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          16.512018036274448,
+          23.157373927074392
+        ],
+        "c4": [
+          19.605531279876462,
+          27.88891088439468
+        ]
+      },
+      "kl": 0.5417098885821754,
+      "top1": 0.65625,
+      "top5": 0.6,
+      "greedy_position_agreement": 0.3125,
+      "last_layer_nmse": 0.23684930329080184,
+      "group": 45,
+      "layout": {
+        "levels": 5,
+        "word_bits": 7,
+        "digits_per_word": 3,
+        "words_per_4096_weights": 1365.3333333333333,
+        "scales_per_4096_weights": 91.02222222222223,
+        "possible_unaligned_word_offsets": [
+          0,
+          7,
+          6,
+          5,
+          4,
+          3,
+          2,
+          1
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 375,
+        "serial_digit_extractions_per_word": 2
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxq-scalar",
+          "group": 45,
+          "scale_bits": 8,
+          "packing": "3x7",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.511111111111111,
+        "unique_books": 1,
+        "bytes": 10
+      }
+    },
+    {
+      "name": "i2-g40-s8-r4",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 90.12126490892443,
+        "c4": 118.59897541272531
+      },
+      "mean_ppl": 103.38418486933692,
+      "nominal_bpw": 2.2,
+      "archive_bpw": 2.2506840129359555,
+      "archive_bytes": 1310985482,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 117.11519309999858,
+      "inference_wall_seconds": 82.41435920000004,
+      "peak_quantization_allocated": 68119552,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          71.87939920556887,
+          111.40062440111535
+        ],
+        "c4": [
+          95.19261701233324,
+          146.492979805972
+        ]
+      },
+      "kl": 1.7526884650435288,
+      "top1": 0.375,
+      "top5": 0.4125,
+      "greedy_position_agreement": 0.125,
+      "last_layer_nmse": 0.6777531189874497,
+      "group": 40,
+      "layout": {
+        "levels": 4,
+        "word_bits": 2,
+        "digits_per_word": 1,
+        "words_per_4096_weights": 4096.0,
+        "scales_per_4096_weights": 102.4,
+        "possible_unaligned_word_offsets": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "byte_straddling_direct_codes_fraction": 0.0,
+        "naive_look_up_bytes": 4,
+        "serial_digit_extractions_per_word": 0
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.2,
+        "unique_books": 1,
+        "bytes": 4
+      }
+    },
+    {
+      "name": "mx6-dense-g30-learned",
+      "family": "mx6",
+      "perplexity": {
+        "wikitext2": 15.371896302916527,
+        "c4": 18.824705549160115
+      },
+      "mean_ppl": 17.010920658054538,
+      "nominal_bpw": 2.8666666666666667,
+      "archive_bpw": 2.9340430466986085,
+      "archive_bytes": 1709030595,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 270.91597569999794,
+      "inference_wall_seconds": 112.89120210000328,
+      "peak_quantization_allocated": 67689984,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          13.051557753219164,
+          17.933072565087386
+        ],
+        "c4": [
+          15.888334676363252,
+          22.083137695493825
+        ]
+      },
+      "kl": 0.3473811486792406,
+      "top1": 0.71875,
+      "top5": 0.7125,
+      "greedy_position_agreement": 0.15625,
+      "last_layer_nmse": 0.18614665964310895,
+      "group": 30,
+      "layout": {
+        "levels": 6,
+        "word_bits": 13,
+        "digits_per_word": 5,
+        "words_per_4096_weights": 819.2,
+        "scales_per_4096_weights": 136.53333333333333,
+        "possible_unaligned_word_offsets": [
+          0,
+          5,
+          2,
+          7,
+          4,
+          1,
+          6,
+          3
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 38880,
+        "serial_digit_extractions_per_word": 4
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mx6",
+          "group": 30,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.8666666666666667,
+        "unique_books": 10,
+        "bytes": 120
+      }
+    },
+    {
+      "name": "mx7-g20-learned",
+      "family": "mx7",
+      "perplexity": {
+        "wikitext2": 12.258659040706364,
+        "c4": 15.608333933740633
+      },
+      "mean_ppl": 13.832470635689544,
+      "nominal_bpw": 3.3,
+      "archive_bpw": 3.348466565734188,
+      "archive_bytes": 1950425306,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 210.22649939999974,
+      "inference_wall_seconds": 114.30103819999931,
+      "peak_quantization_allocated": 68594688,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          10.413899111278628,
+          14.31942960162858
+        ],
+        "c4": [
+          13.200851071452288,
+          18.174308651041382
+        ]
+      },
+      "kl": 0.1923479837985853,
+      "top1": 0.8125,
+      "top5": 0.775,
+      "greedy_position_agreement": 0.34375,
+      "last_layer_nmse": 0.08307739009471864,
+      "group": 20,
+      "layout": {
+        "levels": 7,
+        "word_bits": 29,
+        "digits_per_word": 10,
+        "words_per_4096_weights": 409.6,
+        "scales_per_4096_weights": 204.8,
+        "possible_unaligned_word_offsets": [
+          0,
+          5,
+          2,
+          7,
+          4,
+          1,
+          6,
+          3
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 2824752490,
+        "serial_digit_extractions_per_word": 9
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mx7",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 3.3,
+        "unique_books": 10,
+        "bytes": 140
+      }
+    },
+    {
+      "name": "mx7-g80-learned",
+      "family": "mx7",
+      "perplexity": {
+        "wikitext2": 13.928427424344646,
+        "c4": 17.160320040560737
+      },
+      "mean_ppl": 15.460151107394688,
+      "nominal_bpw": 3.0,
+      "archive_bpw": 3.063407727567241,
+      "archive_bytes": 1784383340,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 180.6044010000005,
+      "inference_wall_seconds": 115.27374989999953,
+      "peak_quantization_allocated": 67441664,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          11.829419539640792,
+          16.299962583840756
+        ],
+        "c4": [
+          14.49496214105212,
+          19.933297297779017
+        ]
+      },
+      "kl": 0.23398391222768494,
+      "top1": 0.78125,
+      "top5": 0.73125,
+      "greedy_position_agreement": 0.34375,
+      "last_layer_nmse": 0.14831511569908926,
+      "group": 80,
+      "layout": {
+        "levels": 7,
+        "word_bits": 29,
+        "digits_per_word": 10,
+        "words_per_4096_weights": 409.6,
+        "scales_per_4096_weights": 51.2,
+        "possible_unaligned_word_offsets": [
+          0,
+          5,
+          2,
+          7,
+          4,
+          1,
+          6,
+          3
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 2824752490,
+        "serial_digit_extractions_per_word": 9
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mx7",
+          "group": 80,
+          "scale_bits": 8,
+          "packing": "10x29",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 3.0,
+        "unique_books": 10,
+        "bytes": 140
+      }
+    },
+    {
+      "name": "int3-g40",
+      "family": "int3",
+      "perplexity": {
+        "wikitext2": 12.739617396904592,
+        "c4": 16.102854140937232
+      },
+      "mean_ppl": 14.32285588678812,
+      "nominal_bpw": 3.2,
+      "archive_bpw": 3.2538114013312827,
+      "archive_bytes": 1895290269,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 211.56048810000357,
+      "inference_wall_seconds": 89.93118049999975,
+      "peak_quantization_allocated": 68119552,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          10.848258324015703,
+          14.81796564858002
+        ],
+        "c4": [
+          13.674149758098295,
+          18.742321216832202
+        ]
+      },
+      "kl": 0.17397278411597503,
+      "top1": 0.875,
+      "top5": 0.75,
+      "greedy_position_agreement": 0.25,
+      "last_layer_nmse": 0.10630413436211278,
+      "group": 40,
+      "layout": {
+        "levels": 8,
+        "word_bits": 3,
+        "digits_per_word": 1,
+        "words_per_4096_weights": 4096.0,
+        "scales_per_4096_weights": 102.4,
+        "possible_unaligned_word_offsets": [
+          0,
+          3,
+          6,
+          1,
+          4,
+          7,
+          2,
+          5
+        ],
+        "byte_straddling_direct_codes_fraction": 0.25,
+        "naive_look_up_bytes": 8,
+        "serial_digit_extractions_per_word": 0
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "int3",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 3.2,
+        "unique_books": 1,
+        "bytes": 8
+      }
+    },
+    {
+      "name": "mx6-dense-g40-learned",
+      "family": "mx6",
+      "perplexity": {
+        "wikitext2": 15.64803808428956,
+        "c4": 19.9534651171118
+      },
+      "mean_ppl": 17.670104189452555,
+      "nominal_bpw": 2.8000000000000003,
+      "archive_bpw": 2.852529594951226,
+      "archive_bytes": 1661550384,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 187.66524359999676,
+      "inference_wall_seconds": 109.80455269999948,
+      "peak_quantization_allocated": 68119552,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          13.31913278932458,
+          18.25790629574678
+        ],
+        "c4": [
+          16.840927504713907,
+          23.36385375228553
+        ]
+      },
+      "kl": 0.4375082682224631,
+      "top1": 0.625,
+      "top5": 0.675,
+      "greedy_position_agreement": 0.40625,
+      "last_layer_nmse": 0.18828942532238294,
+      "group": 40,
+      "layout": {
+        "levels": 6,
+        "word_bits": 13,
+        "digits_per_word": 5,
+        "words_per_4096_weights": 819.2,
+        "scales_per_4096_weights": 102.4,
+        "possible_unaligned_word_offsets": [
+          0,
+          5,
+          2,
+          7,
+          4,
+          1,
+          6,
+          3
+        ],
+        "byte_straddling_direct_codes_fraction": null,
+        "naive_look_up_bytes": 38880,
+        "serial_digit_extractions_per_word": 4
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mx6",
+          "group": 40,
+          "scale_bits": 8,
+          "packing": "5x13",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.8000000000000003,
+        "unique_books": 10,
+        "bytes": 120
+      }
+    },
+    {
+      "name": "i2-learned-tensor-asymmetric",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 31.651953167981766,
+        "c4": 38.63997988547139
+      },
+      "mean_ppl": 34.97185773942668,
+      "nominal_bpw": 2.4,
+      "archive_bpw": 2.4472185423064334,
+      "archive_bytes": 1425463531,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 250.06580829999803,
+      "inference_wall_seconds": 82.47248190000028,
+      "peak_quantization_allocated": 69476352,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          26.40783561336001,
+          37.50069129936019
+        ],
+        "c4": [
+          32.33963914127542,
+          46.14013949477842
+        ]
+      },
+      "kl": 0.7747423237014087,
+      "top1": 0.625,
+      "top5": 0.525,
+      "greedy_position_agreement": 0.375,
+      "last_layer_nmse": 0.40571803992562544,
+      "group": 20,
+      "layout": {
+        "levels": 4,
+        "word_bits": 2,
+        "digits_per_word": 1,
+        "words_per_4096_weights": 4096.0,
+        "scales_per_4096_weights": 204.8,
+        "possible_unaligned_word_offsets": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "byte_straddling_direct_codes_fraction": 0.0,
+        "naive_look_up_bytes": 4,
+        "serial_digit_extractions_per_word": 0
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.4,
+        "unique_books": 381,
+        "bytes": 3048
+      }
+    },
+    {
+      "name": "i2-zero-2",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 559424.7967311989,
+        "c4": 716987.158439589
+      },
+      "mean_ppl": 633324.873480386,
+      "nominal_bpw": 2.4,
+      "archive_bpw": 2.4472115858818615,
+      "archive_bytes": 1425459479,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 149.29503820000173,
+      "inference_wall_seconds": 81.98543100000097,
+      "peak_quantization_allocated": 69476352,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          526950.3103848688,
+          593853.1446451426
+        ],
+        "c4": [
+          674901.5223261252,
+          762327.199323718
+        ]
+      },
+      "kl": 10.66060619407981,
+      "top1": 0.0,
+      "top5": 0.0,
+      "greedy_position_agreement": 0.0,
+      "last_layer_nmse": 5945.289464827482,
+      "group": 20,
+      "layout": {
+        "levels": 4,
+        "word_bits": 2,
+        "digits_per_word": 1,
+        "words_per_4096_weights": 4096.0,
+        "scales_per_4096_weights": 204.8,
+        "possible_unaligned_word_offsets": [
+          0,
+          2,
+          4,
+          6
+        ],
+        "byte_straddling_direct_codes_fraction": 0.0,
+        "naive_look_up_bytes": 4,
+        "serial_digit_extractions_per_word": 0
+      },
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 20,
+          "scale_bits": 8,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.4,
+        "unique_books": 1,
+        "bytes": 4
+      }
+    },
+    {
+      "name": "i2-external-channel",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 6539.600370807285,
+        "c4": 6747.55229408726
+      },
+      "mean_ppl": 6642.762639478742,
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.0562484181516285,
+      "archive_bytes": 1197730027,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 185.1485563999995,
+      "inference_wall_seconds": 79.86176639999758,
+      "peak_quantization_allocated": 33817600,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          5357.887105787911,
+          7861.095980126143
+        ],
+        "c4": [
+          5909.042491331902,
+          7774.377833491195
+        ]
+      },
+      "kl": 5.675242661672264,
+      "top1": 0.09375,
+      "top5": 0.16875,
+      "greedy_position_agreement": 0.0,
+      "last_layer_nmse": 1.0510809044950222,
+      "group": 0,
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 0,
+          "scale_bits": 0,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "channel"
+        },
+        "nominal_bpw": 2.0,
+        "unique_books": 1,
+        "bytes": 4
+      }
+    },
+    {
+      "name": "i2-external-tensor",
+      "family": "mxi2",
+      "perplexity": {
+        "wikitext2": 176284.76979065937,
+        "c4": 235051.7038393185
+      },
+      "mean_ppl": 203558.43264334815,
+      "nominal_bpw": 2.0,
+      "archive_bpw": 2.0437077289049617,
+      "archive_bytes": 1190425287,
+      "coverage": 0.9998889169557005,
+      "quantization_seconds": 83.19066659999953,
+      "inference_wall_seconds": 79.0466039999992,
+      "peak_quantization_allocated": 50341376,
+      "peak_inference_allocated": 9342700032,
+      "peak_inference_reserved": 9470738432,
+      "ci95": {
+        "wikitext2": [
+          153609.04568642637,
+          204013.0895887642
+        ],
+        "c4": [
+          208940.4271119032,
+          264420.6660620741
+        ]
+      },
+      "kl": 9.331772543286501,
+      "top1": 0.0625,
+      "top5": 0.0375,
+      "greedy_position_agreement": 0.03125,
+      "last_layer_nmse": 2.3298474730679724,
+      "group": 0,
+      "dictionaries": {
+        "layout": {
+          "family": "mxi2",
+          "group": 0,
+          "scale_bits": 0,
+          "packing": "direct",
+          "scale": "e4m4",
+          "external": "tensor"
+        },
+        "nominal_bpw": 2.0,
+        "unique_books": 1,
+        "bytes": 4
+      }
+    }
+  ],
+  "frontiers": {
+    "wikitext2": {
+      "frontier": [
+        "t158-opt",
+        "mxt-h2-diagonal",
+        "mxt2-h2",
+        "mxt2-da2",
+        "mxt2-h2-cb-frequency",
+        "i2-ratio-tensor",
+        "mxt-h2.3",
+        "i2-learned-tensor-asymmetric",
+        "mxq-2.5",
+        "q5-g80-ratio-tensor",
+        "q5-3x7-g45-s8",
+        "q5-6x14-g36-s8",
+        "q5-6x14-g24-s6",
+        "mx6-dense-g40-learned",
+        "mx6-dense-g30-learned",
+        "mx7-g80-learned",
+        "int3-g40",
+        "mx7-g20-learned",
+        "mxfp4",
+        "nvfp4",
+        "mxfp8",
+        "bf16"
+      ],
+      "dominated": [
+        "i2-external-channel",
+        "i2-external-tensor",
+        "i2-g16-s8-r4",
+        "i2-g20-s4-r4",
+        "i2-g40-s8-r4",
+        "i2-r8",
+        "i2-zero-2",
+        "mxq-2.6-rsqrt8",
+        "q5-g40-ratio-tensor"
+      ]
+    },
+    "c4": {
+      "frontier": [
+        "t158-opt",
+        "mxt-h2-diagonal",
+        "mxt2-h2",
+        "mxt2-da2",
+        "mxt2-h2-cb-frequency",
+        "mxt-h2.3",
+        "i2-learned-tensor-asymmetric",
+        "mxq-2.5",
+        "q5-g80-ratio-tensor",
+        "q5-3x7-g45-s8",
+        "q5-6x14-g36-s8",
+        "q5-6x14-g24-s6",
+        "mx6-dense-g40-learned",
+        "mx6-dense-g30-learned",
+        "mx7-g80-learned",
+        "int3-g40",
+        "mx7-g20-learned",
+        "mxfp4",
+        "nvfp4",
+        "mxfp8",
+        "bf16"
+      ],
+      "dominated": [
+        "i2-external-channel",
+        "i2-external-tensor",
+        "i2-g16-s8-r4",
+        "i2-g20-s4-r4",
+        "i2-g40-s8-r4",
+        "i2-r8",
+        "i2-ratio-tensor",
+        "i2-zero-2",
+        "mxq-2.6-rsqrt8",
+        "q5-g40-ratio-tensor"
+      ]
+    },
+    "joint_ppl": {
+      "frontier": [
+        "t158-opt",
+        "mxt-h2-diagonal",
+        "mxt2-h2",
+        "mxt2-da2",
+        "mxt2-h2-cb-frequency",
+        "mxt-h2.3",
+        "i2-learned-tensor-asymmetric",
+        "mxq-2.5",
+        "q5-g80-ratio-tensor",
+        "q5-3x7-g45-s8",
+        "q5-6x14-g36-s8",
+        "q5-6x14-g24-s6",
+        "mx6-dense-g40-learned",
+        "mx6-dense-g30-learned",
+        "mx7-g80-learned",
+        "int3-g40",
+        "mx7-g20-learned",
+        "mxfp4",
+        "nvfp4",
+        "mxfp8",
+        "bf16"
+      ],
+      "dominated": [
+        "i2-external-channel",
+        "i2-external-tensor",
+        "i2-g16-s8-r4",
+        "i2-g20-s4-r4",
+        "i2-g40-s8-r4",
+        "i2-r8",
+        "i2-ratio-tensor",
+        "i2-zero-2",
+        "mxq-2.6-rsqrt8",
+        "q5-g40-ratio-tensor"
+      ]
+    },
+    "encoding_cost": {
+      "frontier": [
+        "i2-g20-s4-r4",
+        "i2-g16-s8-r4",
+        "mx7-g80-learned",
+        "mx7-g20-learned"
+      ],
+      "dominated": [
+        "i2-g40-s8-r4",
+        "i2-learned-tensor-asymmetric",
+        "i2-r8",
+        "i2-ratio-tensor",
+        "i2-zero-2",
+        "int3-g40",
+        "mx6-dense-g30-learned",
+        "mx6-dense-g40-learned",
+        "q5-3x7-g45-s8",
+        "q5-6x14-g24-s6",
+        "q5-6x14-g36-s8",
+        "q5-g40-ratio-tensor",
+        "q5-g80-ratio-tensor"
+      ]
+    },
+    "decode_cost": {
+      "frontier": [
+        "int3-g40",
+        "mx7-g20-learned"
+      ],
+      "dominated": [
+        "i2-g16-s8-r4",
+        "i2-g20-s4-r4",
+        "i2-g40-s8-r4",
+        "i2-learned-tensor-asymmetric",
+        "i2-r8",
+        "i2-ratio-tensor",
+        "i2-zero-2",
+        "mx6-dense-g30-learned",
+        "mx6-dense-g40-learned",
+        "mx7-g80-learned",
+        "q5-3x7-g45-s8",
+        "q5-6x14-g24-s6",
+        "q5-6x14-g36-s8",
+        "q5-g40-ratio-tensor",
+        "q5-g80-ratio-tensor"
+      ]
+    },
+    "scale_decode_cost": {
+      "frontier": [
+        "mx7-g80-learned",
+        "int3-g40",
+        "mx7-g20-learned"
+      ],
+      "dominated": [
+        "i2-g16-s8-r4",
+        "i2-g20-s4-r4",
+        "i2-g40-s8-r4",
+        "i2-learned-tensor-asymmetric",
+        "i2-r8",
+        "i2-ratio-tensor",
+        "i2-zero-2",
+        "mx6-dense-g30-learned",
+        "mx6-dense-g40-learned",
+        "q5-3x7-g45-s8",
+        "q5-6x14-g24-s6",
+        "q5-6x14-g36-s8",
+        "q5-g40-ratio-tensor",
+        "q5-g80-ratio-tensor"
+      ]
+    },
+    "mmlu": {
+      "frontier": [
+        "mxt2-h2-cb-frequency",
+        "q5-3x7-g45-s8",
+        "q5-6x14-g24-s6",
+        "mx7-g80-learned",
+        "int3-g40",
+        "mx7-g20-learned",
+        "mxfp4",
+        "bf16"
+      ],
+      "dominated": [
+        "mx6-dense-g30-learned",
+        "mxq-2.6-rsqrt8",
+        "q5-6x14-g36-s8"
+      ]
+    }
+  },
+  "paired_ppl": {
+    "i2-g20-s4-r4 vs i2-g40-s8-r4": {
+      "wikitext2": {
+        "ppl_ratio": 0.9554234073194169,
+        "paired_window_bootstrap_ci95": [
+          0.9150680989537666,
+          0.9976305771986366
+        ],
+        "ppl_difference": -4.0172989177040535,
+        "paired_difference_ci95": [
+          -8.379131349230816,
+          -0.22832789497921785
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 1.0701404970611408,
+        "paired_window_bootstrap_ci95": [
+          1.0190911740010709,
+          1.120400826990051
+        ],
+        "ppl_difference": 8.318591086390555,
+        "paired_difference_ci95": [
+          2.027233355427279,
+          15.385449910941816
+        ]
+      }
+    },
+    "i2-g16-s8-r4 vs q5-g80-ratio-tensor": {
+      "wikitext2": {
+        "ppl_ratio": 1.826002458022529,
+        "paired_window_bootstrap_ci95": [
+          1.6709914068386775,
+          1.9381514242264066
+        ],
+        "ppl_difference": 17.72111076017768,
+        "paired_difference_ci95": [
+          13.575718274836508,
+          22.141556045418138
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 1.8917257646100802,
+        "paired_window_bootstrap_ci95": [
+          1.7910793262268172,
+          2.003529639887979
+        ],
+        "ppl_difference": 23.225662551242216,
+        "paired_difference_ci95": [
+          18.309297876666143,
+          28.944243739863055
+        ]
+      }
+    },
+    "i2-ratio-tensor vs mxt2-h2-cb-frequency": {
+      "wikitext2": {
+        "ppl_ratio": 0.9858839968125848,
+        "paired_window_bootstrap_ci95": [
+          0.9253413030083079,
+          1.0438163524183606
+        ],
+        "ppl_difference": -1.0390180627730388,
+        "paired_difference_ci95": [
+          -5.367967814195883,
+          3.281492200058136
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 1.3773024589993499,
+        "paired_window_bootstrap_ci95": [
+          1.262127888920101,
+          1.499708118897212
+        ],
+        "ppl_difference": 26.137689574119435,
+        "paired_difference_ci95": [
+          18.37284348538801,
+          33.86475690470155
+        ]
+      }
+    },
+    "q5-g40-ratio-tensor vs mxq-2.6-rsqrt8": {
+      "wikitext2": {
+        "ppl_ratio": 0.9520109952665892,
+        "paired_window_bootstrap_ci95": [
+          0.9377675037165829,
+          0.9662803229502714
+        ],
+        "ppl_difference": -0.9294801012132687,
+        "paired_difference_ci95": [
+          -1.2881991335696443,
+          -0.6246582269536303
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 0.9407207457872699,
+        "paired_window_bootstrap_ci95": [
+          0.927969458796097,
+          0.9535482866274282
+        ],
+        "ppl_difference": -1.4781782361263822,
+        "paired_difference_ci95": [
+          -1.9316956898623614,
+          -1.0962278361314934
+        ]
+      }
+    },
+    "q5-3x7-g45-s8 vs mxq-2.5": {
+      "wikitext2": {
+        "ppl_ratio": 0.7183917588930276,
+        "paired_window_bootstrap_ci95": [
+          0.6428305951709895,
+          0.7709498315026185
+        ],
+        "ppl_difference": -7.675517360485163,
+        "paired_difference_ci95": [
+          -11.099834266665347,
+          -5.620947884271886
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 0.7777956959347565,
+        "paired_window_bootstrap_ci95": [
+          0.7509858361708459,
+          0.8030278973270026
+        ],
+        "ppl_difference": -6.728298725027628,
+        "paired_difference_ci95": [
+          -8.776880784714157,
+          -5.0712578143242
+        ]
+      }
+    },
+    "q5-3x7-g45-s8 vs mxq-2.6-rsqrt8": {
+      "wikitext2": {
+        "ppl_ratio": 1.010939780293814,
+        "paired_window_bootstrap_ci95": [
+          0.9901067950552199,
+          1.0319638418546455
+        ],
+        "ppl_difference": 0.21188828881182786,
+        "paired_difference_ci95": [
+          -0.2005400005058399,
+          0.6472368647915989
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 0.9444832522281508,
+        "paired_window_bootstrap_ci95": [
+          0.9309105317774016,
+          0.9581241411816409
+        ],
+        "ppl_difference": -1.3843569624268746,
+        "paired_difference_ci95": [
+          -1.8926150178536414,
+          -0.9738395240804193
+        ]
+      }
+    },
+    "q5-6x14-g24-s6 vs mxq-2.6-rsqrt8": {
+      "wikitext2": {
+        "ppl_ratio": 0.8663406351718806,
+        "paired_window_bootstrap_ci95": [
+          0.8505595862924937,
+          0.8832567972814515
+        ],
+        "ppl_difference": -2.588795509277311,
+        "paired_difference_ci95": [
+          -3.2899651708176014,
+          -2.017203671168584
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 0.817958441033567,
+        "paired_window_bootstrap_ci95": [
+          0.7979667799033142,
+          0.838094825929031
+        ],
+        "ppl_difference": -4.5393599178734725,
+        "paired_difference_ci95": [
+          -5.7535275341050305,
+          -3.5262447599381375
+        ]
+      }
+    },
+    "q5-6x14-g24-s6 vs q5-3x7-g45-s8": {
+      "wikitext2": {
+        "ppl_ratio": 0.8569656195743847,
+        "paired_window_bootstrap_ci95": [
+          0.8402647269754717,
+          0.8750794062519498
+        ],
+        "ppl_difference": -2.800683798089139,
+        "paired_difference_ci95": [
+          -3.5789289107750095,
+          -2.1717940797895627
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 0.8660380574286559,
+        "paired_window_bootstrap_ci95": [
+          0.8496511502245445,
+          0.8835267452444417
+        ],
+        "ppl_difference": -3.155002955446598,
+        "paired_difference_ci95": [
+          -3.9851957687205672,
+          -2.406281453833921
+        ]
+      }
+    },
+    "q5-6x14-g24-s6 vs q5-6x14-g36-s8": {
+      "wikitext2": {
+        "ppl_ratio": 0.9079123844868124,
+        "paired_window_bootstrap_ci95": [
+          0.894736534842384,
+          0.9206931306736043
+        ],
+        "ppl_difference": -1.70194031669266,
+        "paired_difference_ci95": [
+          -2.1928474621597687,
+          -1.3046295045762673
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 0.8872791550835197,
+        "paired_window_bootstrap_ci95": [
+          0.8702934916909819,
+          0.9040670978604978
+        ],
+        "ppl_difference": -2.591190052319071,
+        "paired_difference_ci95": [
+          -3.3319232917582173,
+          -1.985857279244636
+        ]
+      }
+    },
+    "mx7-g80-learned vs int3-g40": {
+      "wikitext2": {
+        "ppl_ratio": 1.0933159913993105,
+        "paired_window_bootstrap_ci95": [
+          1.074235667722579,
+          1.11105744470009
+        ],
+        "ppl_difference": 1.188810027440054,
+        "paired_difference_ci95": [
+          0.8850128565869119,
+          1.5517564647714701
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 1.065669470167725,
+        "paired_window_bootstrap_ci95": [
+          1.0521463331979661,
+          1.0800741061717403
+        ],
+        "ppl_difference": 1.0574658996235051,
+        "paired_difference_ci95": [
+          0.7655604745068507,
+          1.379041059818748
+        ]
+      }
+    },
+    "mx7-g20-learned vs int3-g40": {
+      "wikitext2": {
+        "ppl_ratio": 0.9622470329199142,
+        "paired_window_bootstrap_ci95": [
+          0.9459179162559538,
+          0.978410943467997
+        ],
+        "ppl_difference": -0.4809583561982276,
+        "paired_difference_ci95": [
+          -0.6999889142927763,
+          -0.27879106829410627
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 0.9692899033383521,
+        "paired_window_bootstrap_ci95": [
+          0.9580295130349388,
+          0.9810541154700986
+        ],
+        "ppl_difference": -0.49452020719659906,
+        "paired_difference_ci95": [
+          -0.6964155665833061,
+          -0.31075964944889634
+        ]
+      }
+    },
+    "mx7-g20-learned vs mx7-g80-learned": {
+      "wikitext2": {
+        "ppl_ratio": 0.8801179535372532,
+        "paired_window_bootstrap_ci95": [
+          0.8652733247390041,
+          0.8947341725989736
+        ],
+        "ppl_difference": -1.6697683836382815,
+        "paired_difference_ci95": [
+          -2.0535396644821167,
+          -1.337846676011481
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 0.9095596059309048,
+        "paired_window_bootstrap_ci95": [
+          0.8995623675259243,
+          0.9191224738024035
+        ],
+        "ppl_difference": -1.5519861068201042,
+        "paired_difference_ci95": [
+          -1.861623098771041,
+          -1.2630343891632803
+        ]
+      }
+    },
+    "mx7-g20-learned vs mxfp4": {
+      "wikitext2": {
+        "ppl_ratio": 1.0870537264936262,
+        "paired_window_bootstrap_ci95": [
+          1.0691511604390043,
+          1.104830849603994
+        ],
+        "ppl_difference": 0.9817012032611139,
+        "paired_difference_ci95": [
+          0.724010678351962,
+          1.2993396483326418
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 1.0742636239749008,
+        "paired_window_bootstrap_ci95": [
+          1.0603963068771642,
+          1.088896095890444
+        ],
+        "ppl_difference": 1.0790009232939273,
+        "paired_difference_ci95": [
+          0.7959545294840652,
+          1.4119213123857735
+        ]
+      }
+    },
+    "int3-g40 vs mxfp4": {
+      "wikitext2": {
+        "ppl_ratio": 1.1297033810486163,
+        "paired_window_bootstrap_ci95": [
+          1.1052137846418157,
+          1.1553139232866918
+        ],
+        "ppl_difference": 1.4626595594593415,
+        "paired_difference_ci95": [
+          1.1242261175711394,
+          1.8531364295515151
+        ]
+      },
+      "c4": {
+        "ppl_ratio": 1.1082996121954911,
+        "paired_window_bootstrap_ci95": [
+          1.0936261321979541,
+          1.1253042867273482
+        ],
+        "ppl_difference": 1.5735211304905263,
+        "paired_difference_ci95": [
+          1.264546610888881,
+          1.9665859271561132
+        ]
+      }
+    }
+  },
+  "retention": {
+    "bf16": {
+      "mmlu": {
+        "accuracy": 0.7697368421052632,
+        "bf16_accuracy": 0.7697368421052632,
+        "raw_retention": 1.0,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 1.0,
+        "paired_items": 912,
+        "paired_difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "normal_accuracy_ci95": [
+          0.743626990004355,
+          0.7958466942061714
+        ]
+      },
+      "arc_challenge": {
+        "accuracy": 0.5,
+        "bf16_accuracy": 0.5,
+        "raw_retention": 1.0,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 1.0,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "normal_accuracy_ci95": [
+          0.2469650880477821,
+          0.753034911952218
+        ]
+      },
+      "hellaswag": {
+        "accuracy": 0.6875,
+        "bf16_accuracy": 0.6875,
+        "raw_retention": 1.0,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 1.0,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "normal_accuracy_ci95": [
+          0.45293035859969716,
+          0.9220696414003029
+        ]
+      },
+      "gsm8k": {
+        "accuracy": 0.375,
+        "bf16_accuracy": 0.375,
+        "raw_retention": 1.0,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "normal_accuracy_ci95": [
+          0.13,
+          0.62
+        ]
+      },
+      "humaneval": {
+        "accuracy": 0.6875,
+        "bf16_accuracy": 0.6875,
+        "raw_retention": 1.0,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          0.0,
+          0.0
+        ],
+        "accuracy_ci95": [
+          0.44404355834741305,
+          0.8583535614521766
+        ]
+      }
+    },
+    "q5-3x7-g45-s8": {
+      "mmlu": {
+        "accuracy": 0.5526315789473685,
+        "bf16_accuracy": 0.7697368421052632,
+        "raw_retention": 0.7179487179487181,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.5822784810126583,
+        "paired_items": 912,
+        "paired_difference_ci95": [
+          -0.25219298245614036,
+          -0.18421052631578946
+        ],
+        "normal_accuracy_ci95": [
+          0.5214779453416881,
+          0.5837852125530488
+        ]
+      }
+    },
+    "q5-6x14-g36-s8": {
+      "mmlu": {
+        "accuracy": 0.5285087719298246,
+        "bf16_accuracy": 0.7697368421052632,
+        "raw_retention": 0.6866096866096867,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.5358649789029536,
+        "paired_items": 912,
+        "paired_difference_ci95": [
+          -0.2741228070175439,
+          -0.20830592105263174
+        ],
+        "normal_accuracy_ci95": [
+          0.49710901636332716,
+          0.559908527496322
+        ]
+      }
+    },
+    "mx6-dense-g30-learned": {
+      "mmlu": {
+        "accuracy": 0.5997807017543859,
+        "bf16_accuracy": 0.7697368421052632,
+        "raw_retention": 0.7792022792022791,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.6729957805907172,
+        "paired_items": 912,
+        "paired_difference_ci95": [
+          -0.20175438596491227,
+          -0.13925438596491227
+        ],
+        "normal_accuracy_ci95": [
+          0.5693116273219678,
+          0.630249776186804
+        ]
+      }
+    },
+    "mx7-g80-learned": {
+      "mmlu": {
+        "accuracy": 0.6743421052631579,
+        "bf16_accuracy": 0.7697368421052632,
+        "raw_retention": 0.876068376068376,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.8164556962025316,
+        "paired_items": 912,
+        "paired_difference_ci95": [
+          -0.12390350877192982,
+          -0.06907894736842106
+        ],
+        "normal_accuracy_ci95": [
+          0.6455246201999569,
+          0.7031595903263588
+        ]
+      }
+    },
+    "int3-g40": {
+      "mmlu": {
+        "accuracy": 0.6831140350877193,
+        "bf16_accuracy": 0.7697368421052632,
+        "raw_retention": 0.8874643874643875,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.8333333333333333,
+        "paired_items": 912,
+        "paired_difference_ci95": [
+          -0.11293859649122807,
+          -0.06140350877192982
+        ],
+        "normal_accuracy_ci95": [
+          0.6545972998076572,
+          0.7116307703677813
+        ]
+      }
+    },
+    "q5-6x14-g24-s6": {
+      "mmlu": {
+        "accuracy": 0.6074561403508771,
+        "bf16_accuracy": 0.7697368421052632,
+        "raw_retention": 0.7891737891737891,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.6877637130801687,
+        "paired_items": 912,
+        "paired_difference_ci95": [
+          -0.19407894736842105,
+          -0.13267543859649122
+        ],
+        "normal_accuracy_ci95": [
+          0.5771441109923374,
+          0.6377681697094169
+        ]
+      },
+      "arc_challenge": {
+        "accuracy": 0.375,
+        "bf16_accuracy": 0.5,
+        "raw_retention": 0.75,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.5,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          -0.375,
+          0.125
+        ],
+        "normal_accuracy_ci95": [
+          0.13,
+          0.62
+        ]
+      },
+      "hellaswag": {
+        "accuracy": 0.5,
+        "bf16_accuracy": 0.6875,
+        "raw_retention": 0.7272727272727273,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.5714285714285714,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          -0.375,
+          0.0
+        ],
+        "normal_accuracy_ci95": [
+          0.2469650880477821,
+          0.753034911952218
+        ]
+      },
+      "gsm8k": {
+        "accuracy": 0.25,
+        "bf16_accuracy": 0.375,
+        "raw_retention": 0.6666666666666666,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          -0.3125,
+          0.0
+        ],
+        "normal_accuracy_ci95": [
+          0.03086533820502063,
+          0.46913466179497937
+        ]
+      },
+      "humaneval": {
+        "accuracy": 0.5625,
+        "bf16_accuracy": 0.6875,
+        "raw_retention": 0.8181818181818182,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          -0.375,
+          0.125
+        ],
+        "accuracy_ci95": [
+          0.3317855639881244,
+          0.7690134759450722
+        ]
+      }
+    },
+    "mx7-g20-learned": {
+      "mmlu": {
+        "accuracy": 0.6875,
+        "bf16_accuracy": 0.7697368421052632,
+        "raw_retention": 0.8931623931623932,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.8417721518987342,
+        "paired_items": 912,
+        "paired_difference_ci95": [
+          -0.10858004385964913,
+          -0.05482456140350877
+        ],
+        "normal_accuracy_ci95": [
+          0.6591239820556556,
+          0.7158760179443444
+        ]
+      },
+      "arc_challenge": {
+        "accuracy": 0.4375,
+        "bf16_accuracy": 0.5,
+        "raw_retention": 0.875,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.75,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          -0.375,
+          0.1875
+        ],
+        "normal_accuracy_ci95": [
+          0.18644970623398982,
+          0.6885502937660102
+        ]
+      },
+      "hellaswag": {
+        "accuracy": 0.625,
+        "bf16_accuracy": 0.6875,
+        "raw_retention": 0.9090909090909091,
+        "chance_level": 0.25,
+        "chance_adjusted_retention": 0.8571428571428571,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          -0.2515624999999999,
+          0.125
+        ],
+        "normal_accuracy_ci95": [
+          0.38,
+          0.87
+        ]
+      },
+      "gsm8k": {
+        "accuracy": 0.5,
+        "bf16_accuracy": 0.375,
+        "raw_retention": 1.3333333333333333,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          0.0,
+          0.3125
+        ],
+        "normal_accuracy_ci95": [
+          0.2469650880477821,
+          0.753034911952218
+        ]
+      },
+      "humaneval": {
+        "accuracy": 0.625,
+        "bf16_accuracy": 0.6875,
+        "raw_retention": 0.9090909090909091,
+        "paired_items": 16,
+        "paired_difference_ci95": [
+          -0.25,
+          0.125
+        ],
+        "accuracy_ci95": [
+          0.386410405455033,
+          0.81518767441136
+        ]
+      }
+    }
+  },
+  "mmlu_points": [
+    {
+      "name": "bf16",
+      "family": "historical",
+      "archive_bpw": 16.0396185959279,
+      "accuracy": 0.7697368421052632,
+      "ci95": [
+        0.743626990004355,
+        0.7958466942061714
+      ]
+    },
+    {
+      "name": "mxfp4",
+      "family": "historical",
+      "archive_bpw": 4.297204709116248,
+      "accuracy": 0.7412280701754386,
+      "ci95": [
+        0.7145697054320215,
+        0.7678864349188557
+      ]
+    },
+    {
+      "name": "mxt2-h2-cb-frequency",
+      "family": "historical",
+      "archive_bpw": 2.049029127600357,
+      "accuracy": 0.3190789473684211,
+      "ci95": [
+        0.28893499407118817,
+        0.349222900665654
+      ]
+    },
+    {
+      "name": "mxq-2.6-rsqrt8",
+      "family": "historical",
+      "archive_bpw": 2.650922556494408,
+      "accuracy": 0.5614035087719298,
+      "ci95": [
+        0.5302301138996853,
+        0.5925769036441743
+      ]
+    },
+    {
+      "name": "q5-6x14-g24-s6",
+      "family": "mxq-scalar",
+      "archive_bpw": 2.636316597155527,
+      "accuracy": 0.6074561403508771,
+      "ci95": [
+        0.5771441109923374,
+        0.6377681697094169
+      ]
+    },
+    {
+      "name": "q5-6x14-g36-s8",
+      "family": "mxq-scalar",
+      "archive_bpw": 2.627198231881515,
+      "accuracy": 0.5285087719298246,
+      "ci95": [
+        0.49710901636332716,
+        0.559908527496322
+      ]
+    },
+    {
+      "name": "q5-3x7-g45-s8",
+      "family": "mxq-scalar",
+      "archive_bpw": 2.5667794371990196,
+      "accuracy": 0.5526315789473685,
+      "ci95": [
+        0.5214779453416881,
+        0.5837852125530488
+      ]
+    },
+    {
+      "name": "mx6-dense-g30-learned",
+      "family": "mx6",
+      "archive_bpw": 2.9340430466986085,
+      "accuracy": 0.5997807017543859,
+      "ci95": [
+        0.5693116273219678,
+        0.630249776186804
+      ]
+    },
+    {
+      "name": "mx7-g20-learned",
+      "family": "mx7",
+      "archive_bpw": 3.348466565734188,
+      "accuracy": 0.6875,
+      "ci95": [
+        0.6591239820556556,
+        0.7158760179443444
+      ]
+    },
+    {
+      "name": "mx7-g80-learned",
+      "family": "mx7",
+      "archive_bpw": 3.063407727567241,
+      "accuracy": 0.6743421052631579,
+      "ci95": [
+        0.6455246201999569,
+        0.7031595903263588
+      ]
+    },
+    {
+      "name": "int3-g40",
+      "family": "int3",
+      "archive_bpw": 3.2538114013312827,
+      "accuracy": 0.6831140350877193,
+      "ci95": [
+        0.6545972998076572,
+        0.7116307703677813
+      ]
+    }
+  ],
+  "local_frontier": {
+    "frontier": [
+      "i2-external-channel",
+      "i2-g128",
+      "i2-g64-s4",
+      "i2-g64-s8-r4",
+      "i2-r5",
+      "i2-ratio-tensor",
+      "i2-ratio-group",
+      "i2-g20-s4-r4",
+      "i2-zero-2",
+      "i2-zero-3m",
+      "i2-learned-tensor-asymmetric",
+      "i2-learned-group-asymmetric",
+      "q5-g160",
+      "q5-3x7-g60-s8",
+      "q5-3x7-g45-s8",
+      "q5-3x7-g39-s8",
+      "q5-6x14-g36-s8",
+      "q5-g40-ratio-tensor",
+      "q5-6x14-g24-s6",
+      "mx6-dense-g60-learned",
+      "mx6-dense-g40-learned",
+      "mx6-dense-g30-learned",
+      "mx7-g80-a2b4",
+      "mx7-g80-learned",
+      "mx7-g40-a3b6",
+      "mx7-g40-learned",
+      "int3-learned",
+      "mx7-g20-learned",
+      "mx7-direct-g16",
+      "int3-g16"
+    ],
+    "dominated": [
+      "i2-e5m3",
+      "i2-e8m0",
+      "i2-external-tensor",
+      "i2-g10",
+      "i2-g16",
+      "i2-g16-s4",
+      "i2-g16-s6",
+      "i2-g16-s8-r2",
+      "i2-g16-s8-r2.82843",
+      "i2-g16-s8-r4",
+      "i2-g20",
+      "i2-g20-s4",
+      "i2-g20-s4-r2",
+      "i2-g20-s4-r2.82843",
+      "i2-g32",
+      "i2-g32-s4",
+      "i2-g32-s6",
+      "i2-g32-s8-r2",
+      "i2-g32-s8-r2.82843",
+      "i2-g32-s8-r4",
+      "i2-g40",
+      "i2-g40-s4",
+      "i2-g40-s6",
+      "i2-g40-s8-r2",
+      "i2-g40-s8-r2.82843",
+      "i2-g40-s8-r4",
+      "i2-g64",
+      "i2-g64-s8-r2",
+      "i2-g64-s8-r2.82843",
+      "i2-g8",
+      "i2-learned",
+      "i2-learned-family-asymmetric",
+      "i2-learned-family-symmetric",
+      "i2-learned-family-zero",
+      "i2-learned-group-symmetric",
+      "i2-learned-group-zero",
+      "i2-learned-model-asymmetric",
+      "i2-learned-model-symmetric",
+      "i2-learned-model-unweighted",
+      "i2-learned-model-zero",
+      "i2-learned-tensor-symmetric",
+      "i2-learned-tensor-zero",
+      "i2-log8",
+      "i2-r1.25",
+      "i2-r1.41421",
+      "i2-r1.5",
+      "i2-r2",
+      "i2-r2.5",
+      "i2-r2.82843",
+      "i2-r3",
+      "i2-r3.25",
+      "i2-r3.5",
+      "i2-r4",
+      "i2-r6",
+      "i2-r8",
+      "i2-zero-0",
+      "i2-zero-0m",
+      "i2-zero-1",
+      "i2-zero-1m",
+      "i2-zero-2m",
+      "i2-zero-3",
+      "i2-zero-4",
+      "i2-zero-4m",
+      "i2-zero-group",
+      "i2-zero-tensor",
+      "int3-g128",
+      "int3-g32",
+      "int3-g40",
+      "int3-g64",
+      "int3-g80",
+      "int3-symmetric",
+      "mx6-dense-g120",
+      "mx6-dense-g120-learned",
+      "mx6-dense-g30",
+      "mx6-dense-g40",
+      "mx6-dense-g60",
+      "mx6-g120-a2b3",
+      "mx6-g120-a2b4",
+      "mx6-g120-a3b6",
+      "mx6-g120-learned",
+      "mx6-g15-a2b3",
+      "mx6-g15-a2b4",
+      "mx6-g15-a3b6",
+      "mx6-g15-learned",
+      "mx6-g30-a2b3",
+      "mx6-g30-a2b4",
+      "mx6-g30-a3b6",
+      "mx6-g30-learned",
+      "mx6-g60-a2b3",
+      "mx6-g60-a2b4",
+      "mx6-g60-a3b6",
+      "mx6-g60-learned",
+      "mx6-zero",
+      "mx7-direct-g32",
+      "mx7-direct-g40",
+      "mx7-g20-a2b3",
+      "mx7-g20-a2b4",
+      "mx7-g20-a3b6",
+      "mx7-g40-a2b3",
+      "mx7-g40-a2b4",
+      "mx7-g80-a2b3",
+      "mx7-g80-a3b6",
+      "q5-5x12-g20-s4",
+      "q5-6x14-g60-s8",
+      "q5-e5m3",
+      "q5-e8m0",
+      "q5-g10",
+      "q5-g20",
+      "q5-g40",
+      "q5-g40-asym",
+      "q5-g40-learned-symmetric",
+      "q5-g40-learned-tensor-symmetric",
+      "q5-g40-learned-tensor-zero",
+      "q5-g40-learned-zero",
+      "q5-g40-r1.25",
+      "q5-g40-r1.41421",
+      "q5-g40-r1.5",
+      "q5-g40-r2",
+      "q5-g40-r2.5",
+      "q5-g40-r2.82843",
+      "q5-g40-r3",
+      "q5-g40-r3.25",
+      "q5-g40-r3.5",
+      "q5-g40-r4",
+      "q5-g40-r5",
+      "q5-g40-r6",
+      "q5-g40-r8",
+      "q5-g40-ratio-group",
+      "q5-g80",
+      "q5-g80-asym",
+      "q5-g80-learned-symmetric",
+      "q5-g80-learned-tensor-symmetric",
+      "q5-g80-learned-tensor-zero",
+      "q5-g80-learned-zero",
+      "q5-g80-r1.25",
+      "q5-g80-r1.41421",
+      "q5-g80-r1.5",
+      "q5-g80-r2",
+      "q5-g80-r2.5",
+      "q5-g80-r2.82843",
+      "q5-g80-r3",
+      "q5-g80-r3.25",
+      "q5-g80-r3.5",
+      "q5-g80-r4",
+      "q5-g80-r5",
+      "q5-g80-r6",
+      "q5-g80-r8",
+      "q5-g80-ratio-group",
+      "q5-g80-ratio-tensor",
+      "q5-learned",
+      "q5-log8"
+    ]
+  },
+  "paired_long_context_ppl": {
+    "q5-3x7-g45-s8 vs mxq-2.6-rsqrt8": {
+      "512": {
+        "ppl_ratio": 0.9600602683168878,
+        "paired_window_bootstrap_ci95": [
+          0.8953496058992045,
+          1.036452959596865
+        ],
+        "ppl_difference": -0.6500533654471763,
+        "paired_difference_ci95": [
+          -2.4560743317468052,
+          0.23189878707384626
+        ]
+      },
+      "1024": {
+        "ppl_ratio": 0.9028867339688434,
+        "paired_window_bootstrap_ci95": [
+          0.8352983412149589,
+          0.983617955756452
+        ],
+        "ppl_difference": -1.484357676095284,
+        "paired_difference_ci95": [
+          -3.3875099835700517,
+          -0.09789315516919306
+        ]
+      },
+      "2048": {
+        "ppl_ratio": 0.8927299343148394,
+        "paired_window_bootstrap_ci95": [
+          0.8405847680533657,
+          0.9798344434293328
+        ],
+        "ppl_difference": -1.473455075962912,
+        "paired_difference_ci95": [
+          -3.714882480486299,
+          -0.12740364114328173
+        ]
+      },
+      "4096": {
+        "ppl_ratio": 0.8997578293312057,
+        "paired_window_bootstrap_ci95": [
+          0.8442414821302242,
+          0.9954423105071122
+        ],
+        "ppl_difference": -1.3296248048914432,
+        "paired_difference_ci95": [
+          -3.7276649245641202,
+          -0.02819178607848727
+        ]
+      }
+    },
+    "q5-6x14-g24-s6 vs mxq-2.6-rsqrt8": {
+      "512": {
+        "ppl_ratio": 0.8253052099563352,
+        "paired_window_bootstrap_ci95": [
+          0.7513524402397481,
+          0.9020831242236059
+        ],
+        "ppl_difference": -2.843307438692422,
+        "paired_difference_ci95": [
+          -6.020915683770095,
+          -1.0301708554953795
+        ]
+      },
+      "1024": {
+        "ppl_ratio": 0.758936937999855,
+        "paired_window_bootstrap_ci95": [
+          0.6920971091279313,
+          0.8204932081271147
+        ],
+        "ppl_difference": -3.6846027440591804,
+        "paired_difference_ci95": [
+          -7.399360962195651,
+          -1.4160117173301474
+        ]
+      },
+      "2048": {
+        "ppl_ratio": 0.7537551506786376,
+        "paired_window_bootstrap_ci95": [
+          0.7104981094751647,
+          0.7908935640823157
+        ],
+        "ppl_difference": -3.382404222881691,
+        "paired_difference_ci95": [
+          -6.598715370128595,
+          -1.2451845801382735
+        ]
+      },
+      "4096": {
+        "ppl_ratio": 0.7651976368095801,
+        "paired_window_bootstrap_ci95": [
+          0.718097117985306,
+          0.8153875133515676
+        ],
+        "ppl_difference": -3.1144481834559947,
+        "paired_difference_ci95": [
+          -6.251679671896046,
+          -1.1488836173736248
+        ]
+      }
+    },
+    "q5-6x14-g24-s6 vs q5-3x7-g45-s8": {
+      "512": {
+        "ppl_ratio": 0.8596389593365883,
+        "paired_window_bootstrap_ci95": [
+          0.8085884934055262,
+          0.9278904768149966
+        ],
+        "ppl_difference": -2.193254073245246,
+        "paired_difference_ci95": [
+          -3.56484135202329,
+          -1.142447067797539
+        ]
+      },
+      "1024": {
+        "ppl_ratio": 0.8405671602502958,
+        "paired_window_bootstrap_ci95": [
+          0.7812265560165103,
+          0.9311521637287455
+        ],
+        "ppl_difference": -2.2002450679638965,
+        "paired_difference_ci95": [
+          -4.011850978625599,
+          -1.0938320512498212
+        ]
+      },
+      "2048": {
+        "ppl_ratio": 0.8443260629062882,
+        "paired_window_bootstrap_ci95": [
+          0.8028236540866514,
+          0.8870110205671509
+        ],
+        "ppl_difference": -1.9089491469187791,
+        "paired_difference_ci95": [
+          -2.947338079685064,
+          -1.08823694210625
+        ]
+      },
+      "4096": {
+        "ppl_ratio": 0.8504484338617593,
+        "paired_window_bootstrap_ci95": [
+          0.800216718907423,
+          0.9036907566140305
+        ],
+        "ppl_difference": -1.7848233785645515,
+        "paired_difference_ci95": [
+          -2.750163711523948,
+          -1.1090775194624918
+        ]
+      }
+    },
+    "mx7-g80-learned vs int3-g40": {
+      "512": {
+        "ppl_ratio": 1.0902025672334539,
+        "paired_window_bootstrap_ci95": [
+          1.0325152144062448,
+          1.1463487402169528
+        ],
+        "ppl_difference": 0.9155058227581812,
+        "paired_difference_ci95": [
+          0.3250170888871704,
+          1.8853855780999584
+        ]
+      },
+      "1024": {
+        "ppl_ratio": 1.0681806157969485,
+        "paired_window_bootstrap_ci95": [
+          1.0070932068312346,
+          1.1507162615979014
+        ],
+        "ppl_difference": 0.6146810565994336,
+        "paired_difference_ci95": [
+          0.08771283344142056,
+          1.5558171177433486
+        ]
+      },
+      "2048": {
+        "ppl_ratio": 1.0665854272344086,
+        "paired_window_bootstrap_ci95": [
+          1.011535163409135,
+          1.1234696811219083
+        ],
+        "ppl_difference": 0.543447864233574,
+        "paired_difference_ci95": [
+          0.13316815131696558,
+          1.1220379598316264
+        ]
+      },
+      "4096": {
+        "ppl_ratio": 1.0764657817018386,
+        "paired_window_bootstrap_ci95": [
+          1.0260597025284155,
+          1.1213212640721295
+        ],
+        "ppl_difference": 0.5983966680787409,
+        "paired_difference_ci95": [
+          0.25019865632632365,
+          1.0691755579620814
+        ]
+      }
+    },
+    "mx7-g20-learned vs int3-g40": {
+      "512": {
+        "ppl_ratio": 0.9857922186027868,
+        "paired_window_bootstrap_ci95": [
+          0.9319049017320056,
+          1.0427955647101723
+        ],
+        "ppl_difference": -0.14420106873410532,
+        "paired_difference_ci95": [
+          -0.7866117299576363,
+          0.661065046599445
+        ]
+      },
+      "1024": {
+        "ppl_ratio": 1.0193382075114488,
+        "paired_window_bootstrap_ci95": [
+          0.9649064837093453,
+          1.0682515050944255
+        ],
+        "ppl_difference": 0.17434324531883227,
+        "paired_difference_ci95": [
+          -0.14752992398760334,
+          0.9369827127293036
+        ]
+      },
+      "2048": {
+        "ppl_ratio": 1.0590948424574143,
+        "paired_window_bootstrap_ci95": [
+          0.9801779223502433,
+          1.1242964298857914
+        ],
+        "ppl_difference": 0.48231223038703597,
+        "paired_difference_ci95": [
+          -0.06372030353936653,
+          1.4429817846565633
+        ]
+      },
+      "4096": {
+        "ppl_ratio": 1.0858199402759119,
+        "paired_window_bootstrap_ci95": [
+          0.9882201837956319,
+          1.1984497634503508
+        ],
+        "ppl_difference": 0.6715993111280438,
+        "paired_difference_ci95": [
+          -0.03764525967280674,
+          2.117757780413969
+        ]
+      }
+    },
+    "mx7-g20-learned vs mx7-g80-learned": {
+      "512": {
+        "ppl_ratio": 0.9042284876510396,
+        "paired_window_bootstrap_ci95": [
+          0.8478084634796647,
+          0.9657237807392616
+        ],
+        "ppl_difference": -1.0597068914922865,
+        "paired_difference_ci95": [
+          -2.666392016354214,
+          -0.427592526721325
+        ]
+      },
+      "1024": {
+        "ppl_ratio": 0.9542751407737733,
+        "paired_window_bootstrap_ci95": [
+          0.8996822648407622,
+          1.0186067756898185
+        ],
+        "ppl_difference": -0.44033781128060134,
+        "paired_difference_ci95": [
+          -0.8512689899444226,
+          0.334064366858712
+        ]
+      },
+      "2048": {
+        "ppl_ratio": 0.9929770418892587,
+        "paired_window_bootstrap_ci95": [
+          0.9227876912419696,
+          1.0620048990368194
+        ],
+        "ppl_difference": -0.061135633846538084,
+        "paired_difference_ci95": [
+          -0.349314199965419,
+          0.9626181636833291
+        ]
+      },
+      "4096": {
+        "ppl_ratio": 1.0086896943061996,
+        "paired_window_bootstrap_ci95": [
+          0.92676308255002,
+          1.0949810446118038
+        ],
+        "ppl_difference": 0.0732026430493029,
+        "paired_difference_ci95": [
+          -0.28938621795449215,
+          1.2321346654743905
+        ]
+      }
+    },
+    "mx7-g20-learned vs mxfp4": {
+      "512": {
+        "ppl_ratio": 1.1406548821711142,
+        "paired_window_bootstrap_ci95": [
+          1.0894887598574026,
+          1.2081515156637659
+        ],
+        "ppl_difference": 1.2337527850619594,
+        "paired_difference_ci95": [
+          0.3157571883639978,
+          2.838384338964289
+        ]
+      },
+      "1024": {
+        "ppl_ratio": 1.1497521957384087,
+        "paired_window_bootstrap_ci95": [
+          1.0742869186672248,
+          1.2516802332459447
+        ],
+        "ppl_difference": 1.1969504271795506,
+        "paired_difference_ci95": [
+          0.26725179811547406,
+          2.8037563341938565
+        ]
+      },
+      "2048": {
+        "ppl_ratio": 1.1379111783458118,
+        "paired_window_bootstrap_ci95": [
+          1.0666396806032636,
+          1.2313020852107672
+        ],
+        "ppl_difference": 1.0476221066077152,
+        "paired_difference_ci95": [
+          0.2233384333383701,
+          2.4956923723068574
+        ]
+      },
+      "4096": {
+        "ppl_ratio": 1.116735812523378,
+        "paired_window_bootstrap_ci95": [
+          1.03515391393725,
+          1.2116901204282247
+        ],
+        "ppl_difference": 0.8882465180366044,
+        "paired_difference_ci95": [
+          0.22461028794770455,
+          2.2316580999734104
+        ]
+      }
+    },
+    "int3-g40 vs mxfp4": {
+      "512": {
+        "ppl_ratio": 1.1570946297261526,
+        "paired_window_bootstrap_ci95": [
+          1.0793707915951198,
+          1.277841132390096
+        ],
+        "ppl_difference": 1.3779538537960647,
+        "paired_difference_ci95": [
+          0.49310288626149834,
+          3.4627175235856704
+        ]
+      },
+      "1024": {
+        "ppl_ratio": 1.1279398606526727,
+        "paired_window_bootstrap_ci95": [
+          1.0480093669261759,
+          1.2348767152288518
+        ],
+        "ppl_difference": 1.0226071818607183,
+        "paired_difference_ci95": [
+          0.4126430828224019,
+          2.341530504010077
+        ]
+      },
+      "2048": {
+        "ppl_ratio": 1.0744185815365885,
+        "paired_window_bootstrap_ci95": [
+          1.0220366112555725,
+          1.129485260741241
+        ],
+        "ppl_difference": 0.5653098762206792,
+        "paired_difference_ci95": [
+          0.2771555019258205,
+          1.052710587650294
+        ]
+      },
+      "4096": {
+        "ppl_ratio": 1.028472374747152,
+        "paired_window_bootstrap_ci95": [
+          0.9869834331022553,
+          1.0889950381318003
+        ],
+        "ppl_difference": 0.21664720690856054,
+        "paired_difference_ci95": [
+          -0.20194490625801365,
+          0.29199633425864047
+        ]
+      }
+    }
+  }
+}

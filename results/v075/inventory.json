@@ -1,0 +1,1909 @@
+{
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "mxt": {
+    "v071-q5-6x14-g24-s6": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1364314820,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 4205576192,
+              "bytes": 1363956932
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 39096265,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 39069641
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 108941740,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 333185024,
+              "bytes": 108283308
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1512352825,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23257124,
+        "dictionaries": 10,
+        "effective_bytes": 1535609959,
+        "effective_bpw": 2.636316597155527
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1403411085,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23257124,
+        "dictionaries": 10,
+        "effective_bytes": 1426668219,
+        "effective_bpw": 2.6380999028953465
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1364314820,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 10,
+        "effective_bytes": 1364314830,
+        "effective_bpw": 2.595141241561422
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1605515596,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23257124,
+        "dictionaries": 10,
+        "effective_bytes": 1628772730,
+        "effective_bpw": 3.0118181113359395,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v072-d6-f11": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1065228549,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxt-vector": {
+              "parameters": 4205576192,
+              "bytes": 1064870661
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 30459577,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxt-vector": {
+              "parameters": 120586240,
+              "bytes": 30432953
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 85866533,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxt-vector": {
+              "parameters": 333185024,
+              "bytes": 85208101
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1181554659,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23258160,
+        "dictionaries": 24576,
+        "effective_bytes": 1204837395,
+        "effective_bpw": 2.0684502615368423
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1095688126,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23258160,
+        "dictionaries": 24576,
+        "effective_bytes": 1118970862,
+        "effective_bpw": 2.0691264325310676
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1065228549,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 24576,
+        "effective_bytes": 1065253125,
+        "effective_bpw": 2.0262788739089532
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1306429325,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23258160,
+        "dictionaries": 24576,
+        "effective_bytes": 1329712061,
+        "effective_bpw": 2.458815029510986,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v073-mx7-g48-s8": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1597359979,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mx7": {
+              "parameters": 4205576192,
+              "bytes": 1597002091
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 45667427,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mx7": {
+              "parameters": 120586240,
+              "bytes": 45640803
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 128447359,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mx7": {
+              "parameters": 333185024,
+              "bytes": 127788927
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1771474765,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23254909,
+        "dictionaries": 140,
+        "effective_bytes": 1794729814,
+        "effective_bpw": 3.081170428940968
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1643027406,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23254909,
+        "dictionaries": 98,
+        "effective_bytes": 1666282413,
+        "effective_bpw": 3.0811785202678044
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1597359979,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 84,
+        "effective_bytes": 1597360063,
+        "effective_bpw": 3.038429903392937
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1838560755,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23254909,
+        "dictionaries": 84,
+        "effective_bytes": 1861815748,
+        "effective_bpw": 3.44274574746648,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v073-mx7-g24-s4": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1584041261,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mx7": {
+              "parameters": 4205576192,
+              "bytes": 1583683373
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 45390253,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mx7": {
+              "parameters": 120586240,
+              "bytes": 45363629
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 126386422,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mx7": {
+              "parameters": 333185024,
+              "bytes": 125727990
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1755817936,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23254875,
+        "dictionaries": 140,
+        "effective_bytes": 1779072951,
+        "effective_bpw": 3.0542909159862783
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1629431514,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23254875,
+        "dictionaries": 98,
+        "effective_bytes": 1652686487,
+        "effective_bpw": 3.0560378389358034
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1584041261,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 84,
+        "effective_bytes": 1584041345,
+        "effective_bpw": 3.0130956083999503
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1825242037,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23254875,
+        "dictionaries": 84,
+        "effective_bytes": 1848496996,
+        "effective_bpw": 3.4181175978448985,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v073-mxq-g12-s4": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1407485636,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 4205576192,
+              "bytes": 1407127748
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 40345161,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 40318537
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 112431596,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 333185024,
+              "bytes": 111773164
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1560262393,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23257129,
+        "dictionaries": 10,
+        "effective_bytes": 1583519532,
+        "effective_bpw": 2.718567172389348
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1447830797,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23257129,
+        "dictionaries": 10,
+        "effective_bytes": 1471087936,
+        "effective_bpw": 2.720237886726287
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1407485636,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 10,
+        "effective_bytes": 1407485646,
+        "effective_bpw": 2.6772589189258613
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1648686412,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23257129,
+        "dictionaries": 10,
+        "effective_bytes": 1671943551,
+        "effective_bpw": 3.0916467198177635,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v073-mxq-g18-s4": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1351617220,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 4205576192,
+              "bytes": 1351259332
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 38726601,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 38699977
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 107401132,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 333185024,
+              "bytes": 106742700
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1497744953,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23257121,
+        "dictionaries": 10,
+        "effective_bytes": 1521002084,
+        "effective_bpw": 2.611237974106773
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1390343821,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23257121,
+        "dictionaries": 10,
+        "effective_bytes": 1413600952,
+        "effective_bpw": 2.6139367825954
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1351617220,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 10,
+        "effective_bytes": 1351617230,
+        "effective_bpw": 2.5709884106280736
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1592817996,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23257121,
+        "dictionaries": 10,
+        "effective_bytes": 1616075127,
+        "effective_bpw": 2.9883385490977177,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v073-mxq-g30-s6": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1343715012,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 4205576192,
+              "bytes": 1343357124
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 38469193,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 38442569
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 108048748,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 333185024,
+              "bytes": 107390316
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1490232953,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23257122,
+        "dictionaries": 10,
+        "effective_bytes": 1513490085,
+        "effective_bpw": 2.598341465116683
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1382184205,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23257122,
+        "dictionaries": 10,
+        "effective_bytes": 1405441337,
+        "effective_bpw": 2.5988485656908056
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1343715012,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 10,
+        "effective_bytes": 1343715022,
+        "effective_bpw": 2.5559571689899565
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1584915788,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23257122,
+        "dictionaries": 10,
+        "effective_bytes": 1608172920,
+        "effective_bpw": 2.973726313932087,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v073-mx7-g80-repack": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1541797836,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mx7": {
+              "parameters": 4205576192,
+              "bytes": 1541439948
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 44077786,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mx7": {
+              "parameters": 120586240,
+              "bytes": 44051162
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 123951966,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mx7": {
+              "parameters": 333185024,
+              "bytes": 123293534
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1709827588,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23255007,
+        "dictionaries": 140,
+        "effective_bytes": 1733082735,
+        "effective_bpw": 2.9753354696263687
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1585875622,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23255007,
+        "dictionaries": 98,
+        "effective_bytes": 1609130727,
+        "effective_bpw": 2.975497426879051
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1541797836,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 84,
+        "effective_bytes": 1541797920,
+        "effective_bpw": 2.9327419744793204
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1782998612,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23255007,
+        "dictionaries": 84,
+        "effective_bytes": 1806253703,
+        "effective_bpw": 3.3400041123987916,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v074-da26": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1375327131,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 3721199616,
+              "bytes": 1189819285
+            },
+            "mx7": {
+              "parameters": 464289792,
+              "bytes": 174302526
+            },
+            "int3": {
+              "parameters": 10797056,
+              "bytes": 5173871
+            },
+            "mxfp4": {
+              "parameters": 9289728,
+              "bytes": 5673561
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 38005294,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 37978670
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 106641780,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 333185024,
+              "bytes": 105983348
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1519974205,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23272483,
+        "dictionaries": 74,
+        "effective_bytes": 1543246762,
+        "effective_bpw": 2.649427368142723
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1413332425,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23272483,
+        "dictionaries": 74,
+        "effective_bytes": 1436604982,
+        "effective_bpw": 2.656474303583804
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1375327131,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 74,
+        "effective_bytes": 1375327205,
+        "effective_bpw": 2.616088509671115
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1616527907,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23272483,
+        "dictionaries": 74,
+        "effective_bytes": 1639800464,
+        "effective_bpw": 3.032209862975958,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v074-da28": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1491096722,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 2334425088,
+              "bytes": 745430145
+            },
+            "mx7": {
+              "parameters": 1468366848,
+              "bytes": 545998023
+            },
+            "int3": {
+              "parameters": 123486208,
+              "bytes": 50162331
+            },
+            "mxfp4": {
+              "parameters": 279298048,
+              "bytes": 149148335
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 38052712,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 38026088
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 107323708,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 333185024,
+              "bytes": 106665276
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1636473142,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23270112,
+        "dictionaries": 102,
+        "effective_bytes": 1659743356,
+        "effective_bpw": 2.849427311145365
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1529149434,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23270112,
+        "dictionaries": 102,
+        "effective_bytes": 1552419648,
+        "effective_bpw": 2.8706310746252264
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1491096722,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 102,
+        "effective_bytes": 1491096824,
+        "effective_bpw": 2.8363005209901977
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1732297498,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23270112,
+        "dictionaries": 102,
+        "effective_bytes": 1755567712,
+        "effective_bpw": 3.24627895180821,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v074-da30": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1606540638,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 1136427008,
+              "bytes": 361222887
+            },
+            "mx7": {
+              "parameters": 2231205888,
+              "bytes": 832976537
+            },
+            "mxfp4": {
+              "parameters": 572899328,
+              "bytes": 305161077
+            },
+            "int3": {
+              "parameters": 265043968,
+              "bytes": 106822249
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 38070350,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 38043726
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 108357010,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 313262080,
+              "bytes": 100327091
+            },
+            "mx7": {
+              "parameters": 19922944,
+              "bytes": 7371487
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1752967998,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23267683,
+        "dictionaries": 130,
+        "effective_bytes": 1776235811,
+        "effective_bpw": 3.0494201483628873
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1644610988,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23267683,
+        "dictionaries": 116,
+        "effective_bytes": 1667878787,
+        "effective_bpw": 3.08413042880428
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1606540638,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 116,
+        "effective_bytes": 1606540754,
+        "effective_bpw": 3.0558930206414185
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1847741414,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23267683,
+        "dictionaries": 116,
+        "effective_bytes": 1871009213,
+        "effective_bpw": 3.459745690971755,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v074-da32": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1722675668,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 937164800,
+              "bytes": 297173942
+            },
+            "int3": {
+              "parameters": 398737408,
+              "bytes": 160431070
+            },
+            "mx7": {
+              "parameters": 1670250496,
+              "bytes": 626634002
+            },
+            "mxfp4": {
+              "parameters": 1199423488,
+              "bytes": 638078766
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 38070350,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 38043726
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 108706214,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 308019200,
+              "bytes": 98647475
+            },
+            "mx7": {
+              "parameters": 25165824,
+              "bytes": 9400307
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1869452232,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23265403,
+        "dictionaries": 158,
+        "effective_bytes": 1892717793,
+        "effective_bpw": 3.2493950056607304
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1760746018,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23265403,
+        "dictionaries": 130,
+        "effective_bytes": 1784011551,
+        "effective_bpw": 3.2988754054927725
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1722675668,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 130,
+        "effective_bytes": 1722675798,
+        "effective_bpw": 3.2768001277458323
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1963876444,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23265403,
+        "dictionaries": 130,
+        "effective_bytes": 1987141977,
+        "effective_bpw": 3.674490667660248,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v074-layer28": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1491112890,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 1608450048,
+              "bytes": 512387573
+            },
+            "mx7": {
+              "parameters": 2597126144,
+              "bytes": 978367429
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 38005294,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 37978670
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 107340701,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 333185024,
+              "bytes": 106682269
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1636458885,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23276973,
+        "dictionaries": 122,
+        "effective_bytes": 1659735980,
+        "effective_bpw": 2.8494146481178126
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1529118184,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23276973,
+        "dictionaries": 122,
+        "effective_bytes": 1552395279,
+        "effective_bpw": 2.870586013092575
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1491112890,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 122,
+        "effective_bytes": 1491113012,
+        "effective_bpw": 2.8363313131105317
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1732313666,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23276973,
+        "dictionaries": 122,
+        "effective_bytes": 1755590761,
+        "effective_bpw": 3.246321572484729,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "v076-q5-g24-100k": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1364314820,
+          "quantized_parameters": 4205576192,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 4205576192,
+              "bytes": 1363956932
+            },
+            "raw": {
+              "parameters": 175104,
+              "bytes": 357888
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 39096265,
+          "quantized_parameters": 120586240,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 120586240,
+              "bytes": 39069641
+            },
+            "raw": {
+              "parameters": 13312,
+              "bytes": 26624
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 108941740,
+          "quantized_parameters": 333185024,
+          "types": {
+            "mxq-scalar": {
+              "parameters": 333185024,
+              "bytes": 108283308
+            },
+            "raw": {
+              "parameters": 329216,
+              "bytes": 658432
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 1512352825,
+        "quantized_parameters": 4659347456,
+        "archive_overhead": 23257256,
+        "dictionaries": 10,
+        "effective_bytes": 1535610091,
+        "effective_bpw": 2.6363168237715295
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1403411085,
+        "quantized_parameters": 4326162432,
+        "archive_overhead": 23257256,
+        "dictionaries": 10,
+        "effective_bytes": 1426668351,
+        "effective_bpw": 2.63810014698096
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1364314820,
+        "quantized_parameters": 4205576192,
+        "dictionaries": 10,
+        "effective_bytes": 1364314830,
+        "effective_bpw": 2.595141241561422
+      },
+      "text-only_basis": "stored ranges and attributable dictionaries, original tokenizer and manifest charge",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1605515596,
+        "quantized_parameters": 4205576192,
+        "archive_overhead": 23257256,
+        "dictionaries": 10,
+        "effective_bytes": 1628772862,
+        "effective_bpw": 3.0118183554215525,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    }
+  },
+  "gguf": {
+    "Q2_K": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1963485184,
+          "quantized_parameters": 4204789760,
+          "types": {
+            "F32": {
+              "parameters": 961536,
+              "bytes": 3846144
+            },
+            "Q6_K": {
+              "parameters": 635699200,
+              "bytes": 521472000
+            },
+            "Q4_K": {
+              "parameters": 775946240,
+              "bytes": 436469760
+            },
+            "Q3_K": {
+              "parameters": 838860800,
+              "bytes": 360448000
+            },
+            "Q2_K": {
+              "parameters": 1954283520,
+              "bytes": 641249280
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 43696128,
+          "quantized_parameters": 120586240,
+          "types": {
+            "Q2_K": {
+              "parameters": 83886080,
+              "bytes": 27525120
+            },
+            "F32": {
+              "parameters": 13312,
+              "bytes": 53248
+            },
+            "Q3_K": {
+              "parameters": 34078720,
+              "bytes": 14643200
+            },
+            "Q4_K": {
+              "parameters": 2621440,
+              "bytes": 1474560
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 667061448,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16/F32 safetensors attachment": {
+              "parameters": 333514240,
+              "bytes": 667061448
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 2674242760,
+        "quantized_parameters": 4325376000,
+        "archive_overhead": 10966048,
+        "effective_bytes": 2685208808,
+        "effective_bpw": 4.609933991290694
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 2007181312,
+        "quantized_parameters": 4325376000,
+        "archive_overhead": 10966048,
+        "effective_bytes": 2018147360,
+        "effective_bpw": 3.731823757997724
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1963485184,
+        "quantized_parameters": 4204789760,
+        "effective_bytes": 1963485184,
+        "effective_bpw": 3.7348574289067997
+      },
+      "text-only_basis": "serialized GGUF file",
+      "full_basis": "GGUF plus a common original-precision vision attachment",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 2204685960,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "dictionaries": 0,
+        "effective_bytes": 2215652008,
+        "effective_bpw": 4.097036205973464,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "Q3_K": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 2287140864,
+          "quantized_parameters": 4204789760,
+          "types": {
+            "F32": {
+              "parameters": 961536,
+              "bytes": 3846144
+            },
+            "Q6_K": {
+              "parameters": 635699200,
+              "bytes": 521472000
+            },
+            "Q5_K": {
+              "parameters": 110100480,
+              "bytes": 75694080
+            },
+            "Q3_K": {
+              "parameters": 1954283520,
+              "bytes": 839731200
+            },
+            "Q4_K": {
+              "parameters": 1504706560,
+              "bytes": 846397440
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 56741888,
+          "quantized_parameters": 120586240,
+          "types": {
+            "Q3_K": {
+              "parameters": 83886080,
+              "bytes": 36044800
+            },
+            "F32": {
+              "parameters": 13312,
+              "bytes": 53248
+            },
+            "Q4_K": {
+              "parameters": 36700160,
+              "bytes": 20643840
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 667061448,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16/F32 safetensors attachment": {
+              "parameters": 333514240,
+              "bytes": 667061448
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 3010944200,
+        "quantized_parameters": 4325376000,
+        "archive_overhead": 10966048,
+        "effective_bytes": 3021910248,
+        "effective_bpw": 5.187978949488419
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 2343882752,
+        "quantized_parameters": 4325376000,
+        "archive_overhead": 10966048,
+        "effective_bytes": 2354848800,
+        "effective_bpw": 4.35442964795813
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 2287140864,
+        "quantized_parameters": 4204789760,
+        "effective_bytes": 2287140864,
+        "effective_bpw": 4.35050140254418
+      },
+      "text-only_basis": "serialized GGUF file",
+      "full_basis": "GGUF plus a common original-precision vision attachment",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 2528341640,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "dictionaries": 0,
+        "effective_bytes": 2539307688,
+        "effective_bpw": 4.695518744946688,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "IQ2_S": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1709819904,
+          "quantized_parameters": 4204789760,
+          "types": {
+            "F32": {
+              "parameters": 961536,
+              "bytes": 3846144
+            },
+            "Q5_K": {
+              "parameters": 635699200,
+              "bytes": 437043200
+            },
+            "Q4_K": {
+              "parameters": 775946240,
+              "bytes": 436469760
+            },
+            "IQ3_S": {
+              "parameters": 178257920,
+              "bytes": 76595200
+            },
+            "IQ2_XS": {
+              "parameters": 2614886400,
+              "bytes": 755865600
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 241225728,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16": {
+              "parameters": 120586240,
+              "bytes": 241172480
+            },
+            "F32": {
+              "parameters": 13312,
+              "bytes": 53248
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 667061448,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16/F32 safetensors attachment": {
+              "parameters": 333514240,
+              "bytes": 667061448
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 2618107080,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "effective_bytes": 2629073128,
+        "effective_bpw": 4.513560935092892
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1951045632,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "effective_bytes": 1962011680,
+        "effective_bpw": 3.6280213952726563
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1709819904,
+        "quantized_parameters": 4204789760,
+        "effective_bytes": 1709819904,
+        "effective_bpw": 3.252346196744773
+      },
+      "text-only_basis": "serialized GGUF file",
+      "full_basis": "GGUF plus a common original-precision vision attachment",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1951020680,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "dictionaries": 0,
+        "effective_bytes": 1961986728,
+        "effective_bpw": 3.6279752556952127,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "IQ2_XS": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1688438784,
+          "quantized_parameters": 4204789760,
+          "types": {
+            "F32": {
+              "parameters": 961536,
+              "bytes": 3846144
+            },
+            "Q5_K": {
+              "parameters": 635699200,
+              "bytes": 437043200
+            },
+            "Q4_K": {
+              "parameters": 775946240,
+              "bytes": 436469760
+            },
+            "Q2_K": {
+              "parameters": 94371840,
+              "bytes": 30965760
+            },
+            "IQ2_XS": {
+              "parameters": 2698772480,
+              "bytes": 780113920
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 241225728,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16": {
+              "parameters": 120586240,
+              "bytes": 241172480
+            },
+            "F32": {
+              "parameters": 13312,
+              "bytes": 53248
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 667061448,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16/F32 safetensors attachment": {
+              "parameters": 333514240,
+              "bytes": 667061448
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 2596725960,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "effective_bytes": 2607692008,
+        "effective_bpw": 4.476854086982528
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1929664512,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "effective_bytes": 1940630560,
+        "effective_bpw": 3.588484851425531
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1688438784,
+        "quantized_parameters": 4204789760,
+        "effective_bytes": 1688438784,
+        "effective_bpw": 3.2116759459473276
+      },
+      "text-only_basis": "serialized GGUF file",
+      "full_basis": "GGUF plus a common original-precision vision attachment",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1929639560,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "dictionaries": 0,
+        "effective_bytes": 1940605608,
+        "effective_bpw": 3.588438711848087,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "IQ2_XXS": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1604102144,
+          "quantized_parameters": 4204789760,
+          "types": {
+            "F32": {
+              "parameters": 961536,
+              "bytes": 3846144
+            },
+            "Q5_K": {
+              "parameters": 635699200,
+              "bytes": 437043200
+            },
+            "Q4_K": {
+              "parameters": 775946240,
+              "bytes": 436469760
+            },
+            "Q2_K": {
+              "parameters": 94371840,
+              "bytes": 30965760
+            },
+            "IQ2_XXS": {
+              "parameters": 2698772480,
+              "bytes": 695777280
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 241225728,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16": {
+              "parameters": 120586240,
+              "bytes": 241172480
+            },
+            "F32": {
+              "parameters": 13312,
+              "bytes": 53248
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 667061448,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16/F32 safetensors attachment": {
+              "parameters": 333514240,
+              "bytes": 667061448
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 2512389320,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "effective_bytes": 2523355368,
+        "effective_bpw": 4.332065963880541
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 1845327872,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "effective_bytes": 1856293920,
+        "effective_bpw": 3.432535150695203
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1604102144,
+        "quantized_parameters": 4204789760,
+        "effective_bytes": 1604102144,
+        "effective_bpw": 3.051254401135183
+      },
+      "text-only_basis": "serialized GGUF file",
+      "full_basis": "GGUF plus a common original-precision vision attachment",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 1845302920,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "dictionaries": 0,
+        "effective_bytes": 1856268968,
+        "effective_bpw": 3.4324890111177595,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    },
+    "IQ3_XXS": {
+      "inventory": {
+        "active-text": {
+          "parameters": 4205751296,
+          "stored_bytes": 1938745344,
+          "quantized_parameters": 4204789760,
+          "types": {
+            "F32": {
+              "parameters": 961536,
+              "bytes": 3846144
+            },
+            "Q5_K": {
+              "parameters": 635699200,
+              "bytes": 437043200
+            },
+            "Q4_K": {
+              "parameters": 775946240,
+              "bytes": 436469760
+            },
+            "IQ3_XXS": {
+              "parameters": 2520514560,
+              "bytes": 964884480
+            },
+            "IQ2_S": {
+              "parameters": 188743680,
+              "bytes": 60456960
+            },
+            "IQ3_S": {
+              "parameters": 83886080,
+              "bytes": 36044800
+            }
+          }
+        },
+        "inactive-mtp": {
+          "parameters": 120599552,
+          "stored_bytes": 241225728,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16": {
+              "parameters": 120586240,
+              "bytes": 241172480
+            },
+            "F32": {
+              "parameters": 13312,
+              "bytes": 53248
+            }
+          }
+        },
+        "vision": {
+          "parameters": 333514240,
+          "stored_bytes": 667061448,
+          "quantized_parameters": 0,
+          "types": {
+            "BF16/F32 safetensors attachment": {
+              "parameters": 333514240,
+              "bytes": 667061448
+            }
+          }
+        }
+      },
+      "full": {
+        "parameters": 4659865088,
+        "stored_bytes": 2847032520,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "effective_bytes": 2857998568,
+        "effective_bpw": 4.906577360550401
+      },
+      "text-only": {
+        "parameters": 4326350848,
+        "stored_bytes": 2179971072,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "effective_bytes": 2190937120,
+        "effective_bpw": 4.051335080256533
+      },
+      "active": {
+        "parameters": 4205751296,
+        "stored_bytes": 1938745344,
+        "quantized_parameters": 4204789760,
+        "effective_bytes": 1938745344,
+        "effective_bpw": 3.6877983647656944
+      },
+      "text-only_basis": "serialized GGUF file",
+      "full_basis": "GGUF plus a common original-precision vision attachment",
+      "text-common-mtp": {
+        "parameters": 4326350848,
+        "stored_bytes": 2179946120,
+        "quantized_parameters": 4204789760,
+        "archive_overhead": 10966048,
+        "dictionaries": 0,
+        "effective_bytes": 2190912168,
+        "effective_bpw": 4.05128894067909,
+        "basis": "active text ranges plus original archive metadata and common original-precision MTP attachment"
+      }
+    }
+  },
+  "attachments": {
+    "vision": {
+      "bytes": 667061448,
+      "sha256": "f885088e54e7594061c33d2250c2410bd390a30275fc9aab4cef6fc1ab201ec1"
+    },
+    "mtp": {
+      "bytes": 241200776,
+      "sha256": "0cbc3c748ecd7880dc6f060039958ef5baab8e7f8914d09f756392d29d9cc791"
+    }
+  },
+  "bf16": {
+    "inventory": {
+      "active-text": {
+        "parameters": 4205751296,
+        "stored_bytes": 8411510272,
+        "quantized_parameters": 0,
+        "types": {
+          "raw": {
+            "parameters": 4205751296,
+            "bytes": 8411510272
+          }
+        }
+      },
+      "inactive-mtp": {
+        "parameters": 120599552,
+        "stored_bytes": 241199104,
+        "quantized_parameters": 0,
+        "types": {
+          "raw": {
+            "parameters": 120599552,
+            "bytes": 241199104
+          }
+        }
+      },
+      "vision": {
+        "parameters": 333514240,
+        "stored_bytes": 667028480,
+        "quantized_parameters": 0,
+        "types": {
+          "raw": {
+            "parameters": 333514240,
+            "bytes": 667028480
+          }
+        }
+      }
+    },
+    "full": {
+      "parameters": 4659865088,
+      "stored_bytes": 9319737856,
+      "quantized_parameters": 0,
+      "archive_overhead": 23069484,
+      "effective_bytes": 9342807340,
+      "effective_bpw": 16.0396185959279
+    },
+    "text-only": {
+      "parameters": 4326350848,
+      "stored_bytes": 8652709376,
+      "quantized_parameters": 0,
+      "archive_overhead": 23069484,
+      "effective_bytes": 8675778860,
+      "effective_bpw": 16.042672755512964
+    },
+    "active": {
+      "parameters": 4205751296,
+      "stored_bytes": 8411510272,
+      "quantized_parameters": 0,
+      "effective_bytes": 8411510272,
+      "effective_bpw": 16.000014608567096
+    }
+  }
+}

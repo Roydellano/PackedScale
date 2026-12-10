@@ -1,0 +1,147 @@
+{
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "layers": [
+    {
+      "layer": 18,
+      "baseline": {
+        "output_nmse": 0.6343454122543335,
+        "residual_nmse": 1.0032752752304077,
+        "cosine_error": 0.3947174549102783,
+        "kl": 1.4585704803466797,
+        "weight_nmse": 0.14600695499405422
+      },
+      "baseline_perplexity": {
+        "perplexity": 59.67976957393584,
+        "mean_nll": 4.088993094861507,
+        "tokens": 1024,
+        "windows": 4
+      },
+      "attempts": {
+        "diagonal": {
+          "output_nmse": 0.6351664066314697,
+          "residual_nmse": 1.0112029314041138,
+          "cosine_error": 0.3952513337135315,
+          "kl": 1.4782514572143555,
+          "weight_nmse": 0.14876902741206888,
+          "objective": 0.8915502968639201,
+          "perplexity": {
+            "perplexity": 60.133827735999084,
+            "mean_nll": 4.096572540700436,
+            "tokens": 1024,
+            "windows": 4
+          },
+          "passes": false
+        },
+        "ridge": {
+          "output_nmse": 0.625605046749115,
+          "residual_nmse": 0.9679080843925476,
+          "cosine_error": 0.38805168867111206,
+          "kl": 1.4629231691360474,
+          "weight_nmse": 0.16476164194292114,
+          "objective": 0.8769262541991205,
+          "perplexity": {
+            "perplexity": 63.525812074468725,
+            "mean_nll": 4.151446312665939,
+            "tokens": 1024,
+            "windows": 4
+          },
+          "passes": false
+        }
+      },
+      "selected": null
+    },
+    {
+      "layer": 31,
+      "baseline": {
+        "output_nmse": 0.5412617325782776,
+        "residual_nmse": 0.5064735412597656,
+        "cosine_error": 0.306638240814209,
+        "kl": 1.4585704803466797,
+        "weight_nmse": 0.1509219208662766
+      },
+      "baseline_perplexity": {
+        "perplexity": 59.67976957393584,
+        "mean_nll": 4.088993094861507,
+        "tokens": 1024,
+        "windows": 4
+      },
+      "attempts": {
+        "diagonal": {
+          "output_nmse": 0.5580746531486511,
+          "residual_nmse": 0.5329735279083252,
+          "cosine_error": 0.313069224357605,
+          "kl": 1.5027750730514526,
+          "weight_nmse": 0.1565834091374721,
+          "objective": 0.7694786837015025,
+          "perplexity": {
+            "perplexity": 61.94249795264788,
+            "mean_nll": 4.126206502318382,
+            "tokens": 1024,
+            "windows": 4
+          },
+          "passes": false
+        },
+        "ridge": {
+          "output_nmse": 0.5172804594039917,
+          "residual_nmse": 0.3763301968574524,
+          "cosine_error": 0.30590271949768066,
+          "kl": 1.6899645328521729,
+          "weight_nmse": 0.18151072322814163,
+          "objective": 0.7329854685363613,
+          "perplexity": {
+            "perplexity": 86.70168108514883,
+            "mean_nll": 4.462473273277283,
+            "tokens": 1024,
+            "windows": 4
+          },
+          "passes": false
+        }
+      },
+      "selected": null
+    }
+  ],
+  "accepted_tensors": [],
+  "starting_storage": {
+    "quantized_parameters": 4659347456,
+    "quantized_coverage": 0.9998889169557005
+  },
+  "exported_storage": null,
+  "elapsed_seconds": 431.25578929999756,
+  "gpu_wall_hours": 0.1197932749999998,
+  "peak_cuda_allocated_bytes": 9289055232,
+  "settings": {
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "archive": "checkpoints\\v06-mxt2-da2",
+    "windows": ".cache\\recovery\\calibration.json",
+    "layers": [
+      18,
+      31
+    ],
+    "projection": [
+      "mlp.gate_proj",
+      "mlp.up_proj",
+      "mlp.down_proj"
+    ],
+    "device": "cuda",
+    "method": "fast",
+    "fit_windows": 4,
+    "holdout_windows": 4,
+    "fit_positions": 24,
+    "holdout_positions": 8,
+    "length": 256,
+    "damping": 0.2,
+    "strategy": [
+      "diagonal",
+      "ridge"
+    ],
+    "loss_weights": [
+      0.05,
+      1.0,
+      0.1,
+      0.1
+    ],
+    "destination": "checkpoints\\v06-da2-student",
+    "output": "results\\v06\\student-da2.json"
+  }
+}

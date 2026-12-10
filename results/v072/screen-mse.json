@@ -1,0 +1,2819 @@
+{
+  "aggregate": {
+    "frequency": {
+      "error": 2.996381381701842,
+      "energy": 23.734171133488417,
+      "weighted_error": 3.065720627190694,
+      "weighted_energy": 24.822545435774373,
+      "weight_count": 47520.0,
+      "body_bytes": 11880.0,
+      "seconds": 0.34469810000882717,
+      "weighted_nmse": 0.12350548960109314,
+      "nmse": 0.12624756789901168,
+      "sample_body_bpw": 2.0,
+      "signed_error_over_rms": -0.0010315725314465581,
+      "channel_bias_over_rms": 0.01372674129138081
+    },
+    "d5-i9-signed": {
+      "error": 2.9374709975663267,
+      "energy": 23.734171133488417,
+      "weighted_error": 2.9425602449051214,
+      "weighted_energy": 24.822545435774373,
+      "weight_count": 47520.0,
+      "body_bytes": 11880.0,
+      "seconds": 0.30388139998103725,
+      "weighted_nmse": 0.11854385572658835,
+      "nmse": 0.12376547641141834,
+      "sample_body_bpw": 2.0,
+      "signed_error_over_rms": 0.00031759950981588634,
+      "channel_bias_over_rms": 0.015547916546266471,
+      "mean_residual_covariance_off_diagonal_norm": 3.523929022685164e-05,
+      "books": [
+        {
+          "used": 512,
+          "capacity": 512,
+          "entropy_bits": 8.883725842841056
+        }
+      ],
+      "dictionary_bytes": 2560
+    },
+    "d6-f11": {
+      "error": 2.9720979046907643,
+      "energy": 23.734171133488417,
+      "weighted_error": 2.977416743961775,
+      "weighted_energy": 24.822545435774373,
+      "weight_count": 47520.0,
+      "body_bytes": 11880.0,
+      "seconds": 0.2589727000158746,
+      "weighted_nmse": 0.11994808315148485,
+      "nmse": 0.12522442380543874,
+      "sample_body_bpw": 2.0,
+      "signed_error_over_rms": -0.0042607927087320585,
+      "channel_bias_over_rms": 0.014796170554271513,
+      "mean_residual_covariance_off_diagonal_norm": 3.9980763386743765e-05,
+      "books": [
+        {
+          "used": 1957,
+          "capacity": 2048,
+          "entropy_bits": 10.70182821031814
+        }
+      ],
+      "dictionary_bytes": 24576
+    },
+    "d8-f7x7-add": {
+      "error": 3.662015725947905,
+      "energy": 23.734171133488417,
+      "weighted_error": 3.6483354728320263,
+      "weighted_energy": 24.822545435774373,
+      "weight_count": 47520.0,
+      "body_bytes": 11913.0,
+      "seconds": 0.5496448999983841,
+      "weighted_nmse": 0.14697668626578592,
+      "nmse": 0.15429296878966536,
+      "sample_body_bpw": 2.0055555555555555,
+      "signed_error_over_rms": -0.0015836457299569652,
+      "channel_bias_over_rms": 0.015119061925445652,
+      "mean_residual_covariance_off_diagonal_norm": 7.362917882808783e-05,
+      "books": [
+        {
+          "used": 128,
+          "capacity": 128,
+          "entropy_bits": 6.936753078734622
+        },
+        {
+          "used": 128,
+          "capacity": 128,
+          "entropy_bits": 6.979593554673537
+        }
+      ],
+      "dictionary_bytes": 4096
+    }
+  },
+  "tensors": [
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "label": "frequency",
+      "category": "embedding",
+      "rows": [
+        26229,
+        49830,
+        98615
+      ],
+      "first_column": 841,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03501955622900965,
+      "energy": 0.2661990523338318,
+      "weighted_error": 0.22654437144507591,
+      "weighted_energy": 1.9174449443817139,
+      "signed_error_over_rms": 0.009853792391026725,
+      "channel_bias_over_rms": 0.019741031613284273,
+      "seconds": 0.16027249999751803
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "label": "d5-i9-signed",
+      "category": "embedding",
+      "rows": [
+        26229,
+        49830,
+        98615
+      ],
+      "first_column": 841,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03272127641807998,
+      "energy": 0.2661990523338318,
+      "weighted_error": 0.1981351942766602,
+      "weighted_energy": 1.9174449443817139,
+      "signed_error_over_rms": 0.00031759950981588634,
+      "channel_bias_over_rms": 0.009464389864891119,
+      "seconds": 0.038185299999895506
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "label": "d6-f11",
+      "category": "embedding",
+      "rows": [
+        26229,
+        49830,
+        98615
+      ],
+      "first_column": 841,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.032035581517432424,
+      "energy": 0.2661990523338318,
+      "weighted_error": 0.19593136996407196,
+      "weighted_energy": 1.9174449443817139,
+      "signed_error_over_rms": 0.009556643611636205,
+      "channel_bias_over_rms": 0.01035195748656357,
+      "seconds": 0.010905800001637544
+    },
+    {
+      "tensor": "model.language_model.embed_tokens.weight",
+      "label": "d8-f7x7-add",
+      "category": "embedding",
+      "rows": [
+        26229,
+        49830,
+        98615
+      ],
+      "first_column": 841,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.03528050327518747,
+      "energy": 0.2661990523338318,
+      "weighted_error": 0.21364501045642958,
+      "weighted_energy": 1.9174449443817139,
+      "signed_error_over_rms": 0.012774341026834706,
+      "channel_bias_over_rms": 0.016790561776187072,
+      "seconds": 0.13334439999744063
+    },
+    {
+      "tensor": "model.language_model.layers.11.self_attn.v_proj.weight",
+      "label": "frequency",
+      "category": "full-attention",
+      "rows": [
+        201,
+        323,
+        555
+      ],
+      "first_column": 953,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.02534636994820816,
+      "energy": 0.19322490692138672,
+      "weighted_error": 0.010257280054094858,
+      "weighted_energy": 0.07811364531517029,
+      "signed_error_over_rms": -0.00019341015121763922,
+      "channel_bias_over_rms": 0.013711276380735438,
+      "seconds": 0.003567200001270976
+    },
+    {
+      "tensor": "model.language_model.layers.11.self_attn.v_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "full-attention",
+      "rows": [
+        201,
+        323,
+        555
+      ],
+      "first_column": 953,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.02238930553718732,
+      "energy": 0.19322490692138672,
+      "weighted_error": 0.00894055209224533,
+      "weighted_energy": 0.07811364531517029,
+      "signed_error_over_rms": -0.0018875461119782127,
+      "channel_bias_over_rms": 0.014637779480078179,
+      "seconds": 0.00460190000012517
+    },
+    {
+      "tensor": "model.language_model.layers.11.self_attn.v_proj.weight",
+      "label": "d6-f11",
+      "category": "full-attention",
+      "rows": [
+        201,
+        323,
+        555
+      ],
+      "first_column": 953,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.022282016993219366,
+      "energy": 0.19322490692138672,
+      "weighted_error": 0.009006916783885526,
+      "weighted_energy": 0.07811364531517029,
+      "signed_error_over_rms": 0.016166225873276888,
+      "channel_bias_over_rms": 0.01648585493447599,
+      "seconds": 0.013456200002110563
+    },
+    {
+      "tensor": "model.language_model.layers.11.self_attn.v_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "full-attention",
+      "rows": [
+        201,
+        323,
+        555
+      ],
+      "first_column": 953,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.023686802498378116,
+      "energy": 0.19322490692138672,
+      "weighted_error": 0.009510899998455473,
+      "weighted_energy": 0.07811364531517029,
+      "signed_error_over_rms": -0.0031368898172901317,
+      "channel_bias_over_rms": 0.00753461762504287,
+      "seconds": 0.017818799999076873
+    },
+    {
+      "tensor": "model.language_model.layers.14.linear_attn.in_proj_b.weight",
+      "label": "frequency",
+      "category": "linear-attention",
+      "rows": [
+        2,
+        4,
+        29
+      ],
+      "first_column": 806,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.01977694796081134,
+      "energy": 0.1628791093826294,
+      "weighted_error": 0.009367049927089267,
+      "weighted_energy": 0.07901491224765778,
+      "signed_error_over_rms": -0.01975116935536012,
+      "channel_bias_over_rms": 0.02018369623069877,
+      "seconds": 0.004622000000381377
+    },
+    {
+      "tensor": "model.language_model.layers.14.linear_attn.in_proj_b.weight",
+      "label": "d5-i9-signed",
+      "category": "linear-attention",
+      "rows": [
+        2,
+        4,
+        29
+      ],
+      "first_column": 806,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.01939632889396573,
+      "energy": 0.1628791093826294,
+      "weighted_error": 0.00927960829003175,
+      "weighted_energy": 0.07901491224765778,
+      "signed_error_over_rms": -0.0037579723113549527,
+      "channel_bias_over_rms": 0.009887028234205062,
+      "seconds": 0.004773599997861311
+    },
+    {
+      "tensor": "model.language_model.layers.14.linear_attn.in_proj_b.weight",
+      "label": "d6-f11",
+      "category": "linear-attention",
+      "rows": [
+        2,
+        4,
+        29
+      ],
+      "first_column": 806,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.01863897141998395,
+      "energy": 0.1628791093826294,
+      "weighted_error": 0.008840670560888043,
+      "weighted_energy": 0.07901491224765778,
+      "signed_error_over_rms": -0.00577683744729425,
+      "channel_bias_over_rms": 0.012135126681230906,
+      "seconds": 0.006790599996747915
+    },
+    {
+      "tensor": "model.language_model.layers.14.linear_attn.in_proj_b.weight",
+      "label": "d8-f7x7-add",
+      "category": "linear-attention",
+      "rows": [
+        2,
+        4,
+        29
+      ],
+      "first_column": 806,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.020811776889204978,
+      "energy": 0.1628791093826294,
+      "weighted_error": 0.00982737420715784,
+      "weighted_energy": 0.07901491224765778,
+      "signed_error_over_rms": 0.002196285878909925,
+      "channel_bias_over_rms": 0.026729413246650967,
+      "seconds": 0.007553399998869281
+    },
+    {
+      "tensor": "model.language_model.layers.15.self_attn.o_proj.weight",
+      "label": "frequency",
+      "category": "full-attention",
+      "rows": [
+        303,
+        708,
+        1937
+      ],
+      "first_column": 92,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.028659277382317327,
+      "energy": 0.19501668214797974,
+      "weighted_error": 0.00024534755976511315,
+      "weighted_energy": 0.0025199283845722675,
+      "signed_error_over_rms": -0.006947518322670627,
+      "channel_bias_over_rms": 0.03216551138918157,
+      "seconds": 0.006247700002859347
+    },
+    {
+      "tensor": "model.language_model.layers.15.self_attn.o_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "full-attention",
+      "rows": [
+        303,
+        708,
+        1937
+      ],
+      "first_column": 92,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.030429636846307062,
+      "energy": 0.19501668214797974,
+      "weighted_error": 0.00019633373691792737,
+      "weighted_energy": 0.0025199283845722675,
+      "signed_error_over_rms": -0.002143466027504513,
+      "channel_bias_over_rms": 0.007816489670838069,
+      "seconds": 0.010699600003135856
+    },
+    {
+      "tensor": "model.language_model.layers.15.self_attn.o_proj.weight",
+      "label": "d6-f11",
+      "category": "full-attention",
+      "rows": [
+        303,
+        708,
+        1937
+      ],
+      "first_column": 92,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.0288833209024863,
+      "energy": 0.19501668214797974,
+      "weighted_error": 0.00018979501122009325,
+      "weighted_energy": 0.0025199283845722675,
+      "signed_error_over_rms": -0.0200497148534731,
+      "channel_bias_over_rms": 0.022364699509000247,
+      "seconds": 0.009984600001189392
+    },
+    {
+      "tensor": "model.language_model.layers.15.self_attn.o_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "full-attention",
+      "rows": [
+        303,
+        708,
+        1937
+      ],
+      "first_column": 92,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.03303530850350101,
+      "energy": 0.19501668214797974,
+      "weighted_error": 0.00021196311444161842,
+      "weighted_energy": 0.0025199283845722675,
+      "signed_error_over_rms": -0.01233680610436314,
+      "channel_bias_over_rms": 0.017161333198011865,
+      "seconds": 0.008393600000999868
+    },
+    {
+      "tensor": "model.language_model.layers.16.linear_attn.out_proj.weight",
+      "label": "frequency",
+      "category": "linear-attention",
+      "rows": [
+        160,
+        302,
+        1918
+      ],
+      "first_column": 3296,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03263823250934195,
+      "energy": 0.2070218026638031,
+      "weighted_error": 0.00020543718306035644,
+      "weighted_energy": 0.0016126385889947414,
+      "signed_error_over_rms": -0.008873285129107735,
+      "channel_bias_over_rms": 0.022431152807987215,
+      "seconds": 0.005003999998734798
+    },
+    {
+      "tensor": "model.language_model.layers.16.linear_attn.out_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "linear-attention",
+      "rows": [
+        160,
+        302,
+        1918
+      ],
+      "first_column": 3296,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.035097933383511304,
+      "energy": 0.2070218026638031,
+      "weighted_error": 0.00016252597280547572,
+      "weighted_energy": 0.0016126385889947414,
+      "signed_error_over_rms": 0.01605561290455099,
+      "channel_bias_over_rms": 0.018245731021726348,
+      "seconds": 0.009947299993655179
+    },
+    {
+      "tensor": "model.language_model.layers.16.linear_attn.out_proj.weight",
+      "label": "d6-f11",
+      "category": "linear-attention",
+      "rows": [
+        160,
+        302,
+        1918
+      ],
+      "first_column": 3296,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03304223882758807,
+      "energy": 0.2070218026638031,
+      "weighted_error": 0.00014531035740249123,
+      "weighted_energy": 0.0016126385889947414,
+      "signed_error_over_rms": 0.001828919175976493,
+      "channel_bias_over_rms": 0.02198577522571462,
+      "seconds": 0.010981699997500982
+    },
+    {
+      "tensor": "model.language_model.layers.16.linear_attn.out_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "linear-attention",
+      "rows": [
+        160,
+        302,
+        1918
+      ],
+      "first_column": 3296,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.038297255866777916,
+      "energy": 0.2070218026638031,
+      "weighted_error": 0.00016192743022238568,
+      "weighted_energy": 0.0016126385889947414,
+      "signed_error_over_rms": 0.00915828296309357,
+      "channel_bias_over_rms": 0.024480289962847148,
+      "seconds": 0.008489100000588223
+    },
+    {
+      "tensor": "model.language_model.layers.17.linear_attn.in_proj_b.weight",
+      "label": "frequency",
+      "category": "linear-attention",
+      "rows": [
+        8,
+        10,
+        19
+      ],
+      "first_column": 1284,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.01662741327196141,
+      "energy": 0.12692482769489288,
+      "weighted_error": 0.008541919197811217,
+      "weighted_energy": 0.06508025527000427,
+      "signed_error_over_rms": -0.008006650991211482,
+      "channel_bias_over_rms": 0.016709002609714977,
+      "seconds": 0.005311600005370565
+    },
+    {
+      "tensor": "model.language_model.layers.17.linear_attn.in_proj_b.weight",
+      "label": "d5-i9-signed",
+      "category": "linear-attention",
+      "rows": [
+        8,
+        10,
+        19
+      ],
+      "first_column": 1284,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.015746940308743938,
+      "energy": 0.12692482769489288,
+      "weighted_error": 0.008034302663363435,
+      "weighted_energy": 0.06508025527000427,
+      "signed_error_over_rms": 0.01029580141544451,
+      "channel_bias_over_rms": 0.015547916546266471,
+      "seconds": 0.0058569999964674935
+    },
+    {
+      "tensor": "model.language_model.layers.17.linear_attn.in_proj_b.weight",
+      "label": "d6-f11",
+      "category": "linear-attention",
+      "rows": [
+        8,
+        10,
+        19
+      ],
+      "first_column": 1284,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.014096120897070671,
+      "energy": 0.12692482769489288,
+      "weighted_error": 0.007229820438421422,
+      "weighted_energy": 0.06508025527000427,
+      "signed_error_over_rms": -0.0042607927087320585,
+      "channel_bias_over_rms": 0.014796170554271513,
+      "seconds": 0.006074299999454524
+    },
+    {
+      "tensor": "model.language_model.layers.17.linear_attn.in_proj_b.weight",
+      "label": "d8-f7x7-add",
+      "category": "linear-attention",
+      "rows": [
+        8,
+        10,
+        19
+      ],
+      "first_column": 1284,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.015184628738109489,
+      "energy": 0.12692482769489288,
+      "weighted_error": 0.007785781886860459,
+      "weighted_energy": 0.06508025527000427,
+      "signed_error_over_rms": 0.0022432530625103,
+      "channel_bias_over_rms": 0.004637584390707493,
+      "seconds": 0.01692460000049323
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.gate_proj.weight",
+      "label": "frequency",
+      "category": "mlp",
+      "rows": [
+        463,
+        4345,
+        5854
+      ],
+      "first_column": 443,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.011947813800838925,
+      "energy": 0.09132105112075806,
+      "weighted_error": 0.007142998673995811,
+      "weighted_energy": 0.05415511131286621,
+      "signed_error_over_rms": -0.012853692253979808,
+      "channel_bias_over_rms": 0.015777182993944094,
+      "seconds": 0.004101700003957376
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.gate_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "mlp",
+      "rows": [
+        463,
+        4345,
+        5854
+      ],
+      "first_column": 443,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.010703097192640565,
+      "energy": 0.09132105112075806,
+      "weighted_error": 0.0062021335324437595,
+      "weighted_energy": 0.05415511131286621,
+      "signed_error_over_rms": 0.0037311284216174877,
+      "channel_bias_over_rms": 0.01585948487508554,
+      "seconds": 0.006066900001314934
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.gate_proj.weight",
+      "label": "d6-f11",
+      "category": "mlp",
+      "rows": [
+        463,
+        4345,
+        5854
+      ],
+      "first_column": 443,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.01101347158635128,
+      "energy": 0.09132105112075806,
+      "weighted_error": 0.006354503842634076,
+      "weighted_energy": 0.05415511131286621,
+      "signed_error_over_rms": -0.00773678811734755,
+      "channel_bias_over_rms": 0.00857051463059785,
+      "seconds": 0.0057333000004291534
+    },
+    {
+      "tensor": "model.language_model.layers.17.mlp.gate_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "mlp",
+      "rows": [
+        463,
+        4345,
+        5854
+      ],
+      "first_column": 443,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.012012584155152037,
+      "energy": 0.09132105112075806,
+      "weighted_error": 0.007037441318493963,
+      "weighted_energy": 0.05415511131286621,
+      "signed_error_over_rms": 0.0022584869508232236,
+      "channel_bias_over_rms": 0.022459999007573873,
+      "seconds": 0.008375999997952022
+    },
+    {
+      "tensor": "model.language_model.layers.19.self_attn.q_proj.weight",
+      "label": "frequency",
+      "category": "full-attention",
+      "rows": [
+        6249,
+        7120,
+        7789
+      ],
+      "first_column": 1871,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.045466447000777066,
+      "energy": 0.36929017305374146,
+      "weighted_error": 0.01875084773215271,
+      "weighted_energy": 0.15185999870300293,
+      "signed_error_over_rms": -0.008332044199794685,
+      "channel_bias_over_rms": 0.009762373036430034,
+      "seconds": 0.005408900004113093
+    },
+    {
+      "tensor": "model.language_model.layers.19.self_attn.q_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "full-attention",
+      "rows": [
+        6249,
+        7120,
+        7789
+      ],
+      "first_column": 1871,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.04310488450484229,
+      "energy": 0.36929017305374146,
+      "weighted_error": 0.017649283678292754,
+      "weighted_energy": 0.15185999870300293,
+      "signed_error_over_rms": 0.006630103608599466,
+      "channel_bias_over_rms": 0.014858987304321872,
+      "seconds": 0.011743899995053653
+    },
+    {
+      "tensor": "model.language_model.layers.19.self_attn.q_proj.weight",
+      "label": "d6-f11",
+      "category": "full-attention",
+      "rows": [
+        6249,
+        7120,
+        7789
+      ],
+      "first_column": 1871,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.041303326371689354,
+      "energy": 0.36929017305374146,
+      "weighted_error": 0.016879183269952934,
+      "weighted_energy": 0.15185999870300293,
+      "signed_error_over_rms": 0.00145372067460287,
+      "channel_bias_over_rms": 0.007045294116210511,
+      "seconds": 0.006256499997107312
+    },
+    {
+      "tensor": "model.language_model.layers.19.self_attn.q_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "full-attention",
+      "rows": [
+        6249,
+        7120,
+        7789
+      ],
+      "first_column": 1871,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.047265678700801214,
+      "energy": 0.36929017305374146,
+      "weighted_error": 0.01932420150013414,
+      "weighted_energy": 0.15185999870300293,
+      "signed_error_over_rms": 0.0020462868178800276,
+      "channel_bias_over_rms": 0.008752331109997688,
+      "seconds": 0.012784999998984858
+    },
+    {
+      "tensor": "model.language_model.layers.20.mlp.gate_proj.weight",
+      "label": "frequency",
+      "category": "mlp",
+      "rows": [
+        275,
+        1896,
+        6952
+      ],
+      "first_column": 90,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.026012909714609123,
+      "energy": 0.17854192852973938,
+      "weighted_error": 0.042249761737667625,
+      "weighted_energy": 0.39569535851478577,
+      "signed_error_over_rms": 0.005078499264836959,
+      "channel_bias_over_rms": 0.015799059239199467,
+      "seconds": 0.004901799999061041
+    },
+    {
+      "tensor": "model.language_model.layers.20.mlp.gate_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "mlp",
+      "rows": [
+        275,
+        1896,
+        6952
+      ],
+      "first_column": 90,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.023089853260444215,
+      "energy": 0.17854192852973938,
+      "weighted_error": 0.03544402958761738,
+      "weighted_energy": 0.39569535851478577,
+      "signed_error_over_rms": 8.433832194433288e-05,
+      "channel_bias_over_rms": 0.011279199729431706,
+      "seconds": 0.010123200001544319
+    },
+    {
+      "tensor": "model.language_model.layers.20.mlp.gate_proj.weight",
+      "label": "d6-f11",
+      "category": "mlp",
+      "rows": [
+        275,
+        1896,
+        6952
+      ],
+      "first_column": 90,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.021537859396290365,
+      "energy": 0.17854192852973938,
+      "weighted_error": 0.03349713257712177,
+      "weighted_energy": 0.39569535851478577,
+      "signed_error_over_rms": -0.00778413294848398,
+      "channel_bias_over_rms": 0.01076113181117426,
+      "seconds": 0.011164600000483915
+    },
+    {
+      "tensor": "model.language_model.layers.20.mlp.gate_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "mlp",
+      "rows": [
+        275,
+        1896,
+        6952
+      ],
+      "first_column": 90,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.025352071364494348,
+      "energy": 0.17854192852973938,
+      "weighted_error": 0.039192235280527406,
+      "weighted_energy": 0.39569535851478577,
+      "signed_error_over_rms": 0.006996765374853229,
+      "channel_bias_over_rms": 0.010859446716233465,
+      "seconds": 0.01609370000369381
+    },
+    {
+      "tensor": "model.language_model.layers.22.linear_attn.out_proj.weight",
+      "label": "frequency",
+      "category": "linear-attention",
+      "rows": [
+        1741,
+        1757,
+        1846
+      ],
+      "first_column": 697,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.04060303765621143,
+      "energy": 0.2264401614665985,
+      "weighted_error": 0.00038761363538467107,
+      "weighted_energy": 0.0033808015286922455,
+      "signed_error_over_rms": -0.010278086755359591,
+      "channel_bias_over_rms": 0.013849650530153834,
+      "seconds": 0.006515599998238031
+    },
+    {
+      "tensor": "model.language_model.layers.22.linear_attn.out_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "linear-attention",
+      "rows": [
+        1741,
+        1757,
+        1846
+      ],
+      "first_column": 697,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.04430716705431337,
+      "energy": 0.2264401614665985,
+      "weighted_error": 0.00025117293978386474,
+      "weighted_energy": 0.0033808015286922455,
+      "signed_error_over_rms": -0.001740101005652402,
+      "channel_bias_over_rms": 0.008021659792453593,
+      "seconds": 0.00496969999949215
+    },
+    {
+      "tensor": "model.language_model.layers.22.linear_attn.out_proj.weight",
+      "label": "d6-f11",
+      "category": "linear-attention",
+      "rows": [
+        1741,
+        1757,
+        1846
+      ],
+      "first_column": 697,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.04718770915506561,
+      "energy": 0.2264401614665985,
+      "weighted_error": 0.0002449489978350719,
+      "weighted_energy": 0.0033808015286922455,
+      "signed_error_over_rms": 0.011451980308021335,
+      "channel_bias_over_rms": 0.018431245004938694,
+      "seconds": 0.004426899999089073
+    },
+    {
+      "tensor": "model.language_model.layers.22.linear_attn.out_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "linear-attention",
+      "rows": [
+        1741,
+        1757,
+        1846
+      ],
+      "first_column": 697,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.060803922243071996,
+      "energy": 0.2264401614665985,
+      "weighted_error": 0.00026312809664957144,
+      "weighted_energy": 0.0033808015286922455,
+      "signed_error_over_rms": 0.007927045606741488,
+      "channel_bias_over_rms": 0.013102833803852921,
+      "seconds": 0.007833299998310395
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.k_proj.weight",
+      "label": "frequency",
+      "category": "full-attention",
+      "rows": [
+        76,
+        255,
+        643
+      ],
+      "first_column": 1850,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.014970924831378074,
+      "energy": 0.11577221751213074,
+      "weighted_error": 0.007455871272492302,
+      "weighted_energy": 0.057873282581567764,
+      "signed_error_over_rms": -0.0023081641763479438,
+      "channel_bias_over_rms": 0.002955166308121399,
+      "seconds": 0.005920999996305909
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.k_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "full-attention",
+      "rows": [
+        76,
+        255,
+        643
+      ],
+      "first_column": 1850,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.013507129885202307,
+      "energy": 0.11577221751213074,
+      "weighted_error": 0.006752396177921208,
+      "weighted_energy": 0.057873282581567764,
+      "signed_error_over_rms": -0.005891321313083671,
+      "channel_bias_over_rms": 0.007913923278922685,
+      "seconds": 0.010278100002324209
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.k_proj.weight",
+      "label": "d6-f11",
+      "category": "full-attention",
+      "rows": [
+        76,
+        255,
+        643
+      ],
+      "first_column": 1850,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.013636457855231873,
+      "energy": 0.11577221751213074,
+      "weighted_error": 0.006807359154804574,
+      "weighted_energy": 0.057873282581567764,
+      "signed_error_over_rms": -0.0178373123844093,
+      "channel_bias_over_rms": 0.019668146419881766,
+      "seconds": 0.010435900003358256
+    },
+    {
+      "tensor": "model.language_model.layers.23.self_attn.k_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "full-attention",
+      "rows": [
+        76,
+        255,
+        643
+      ],
+      "first_column": 1850,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.014962475501633227,
+      "energy": 0.11577221751213074,
+      "weighted_error": 0.007482935541953263,
+      "weighted_energy": 0.057873282581567764,
+      "signed_error_over_rms": -0.022741439948827307,
+      "channel_bias_over_rms": 0.026219840034060356,
+      "seconds": 0.014280200004577637
+    },
+    {
+      "tensor": "model.language_model.layers.26.linear_attn.in_proj_b.weight",
+      "label": "frequency",
+      "category": "linear-attention",
+      "rows": [
+        7,
+        20,
+        28
+      ],
+      "first_column": 37,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.05288460080396362,
+      "energy": 0.3684172034263611,
+      "weighted_error": 0.18058275875911575,
+      "weighted_energy": 1.4284679889678955,
+      "signed_error_over_rms": -0.014808055508910652,
+      "channel_bias_over_rms": 0.017896581984824852,
+      "seconds": 0.005662400006258395
+    },
+    {
+      "tensor": "model.language_model.layers.26.linear_attn.in_proj_b.weight",
+      "label": "d5-i9-signed",
+      "category": "linear-attention",
+      "rows": [
+        7,
+        20,
+        28
+      ],
+      "first_column": 37,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.044000976757388344,
+      "energy": 0.3684172034263611,
+      "weighted_error": 0.14501450135542915,
+      "weighted_energy": 1.4284679889678955,
+      "signed_error_over_rms": -0.00250193689566869,
+      "channel_bias_over_rms": 0.01910856651068601,
+      "seconds": 0.004898899998806883
+    },
+    {
+      "tensor": "model.language_model.layers.26.linear_attn.in_proj_b.weight",
+      "label": "d6-f11",
+      "category": "linear-attention",
+      "rows": [
+        7,
+        20,
+        28
+      ],
+      "first_column": 37,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.04526560019136319,
+      "energy": 0.3684172034263611,
+      "weighted_error": 0.14252745988322657,
+      "weighted_energy": 1.4284679889678955,
+      "signed_error_over_rms": -0.004392507525404782,
+      "channel_bias_over_rms": 0.007806447405709957,
+      "seconds": 0.005282500002067536
+    },
+    {
+      "tensor": "model.language_model.layers.26.linear_attn.in_proj_b.weight",
+      "label": "d8-f7x7-add",
+      "category": "linear-attention",
+      "rows": [
+        7,
+        20,
+        28
+      ],
+      "first_column": 37,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.05067732058989208,
+      "energy": 0.3684172034263611,
+      "weighted_error": 0.1604320132806284,
+      "weighted_energy": 1.4284679889678955,
+      "signed_error_over_rms": -0.00327201417559978,
+      "channel_bias_over_rms": 0.006608097603126523,
+      "seconds": 0.007154999999329448
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "label": "frequency",
+      "category": "full-attention",
+      "rows": [
+        69,
+        739,
+        765
+      ],
+      "first_column": 1878,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.010271630218923633,
+      "energy": 0.07811395823955536,
+      "weighted_error": 0.0056351066122608305,
+      "weighted_energy": 0.04385651648044586,
+      "signed_error_over_rms": 0.002184361420664713,
+      "channel_bias_over_rms": 0.009709752451378712,
+      "seconds": 0.006710999994538724
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "full-attention",
+      "rows": [
+        69,
+        739,
+        765
+      ],
+      "first_column": 1878,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.009535719216657412,
+      "energy": 0.07811395823955536,
+      "weighted_error": 0.005168840862758435,
+      "weighted_energy": 0.04385651648044586,
+      "signed_error_over_rms": 0.010465599850317532,
+      "channel_bias_over_rms": 0.022412280081054746,
+      "seconds": 0.011009199995896779
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "label": "d6-f11",
+      "category": "full-attention",
+      "rows": [
+        69,
+        739,
+        765
+      ],
+      "first_column": 1878,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.00910397601519853,
+      "energy": 0.07811395823955536,
+      "weighted_error": 0.004937116616273151,
+      "weighted_energy": 0.04385651648044586,
+      "signed_error_over_rms": -0.0189683935136628,
+      "channel_bias_over_rms": 0.01959347411045701,
+      "seconds": 0.00976230000378564
+    },
+    {
+      "tensor": "model.language_model.layers.27.self_attn.k_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "full-attention",
+      "rows": [
+        69,
+        739,
+        765
+      ],
+      "first_column": 1878,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.009868975686702305,
+      "energy": 0.07811395823955536,
+      "weighted_error": 0.005341587859433957,
+      "weighted_energy": 0.04385651648044586,
+      "signed_error_over_rms": -0.006006758350760707,
+      "channel_bias_over_rms": 0.02301441451122414,
+      "seconds": 0.013132799998857081
+    },
+    {
+      "tensor": "model.language_model.layers.30.mlp.down_proj.weight",
+      "label": "frequency",
+      "category": "mlp",
+      "rows": [
+        314,
+        611,
+        778
+      ],
+      "first_column": 6320,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.01341091865524291,
+      "energy": 0.09843964874744415,
+      "weighted_error": 0.0005582089617519756,
+      "weighted_energy": 0.004572316072881222,
+      "signed_error_over_rms": -0.0031854113432078154,
+      "channel_bias_over_rms": 0.0060340781781857665,
+      "seconds": 0.006536799999594223
+    },
+    {
+      "tensor": "model.language_model.layers.30.mlp.down_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "mlp",
+      "rows": [
+        314,
+        611,
+        778
+      ],
+      "first_column": 6320,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.014324939322793995,
+      "energy": 0.09843964874744415,
+      "weighted_error": 0.0004730272054189234,
+      "weighted_energy": 0.004572316072881222,
+      "signed_error_over_rms": 0.013316519792237498,
+      "channel_bias_over_rms": 0.014153464006628896,
+      "seconds": 0.01160159999562893
+    },
+    {
+      "tensor": "model.language_model.layers.30.mlp.down_proj.weight",
+      "label": "d6-f11",
+      "category": "mlp",
+      "rows": [
+        314,
+        611,
+        778
+      ],
+      "first_column": 6320,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.013666839469722213,
+      "energy": 0.09843964874744415,
+      "weighted_error": 0.0004615355046891646,
+      "weighted_energy": 0.004572316072881222,
+      "signed_error_over_rms": -0.005731343942172132,
+      "channel_bias_over_rms": 0.014854609873895126,
+      "seconds": 0.010227799997664988
+    },
+    {
+      "tensor": "model.language_model.layers.30.mlp.down_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "mlp",
+      "rows": [
+        314,
+        611,
+        778
+      ],
+      "first_column": 6320,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.015743140013306463,
+      "energy": 0.09843964874744415,
+      "weighted_error": 0.000504044437996718,
+      "weighted_energy": 0.004572316072881222,
+      "signed_error_over_rms": -0.001825119354833865,
+      "channel_bias_over_rms": 0.0078047069493868415,
+      "seconds": 0.016981100001430605
+    },
+    {
+      "tensor": "model.language_model.layers.31.mlp.down_proj.weight",
+      "label": "frequency",
+      "category": "mlp",
+      "rows": [
+        184,
+        883,
+        1099
+      ],
+      "first_column": 8611,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.020759047777687556,
+      "energy": 0.14444397389888763,
+      "weighted_error": 0.0008644192647435953,
+      "weighted_energy": 0.00859842449426651,
+      "signed_error_over_rms": 7.40605872223459e-05,
+      "channel_bias_over_rms": 0.015449087022676002,
+      "seconds": 0.006218400005309377
+    },
+    {
+      "tensor": "model.language_model.layers.31.mlp.down_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "mlp",
+      "rows": [
+        184,
+        883,
+        1099
+      ],
+      "first_column": 8611,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.021854338189882583,
+      "energy": 0.14444397389888763,
+      "weighted_error": 0.0007542686769995823,
+      "weighted_energy": 0.00859842449426651,
+      "signed_error_over_rms": 0.013815473542134183,
+      "channel_bias_over_rms": 0.018521509429174982,
+      "seconds": 0.007993100000021514
+    },
+    {
+      "tensor": "model.language_model.layers.31.mlp.down_proj.weight",
+      "label": "d6-f11",
+      "category": "mlp",
+      "rows": [
+        184,
+        883,
+        1099
+      ],
+      "first_column": 8611,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.021081611598039517,
+      "energy": 0.14444397389888763,
+      "weighted_error": 0.0006942015873833807,
+      "weighted_energy": 0.00859842449426651,
+      "signed_error_over_rms": -0.014104736419423952,
+      "channel_bias_over_rms": 0.016227865799521905,
+      "seconds": 0.008293099999718834
+    },
+    {
+      "tensor": "model.language_model.layers.31.mlp.down_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "mlp",
+      "rows": [
+        184,
+        883,
+        1099
+      ],
+      "first_column": 8611,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.024726138296303424,
+      "energy": 0.14444397389888763,
+      "weighted_error": 0.0007591801760862814,
+      "weighted_energy": 0.00859842449426651,
+      "signed_error_over_rms": -0.012762749819260346,
+      "channel_bias_over_rms": 0.017846088396303174,
+      "seconds": 0.012826399994082749
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.k_proj.weight",
+      "label": "frequency",
+      "category": "full-attention",
+      "rows": [
+        64,
+        602,
+        738
+      ],
+      "first_column": 714,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.015529989169351666,
+      "energy": 0.11761432886123657,
+      "weighted_error": 0.01579132400219104,
+      "weighted_energy": 0.12044565379619598,
+      "signed_error_over_rms": -0.00036173112756122114,
+      "channel_bias_over_rms": 0.004021983168799756,
+      "seconds": 0.005535100004635751
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.k_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "full-attention",
+      "rows": [
+        64,
+        602,
+        738
+      ],
+      "first_column": 714,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.014561294569773509,
+      "energy": 0.11761432886123657,
+      "weighted_error": 0.014167496611944868,
+      "weighted_energy": 0.12044565379619598,
+      "signed_error_over_rms": 0.002442862179913695,
+      "channel_bias_over_rms": 0.002967107692583874,
+      "seconds": 0.00875149999774294
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.k_proj.weight",
+      "label": "d6-f11",
+      "category": "full-attention",
+      "rows": [
+        64,
+        602,
+        738
+      ],
+      "first_column": 714,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.013423543251976474,
+      "energy": 0.11761432886123657,
+      "weighted_error": 0.013081726993461953,
+      "weighted_energy": 0.12044565379619598,
+      "signed_error_over_rms": -0.017607725503782614,
+      "channel_bias_over_rms": 0.019916574776145207,
+      "seconds": 0.004511300001468044
+    },
+    {
+      "tensor": "model.language_model.layers.31.self_attn.k_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "full-attention",
+      "rows": [
+        64,
+        602,
+        738
+      ],
+      "first_column": 714,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.015218999446899787,
+      "energy": 0.11761432886123657,
+      "weighted_error": 0.01489735058862111,
+      "weighted_energy": 0.12044565379619598,
+      "signed_error_over_rms": -0.011187794951361522,
+      "channel_bias_over_rms": 0.017203323292667407,
+      "seconds": 0.015523000001849141
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.down_proj.weight",
+      "label": "frequency",
+      "category": "mlp",
+      "rows": [
+        102,
+        127,
+        2309
+      ],
+      "first_column": 8056,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.011714452400281239,
+      "energy": 0.08956968784332275,
+      "weighted_error": 2.5214120194048263e-05,
+      "weighted_energy": 0.00021408501197583973,
+      "signed_error_over_rms": 0.022411575494776875,
+      "channel_bias_over_rms": 0.02477276122154525,
+      "seconds": 0.005952599996817298
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.down_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "mlp",
+      "rows": [
+        102,
+        127,
+        2309
+      ],
+      "first_column": 8056,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.011102776155110128,
+      "energy": 0.08956968784332275,
+      "weighted_error": 2.2954279508806804e-05,
+      "weighted_energy": 0.00021408501197583973,
+      "signed_error_over_rms": 0.002381726598336739,
+      "channel_bias_over_rms": 0.025907984267755316,
+      "seconds": 0.011696599998685997
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.down_proj.weight",
+      "label": "d6-f11",
+      "category": "mlp",
+      "rows": [
+        102,
+        127,
+        2309
+      ],
+      "first_column": 8056,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.010465780730432025,
+      "energy": 0.08956968784332275,
+      "weighted_error": 2.1134044037928704e-05,
+      "weighted_energy": 0.00021408501197583973,
+      "signed_error_over_rms": -0.00023245940372494924,
+      "channel_bias_over_rms": 0.024317462421828136,
+      "seconds": 0.0056304999961867
+    },
+    {
+      "tensor": "model.language_model.layers.4.mlp.down_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "mlp",
+      "rows": [
+        102,
+        127,
+        2309
+      ],
+      "first_column": 8056,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.012429908050706887,
+      "energy": 0.08956968784332275,
+      "weighted_error": 2.4620059921068803e-05,
+      "weighted_energy": 0.00021408501197583973,
+      "signed_error_over_rms": -0.005757782959781271,
+      "channel_bias_over_rms": 0.02170228206052628,
+      "seconds": 0.010763600002974272
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "label": "frequency",
+      "category": "mlp",
+      "rows": [
+        3921,
+        4271,
+        6728
+      ],
+      "first_column": 1809,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.016793845489999626,
+      "energy": 0.12913599610328674,
+      "weighted_error": 0.0075241353218253385,
+      "weighted_energy": 0.05809638649225235,
+      "signed_error_over_rms": 0.011473438289740711,
+      "channel_bias_over_rms": 0.024211582690369323,
+      "seconds": 0.004223800002364442
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "mlp",
+      "rows": [
+        3921,
+        4271,
+        6728
+      ],
+      "first_column": 1809,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.01518801911818457,
+      "energy": 0.12913599610328674,
+      "weighted_error": 0.006797536705210536,
+      "weighted_energy": 0.05809638649225235,
+      "signed_error_over_rms": -0.007665279962976361,
+      "channel_bias_over_rms": 0.01057602915319497,
+      "seconds": 0.005866100000275765
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "label": "d6-f11",
+      "category": "mlp",
+      "rows": [
+        3921,
+        4271,
+        6728
+      ],
+      "first_column": 1809,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.015061900765997418,
+      "energy": 0.12913599610328674,
+      "weighted_error": 0.006740912170348314,
+      "weighted_energy": 0.05809638649225235,
+      "signed_error_over_rms": -0.00044211363061038195,
+      "channel_bias_over_rms": 0.015643128965172972,
+      "seconds": 0.005275999996229075
+    },
+    {
+      "tensor": "model.language_model.layers.8.mlp.up_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "mlp",
+      "rows": [
+        3921,
+        4271,
+        6728
+      ],
+      "first_column": 1809,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.01649111148332188,
+      "energy": 0.12913599610328674,
+      "weighted_error": 0.007386735937822166,
+      "weighted_energy": 0.05809638649225235,
+      "signed_error_over_rms": 0.007238113695770223,
+      "channel_bias_over_rms": 0.009259767381025704,
+      "seconds": 0.00739140000223415
+    },
+    {
+      "tensor": "model.language_model.layers.9.linear_attn.out_proj.weight",
+      "label": "frequency",
+      "category": "linear-attention",
+      "rows": [
+        1575,
+        1611,
+        2508
+      ],
+      "first_column": 2360,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.034496822716521935,
+      "energy": 0.22559401392936707,
+      "weighted_error": 0.00013981756561609143,
+      "weighted_energy": 0.0013327780179679394,
+      "signed_error_over_rms": 0.006117531334012956,
+      "channel_bias_over_rms": 0.01372674129138081,
+      "seconds": 0.0053296999976737425
+    },
+    {
+      "tensor": "model.language_model.layers.9.linear_attn.out_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "linear-attention",
+      "rows": [
+        1575,
+        1611,
+        2508
+      ],
+      "first_column": 2360,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03740936836779213,
+      "energy": 0.22559401392936707,
+      "weighted_error": 0.00011407367626203098,
+      "weighted_energy": 0.0013327780179679394,
+      "signed_error_over_rms": -0.018196640524282267,
+      "channel_bias_over_rms": 0.0344597035575501,
+      "seconds": 0.006490500003565103
+    },
+    {
+      "tensor": "model.language_model.layers.9.linear_attn.out_proj.weight",
+      "label": "d6-f11",
+      "category": "linear-attention",
+      "rows": [
+        1575,
+        1611,
+        2508
+      ],
+      "first_column": 2360,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03664884485876472,
+      "energy": 0.22559401392936707,
+      "weighted_error": 0.00010291331725576611,
+      "weighted_energy": 0.0013327780179679394,
+      "signed_error_over_rms": -0.013140250716334866,
+      "channel_bias_over_rms": 0.015965347935740146,
+      "seconds": 0.0060219000006327406
+    },
+    {
+      "tensor": "model.language_model.layers.9.linear_attn.out_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "linear-attention",
+      "rows": [
+        1575,
+        1611,
+        2508
+      ],
+      "first_column": 2360,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.04574144006040384,
+      "energy": 0.22559401392936707,
+      "weighted_error": 0.00012135707613387988,
+      "weighted_energy": 0.0013327780179679394,
+      "signed_error_over_rms": -0.004828586932261969,
+      "channel_bias_over_rms": 0.009432364098772529,
+      "seconds": 0.008334500002092682
+    },
+    {
+      "tensor": "model.visual.blocks.11.attn.proj.weight",
+      "label": "frequency",
+      "category": "vision",
+      "rows": [
+        365,
+        437,
+        702
+      ],
+      "first_column": 329,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.02685929177535229,
+      "energy": 0.19438305497169495,
+      "weighted_error": 0.02685929177535229,
+      "weighted_energy": 0.19438305497169495,
+      "signed_error_over_rms": 0.002097478999260765,
+      "channel_bias_over_rms": 0.012256331522158263,
+      "seconds": 0.010838199996214826
+    },
+    {
+      "tensor": "model.visual.blocks.11.attn.proj.weight",
+      "label": "d5-i9-signed",
+      "category": "vision",
+      "rows": [
+        365,
+        437,
+        702
+      ],
+      "first_column": 329,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.02380958477881734,
+      "energy": 0.19438305497169495,
+      "weighted_error": 0.02380958477881734,
+      "weighted_energy": 0.19438305497169495,
+      "signed_error_over_rms": 0.0001931581979018459,
+      "channel_bias_over_rms": 0.018177461896078304,
+      "seconds": 0.007199599996965844
+    },
+    {
+      "tensor": "model.visual.blocks.11.attn.proj.weight",
+      "label": "d6-f11",
+      "category": "vision",
+      "rows": [
+        365,
+        437,
+        702
+      ],
+      "first_column": 329,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.02316323304798994,
+      "energy": 0.19438305497169495,
+      "weighted_error": 0.02316323304798994,
+      "weighted_energy": 0.19438305497169495,
+      "signed_error_over_rms": -0.0008035170158939487,
+      "channel_bias_over_rms": 0.013898180407684346,
+      "seconds": 0.004533899998932611
+    },
+    {
+      "tensor": "model.visual.blocks.11.attn.proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "vision",
+      "rows": [
+        365,
+        437,
+        702
+      ],
+      "first_column": 329,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.024520072747204504,
+      "energy": 0.19438305497169495,
+      "weighted_error": 0.024520072747204504,
+      "weighted_energy": 0.19438305497169495,
+      "signed_error_over_rms": -0.002303168619927196,
+      "channel_bias_over_rms": 0.006683442930241334,
+      "seconds": 0.007420699999784119
+    },
+    {
+      "tensor": "model.visual.blocks.11.attn.qkv.weight",
+      "label": "frequency",
+      "category": "vision",
+      "rows": [
+        1307,
+        1471,
+        1485
+      ],
+      "first_column": 194,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.0622781873690883,
+      "energy": 0.476258248090744,
+      "weighted_error": 0.0622781873690883,
+      "weighted_energy": 0.476258248090744,
+      "signed_error_over_rms": -0.00720404734220133,
+      "channel_bias_over_rms": 0.008100712915363125,
+      "seconds": 0.007254099997226149
+    },
+    {
+      "tensor": "model.visual.blocks.11.attn.qkv.weight",
+      "label": "d5-i9-signed",
+      "category": "vision",
+      "rows": [
+        1307,
+        1471,
+        1485
+      ],
+      "first_column": 194,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.0599412642778816,
+      "energy": 0.476258248090744,
+      "weighted_error": 0.0599412642778816,
+      "weighted_energy": 0.476258248090744,
+      "signed_error_over_rms": 0.006502520894448952,
+      "channel_bias_over_rms": 0.008085720901145005,
+      "seconds": 0.010774300004413817
+    },
+    {
+      "tensor": "model.visual.blocks.11.attn.qkv.weight",
+      "label": "d6-f11",
+      "category": "vision",
+      "rows": [
+        1307,
+        1471,
+        1485
+      ],
+      "first_column": 194,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.054175863955940554,
+      "energy": 0.476258248090744,
+      "weighted_error": 0.054175863955940554,
+      "weighted_energy": 0.476258248090744,
+      "signed_error_over_rms": 0.009560228633610958,
+      "channel_bias_over_rms": 0.020765886003985178,
+      "seconds": 0.010138400000869296
+    },
+    {
+      "tensor": "model.visual.blocks.11.attn.qkv.weight",
+      "label": "d8-f7x7-add",
+      "category": "vision",
+      "rows": [
+        1307,
+        1471,
+        1485
+      ],
+      "first_column": 194,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.06220505559065961,
+      "energy": 0.476258248090744,
+      "weighted_error": 0.06220505559065961,
+      "weighted_energy": 0.476258248090744,
+      "signed_error_over_rms": -0.005396664548708831,
+      "channel_bias_over_rms": 0.013506631580597483,
+      "seconds": 0.017002699998556636
+    },
+    {
+      "tensor": "model.visual.blocks.19.mlp.linear_fc1.weight",
+      "label": "frequency",
+      "category": "vision",
+      "rows": [
+        497,
+        2113,
+        2207
+      ],
+      "first_column": 140,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.039392104756444724,
+      "energy": 0.30595818161964417,
+      "weighted_error": 0.039392104756444724,
+      "weighted_energy": 0.30595818161964417,
+      "signed_error_over_rms": -0.005894915597813247,
+      "channel_bias_over_rms": 0.01243137919099402,
+      "seconds": 0.005167899995285552
+    },
+    {
+      "tensor": "model.visual.blocks.19.mlp.linear_fc1.weight",
+      "label": "d5-i9-signed",
+      "category": "vision",
+      "rows": [
+        497,
+        2113,
+        2207
+      ],
+      "first_column": 140,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.036240111547414244,
+      "energy": 0.30595818161964417,
+      "weighted_error": 0.036240111547414244,
+      "weighted_energy": 0.30595818161964417,
+      "signed_error_over_rms": -0.0030888676666179873,
+      "channel_bias_over_rms": 0.011858426530207796,
+      "seconds": 0.010180400000535883
+    },
+    {
+      "tensor": "model.visual.blocks.19.mlp.linear_fc1.weight",
+      "label": "d6-f11",
+      "category": "vision",
+      "rows": [
+        497,
+        2113,
+        2207
+      ],
+      "first_column": 140,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03634933899710053,
+      "energy": 0.30595818161964417,
+      "weighted_error": 0.03634933899710053,
+      "weighted_energy": 0.30595818161964417,
+      "signed_error_over_rms": 0.008382245156139482,
+      "channel_bias_over_rms": 0.01431625932218526,
+      "seconds": 0.010798700001032557
+    },
+    {
+      "tensor": "model.visual.blocks.19.mlp.linear_fc1.weight",
+      "label": "d8-f7x7-add",
+      "category": "vision",
+      "rows": [
+        497,
+        2113,
+        2207
+      ],
+      "first_column": 140,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.03730134354137601,
+      "energy": 0.30595818161964417,
+      "weighted_error": 0.03730134354137601,
+      "weighted_energy": 0.30595818161964417,
+      "signed_error_over_rms": 0.004505476323271312,
+      "channel_bias_over_rms": 0.015119061925445652,
+      "seconds": 0.01752919999853475
+    },
+    {
+      "tensor": "model.visual.blocks.22.attn.proj.weight",
+      "label": "frequency",
+      "category": "vision",
+      "rows": [
+        96,
+        497,
+        525
+      ],
+      "first_column": 167,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.034342006662090085,
+      "energy": 0.2555732727050781,
+      "weighted_error": 0.034342006662090085,
+      "weighted_energy": 0.2555732727050781,
+      "signed_error_over_rms": 0.002374738438252459,
+      "channel_bias_over_rms": 0.01589486501491517,
+      "seconds": 0.005284800005028956
+    },
+    {
+      "tensor": "model.visual.blocks.22.attn.proj.weight",
+      "label": "d5-i9-signed",
+      "category": "vision",
+      "rows": [
+        96,
+        497,
+        525
+      ],
+      "first_column": 167,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.030925191056784485,
+      "energy": 0.2555732727050781,
+      "weighted_error": 0.030925191056784485,
+      "weighted_energy": 0.2555732727050781,
+      "signed_error_over_rms": 0.01767489447407706,
+      "channel_bias_over_rms": 0.020210547013279682,
+      "seconds": 0.01094829999783542
+    },
+    {
+      "tensor": "model.visual.blocks.22.attn.proj.weight",
+      "label": "d6-f11",
+      "category": "vision",
+      "rows": [
+        96,
+        497,
+        525
+      ],
+      "first_column": 167,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.029380612514831327,
+      "energy": 0.2555732727050781,
+      "weighted_error": 0.029380612514831327,
+      "weighted_energy": 0.2555732727050781,
+      "signed_error_over_rms": 0.01209502530952721,
+      "channel_bias_over_rms": 0.012275571372288487,
+      "seconds": 0.010767400002805516
+    },
+    {
+      "tensor": "model.visual.blocks.22.attn.proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "vision",
+      "rows": [
+        96,
+        497,
+        525
+      ],
+      "first_column": 167,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.03095115125754939,
+      "energy": 0.2555732727050781,
+      "weighted_error": 0.03095115125754939,
+      "weighted_energy": 0.2555732727050781,
+      "signed_error_over_rms": -0.002767264566697246,
+      "channel_bias_over_rms": 0.010362349062813617,
+      "seconds": 0.01582310000230791
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc1.weight",
+      "label": "frequency",
+      "category": "vision",
+      "rows": [
+        1202,
+        1842,
+        3607
+      ],
+      "first_column": 465,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.033350077288861135,
+      "energy": 0.2628321349620819,
+      "weighted_error": 0.033350077288861135,
+      "weighted_energy": 0.2628321349620819,
+      "signed_error_over_rms": 0.008101214518770567,
+      "channel_bias_over_rms": 0.011237199490983741,
+      "seconds": 0.006458600000769366
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc1.weight",
+      "label": "d5-i9-signed",
+      "category": "vision",
+      "rows": [
+        1202,
+        1842,
+        3607
+      ],
+      "first_column": 465,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.031063215605473593,
+      "energy": 0.2628321349620819,
+      "weighted_error": 0.031063215605473593,
+      "weighted_energy": 0.2628321349620819,
+      "signed_error_over_rms": 0.01443233747757494,
+      "channel_bias_over_rms": 0.018581509394617186,
+      "seconds": 0.008341200002178084
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc1.weight",
+      "label": "d6-f11",
+      "category": "vision",
+      "rows": [
+        1202,
+        1842,
+        3607
+      ],
+      "first_column": 465,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03085432999399404,
+      "energy": 0.2628321349620819,
+      "weighted_error": 0.03085432999399404,
+      "weighted_energy": 0.2628321349620819,
+      "signed_error_over_rms": 0.009915628078634737,
+      "channel_bias_over_rms": 0.011907825785499418,
+      "seconds": 0.005528000001504552
+    },
+    {
+      "tensor": "model.visual.blocks.3.mlp.linear_fc1.weight",
+      "label": "d8-f7x7-add",
+      "category": "vision",
+      "rows": [
+        1202,
+        1842,
+        3607
+      ],
+      "first_column": 465,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.03289480201303174,
+      "energy": 0.2628321349620819,
+      "weighted_error": 0.03289480201303174,
+      "weighted_energy": 0.2628321349620819,
+      "signed_error_over_rms": 0.018475662648002336,
+      "channel_bias_over_rms": 0.024023766348356377,
+      "seconds": 0.01632190000236733
+    },
+    {
+      "tensor": "model.visual.blocks.9.mlp.linear_fc2.weight",
+      "label": "frequency",
+      "category": "vision",
+      "rows": [
+        516,
+        616,
+        1003
+      ],
+      "first_column": 2931,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.029968543658247748,
+      "energy": 0.23216643929481506,
+      "weighted_error": 0.029968543658247748,
+      "weighted_energy": 0.23216643929481506,
+      "signed_error_over_rms": -0.0010315725314465581,
+      "channel_bias_over_rms": 0.012703173282844088,
+      "seconds": 0.004608600000210572
+    },
+    {
+      "tensor": "model.visual.blocks.9.mlp.linear_fc2.weight",
+      "label": "d5-i9-signed",
+      "category": "vision",
+      "rows": [
+        516,
+        616,
+        1003
+      ],
+      "first_column": 2931,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.027448457620044886,
+      "energy": 0.23216643929481506,
+      "weighted_error": 0.027448457620044886,
+      "weighted_energy": 0.23216643929481506,
+      "signed_error_over_rms": -0.0033482125630085358,
+      "channel_bias_over_rms": 0.023189034201547932,
+      "seconds": 0.006528500001877546
+    },
+    {
+      "tensor": "model.visual.blocks.9.mlp.linear_fc2.weight",
+      "label": "d6-f11",
+      "category": "vision",
+      "rows": [
+        516,
+        616,
+        1003
+      ],
+      "first_column": 2931,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.02673066744436767,
+      "energy": 0.23216643929481506,
+      "weighted_error": 0.02673066744436767,
+      "weighted_energy": 0.23216643929481506,
+      "signed_error_over_rms": 0.00603542293706092,
+      "channel_bias_over_rms": 0.017567205738561884,
+      "seconds": 0.008883499998773914
+    },
+    {
+      "tensor": "model.visual.blocks.9.mlp.linear_fc2.weight",
+      "label": "d8-f7x7-add",
+      "category": "vision",
+      "rows": [
+        516,
+        616,
+        1003
+      ],
+      "first_column": 2931,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.028624253252631876,
+      "energy": 0.23216643929481506,
+      "weighted_error": 0.028624253252631876,
+      "weighted_energy": 0.23216643929481506,
+      "signed_error_over_rms": 0.0031309454140902044,
+      "channel_bias_over_rms": 0.020915523847244787,
+      "seconds": 0.010891699996136595
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "label": "frequency",
+      "category": "embedding",
+      "rows": [
+        406,
+        701,
+        966
+      ],
+      "first_column": 734,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.003268685479731706,
+      "energy": 0.023219548165798187,
+      "weighted_error": 0.003268685479731706,
+      "weighted_energy": 0.023219548165798187,
+      "signed_error_over_rms": 0.00010067058316924378,
+      "channel_bias_over_rms": 0.007155719418166923,
+      "seconds": 0.005880199998500757
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "label": "d5-i9-signed",
+      "category": "embedding",
+      "rows": [
+        406,
+        701,
+        966
+      ],
+      "first_column": 734,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.002870421647010138,
+      "energy": 0.023219548165798187,
+      "weighted_error": 0.002870421647010138,
+      "weighted_energy": 0.023219548165798187,
+      "signed_error_over_rms": 0.0015256404904209584,
+      "channel_bias_over_rms": 0.0044048114090169364,
+      "seconds": 0.010385599998699035
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "label": "d6-f11",
+      "category": "embedding",
+      "rows": [
+        406,
+        701,
+        966
+      ],
+      "first_column": 734,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.002671858698078483,
+      "energy": 0.023219548165798187,
+      "weighted_error": 0.002671858698078483,
+      "weighted_energy": 0.023219548165798187,
+      "signed_error_over_rms": 0.005243545021740739,
+      "channel_bias_over_rms": 0.009064439429718773,
+      "seconds": 0.01047909999761032
+    },
+    {
+      "tensor": "model.visual.patch_embed.proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "embedding",
+      "rows": [
+        406,
+        701,
+        966
+      ],
+      "first_column": 734,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.0032016835895180467,
+      "energy": 0.023219548165798187,
+      "weighted_error": 0.0032016835895180467,
+      "weighted_energy": 0.023219548165798187,
+      "signed_error_over_rms": 0.0172391038127016,
+      "channel_bias_over_rms": 0.023148599644484413,
+      "seconds": 0.016417899998486973
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "label": "frequency",
+      "category": "embedding",
+      "rows": [
+        654,
+        723,
+        1041
+      ],
+      "first_column": 470,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 2.1097907645380474,
+      "energy": 17.213748931884766,
+      "weighted_error": 2.1097907645380474,
+      "weighted_energy": 17.213748931884766,
+      "signed_error_over_rms": -0.013846349031898162,
+      "channel_bias_over_rms": 0.014574191536818987,
+      "seconds": 0.007093100000929553
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "label": "d5-i9-signed",
+      "category": "embedding",
+      "rows": [
+        654,
+        723,
+        1041
+      ],
+      "first_column": 470,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 2.100572028917668,
+      "energy": 17.213748931884766,
+      "weighted_error": 2.100572028917668,
+      "weighted_energy": 17.213748931884766,
+      "signed_error_over_rms": -0.00492143357932445,
+      "channel_bias_over_rms": 0.033516942617891635,
+      "seconds": 0.007429499994032085
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "label": "d6-f11",
+      "category": "embedding",
+      "rows": [
+        654,
+        723,
+        1041
+      ],
+      "first_column": 470,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 2.1584490595624466,
+      "energy": 17.213748931884766,
+      "weighted_error": 2.1584490595624466,
+      "weighted_energy": 17.213748931884766,
+      "signed_error_over_rms": 0.0024446141168253826,
+      "channel_bias_over_rms": 0.012949180803901103,
+      "seconds": 0.00640170000406215
+    },
+    {
+      "tensor": "model.visual.pos_embed.weight",
+      "label": "d8-f7x7-add",
+      "category": "embedding",
+      "rows": [
+        654,
+        723,
+        1041
+      ],
+      "first_column": 470,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 2.743258433958318,
+      "energy": 17.213748931884766,
+      "weighted_error": 2.743258433958318,
+      "weighted_energy": 17.213748931884766,
+      "signed_error_over_rms": -0.005902205454932738,
+      "channel_bias_over_rms": 0.006306472719107725,
+      "seconds": 0.013867900001059752
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "label": "frequency",
+      "category": "multi-token-prediction",
+      "rows": [
+        280,
+        1611,
+        2116
+      ],
+      "first_column": 1235,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.005129817509656576,
+      "energy": 0.03830108419060707,
+      "weighted_error": 0.005129817509656576,
+      "weighted_energy": 0.03830108419060707,
+      "signed_error_over_rms": -0.009997163449116657,
+      "channel_bias_over_rms": 0.010063756024766862,
+      "seconds": 0.008683499996550381
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "label": "d5-i9-signed",
+      "category": "multi-token-prediction",
+      "rows": [
+        280,
+        1611,
+        2116
+      ],
+      "first_column": 1235,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.004385499243868551,
+      "energy": 0.03830108419060707,
+      "weighted_error": 0.004385499243868551,
+      "weighted_energy": 0.03830108419060707,
+      "signed_error_over_rms": -0.008345242252220197,
+      "channel_bias_over_rms": 0.015418157813991449,
+      "seconds": 0.008279400004539639
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "label": "d6-f11",
+      "category": "multi-token-prediction",
+      "rows": [
+        280,
+        1611,
+        2116
+      ],
+      "first_column": 1235,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.004656257250567475,
+      "energy": 0.03830108419060707,
+      "weighted_error": 0.004656257250567475,
+      "weighted_energy": 0.03830108419060707,
+      "signed_error_over_rms": -0.009420341932043289,
+      "channel_bias_over_rms": 0.013936118239463727,
+      "seconds": 0.00451670000620652
+    },
+    {
+      "tensor": "mtp.fc.weight",
+      "label": "d8-f7x7-add",
+      "category": "multi-token-prediction",
+      "rows": [
+        280,
+        1611,
+        2116
+      ],
+      "first_column": 1235,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.005054948477177875,
+      "energy": 0.03830108419060707,
+      "weighted_error": 0.005054948477177875,
+      "weighted_energy": 0.03830108419060707,
+      "signed_error_over_rms": -0.0019869029932704702,
+      "channel_bias_over_rms": 0.01721600820982392,
+      "seconds": 0.008272699997178279
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.down_proj.weight",
+      "label": "frequency",
+      "category": "multi-token-prediction",
+      "rows": [
+        1394,
+        1818,
+        1905
+      ],
+      "first_column": 3031,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.017481180911904204,
+      "energy": 0.13257074356079102,
+      "weighted_error": 0.017481180911904204,
+      "weighted_energy": 0.13257074356079102,
+      "signed_error_over_rms": -0.01496655077351097,
+      "channel_bias_over_rms": 0.015936477886603562,
+      "seconds": 0.0038656999968225136
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.down_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "multi-token-prediction",
+      "rows": [
+        1394,
+        1818,
+        1905
+      ],
+      "first_column": 3031,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.016069351739037785,
+      "energy": 0.13257074356079102,
+      "weighted_error": 0.016069351739037785,
+      "weighted_energy": 0.13257074356079102,
+      "signed_error_over_rms": -0.0022265281902047627,
+      "channel_bias_over_rms": 0.006949492293560191,
+      "seconds": 0.005249100002401974
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.down_proj.weight",
+      "label": "d6-f11",
+      "category": "multi-token-prediction",
+      "rows": [
+        1394,
+        1818,
+        1905
+      ],
+      "first_column": 3031,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.0155361991841668,
+      "energy": 0.13257074356079102,
+      "weighted_error": 0.0155361991841668,
+      "weighted_energy": 0.13257074356079102,
+      "signed_error_over_rms": -0.011259303003598706,
+      "channel_bias_over_rms": 0.015079899200750087,
+      "seconds": 0.006975800002692267
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.down_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "multi-token-prediction",
+      "rows": [
+        1394,
+        1818,
+        1905
+      ],
+      "first_column": 3031,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.017068041359451825,
+      "energy": 0.13257074356079102,
+      "weighted_error": 0.017068041359451825,
+      "weighted_energy": 0.13257074356079102,
+      "signed_error_over_rms": -0.0015836457299569652,
+      "channel_bias_over_rms": 0.023602229701817978,
+      "seconds": 0.017232699996384326
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.gate_proj.weight",
+      "label": "frequency",
+      "category": "multi-token-prediction",
+      "rows": [
+        2792,
+        3913,
+        6909
+      ],
+      "first_column": 1435,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.04072357698445117,
+      "energy": 0.30272024869918823,
+      "weighted_error": 0.04072357698445117,
+      "weighted_energy": 0.30272024869918823,
+      "signed_error_over_rms": 0.0046441148473659035,
+      "channel_bias_over_rms": 0.011739836639604921,
+      "seconds": 0.004551700003503356
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.gate_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "multi-token-prediction",
+      "rows": [
+        2792,
+        3913,
+        6909
+      ],
+      "first_column": 1435,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03579431939127531,
+      "energy": 0.30272024869918823,
+      "weighted_error": 0.03579431939127531,
+      "weighted_energy": 0.30272024869918823,
+      "signed_error_over_rms": 0.013191936577748996,
+      "channel_bias_over_rms": 0.016575081395777586,
+      "seconds": 0.008590299999923445
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.gate_proj.weight",
+      "label": "d6-f11",
+      "category": "multi-token-prediction",
+      "rows": [
+        2792,
+        3913,
+        6909
+      ],
+      "first_column": 1435,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03424807527705344,
+      "energy": 0.30272024869918823,
+      "weighted_error": 0.03424807527705344,
+      "weighted_energy": 0.30272024869918823,
+      "signed_error_over_rms": -0.004819793625918008,
+      "channel_bias_over_rms": 0.005391378915490402,
+      "seconds": 0.005248999994364567
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.gate_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "multi-token-prediction",
+      "rows": [
+        2792,
+        3913,
+        6909
+      ],
+      "first_column": 1435,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.040611394532181266,
+      "energy": 0.30272024869918823,
+      "weighted_error": 0.040611394532181266,
+      "weighted_energy": 0.30272024869918823,
+      "signed_error_over_rms": -0.004386002764418309,
+      "channel_bias_over_rms": 0.011748893040640971,
+      "seconds": 0.01802799999859417
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.up_proj.weight",
+      "label": "frequency",
+      "category": "multi-token-prediction",
+      "rows": [
+        3009,
+        6944,
+        7216
+      ],
+      "first_column": 97,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.028402042922971882,
+      "energy": 0.2047158032655716,
+      "weighted_error": 0.028402042922971882,
+      "weighted_energy": 0.2047158032655716,
+      "signed_error_over_rms": 0.007491809707027907,
+      "channel_bias_over_rms": 0.008469147507934814,
+      "seconds": 0.007275299998582341
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.up_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "multi-token-prediction",
+      "rows": [
+        3009,
+        6944,
+        7216
+      ],
+      "first_column": 97,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.02478015077067597,
+      "energy": 0.2047158032655716,
+      "weighted_error": 0.02478015077067597,
+      "weighted_energy": 0.2047158032655716,
+      "signed_error_over_rms": -0.021782504672226245,
+      "channel_bias_over_rms": 0.025235706470057236,
+      "seconds": 0.008236499998020008
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.up_proj.weight",
+      "label": "d6-f11",
+      "category": "multi-token-prediction",
+      "rows": [
+        3009,
+        6944,
+        7216
+      ],
+      "first_column": 97,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.02476492612184643,
+      "energy": 0.2047158032655716,
+      "weighted_error": 0.02476492612184643,
+      "weighted_energy": 0.2047158032655716,
+      "signed_error_over_rms": 0.00659937243937536,
+      "channel_bias_over_rms": 0.014089433206166724,
+      "seconds": 0.006347100003040396
+    },
+    {
+      "tensor": "mtp.layers.0.mlp.up_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "multi-token-prediction",
+      "rows": [
+        3009,
+        6944,
+        7216
+      ],
+      "first_column": 97,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.02745879387406548,
+      "energy": 0.2047158032655716,
+      "weighted_error": 0.02745879387406548,
+      "weighted_energy": 0.2047158032655716,
+      "signed_error_over_rms": 0.011434043223996581,
+      "channel_bias_over_rms": 0.012996332179893239,
+      "seconds": 0.01508520000061253
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.o_proj.weight",
+      "label": "frequency",
+      "category": "multi-token-prediction",
+      "rows": [
+        1156,
+        1814,
+        2172
+      ],
+      "first_column": 840,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03683458374526083,
+      "energy": 0.26176953315734863,
+      "weighted_error": 0.03683458374526083,
+      "weighted_energy": 0.26176953315734863,
+      "signed_error_over_rms": 0.013652607564144542,
+      "channel_bias_over_rms": 0.016003730051437355,
+      "seconds": 0.006195600006321911
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.o_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "multi-token-prediction",
+      "rows": [
+        1156,
+        1814,
+        2172
+      ],
+      "first_column": 840,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.03247200988353427,
+      "energy": 0.26176953315734863,
+      "weighted_error": 0.03247200988353427,
+      "weighted_energy": 0.26176953315734863,
+      "signed_error_over_rms": 0.01743131894625434,
+      "channel_bias_over_rms": 0.017556404391581792,
+      "seconds": 0.010594599996693432
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.o_proj.weight",
+      "label": "d6-f11",
+      "category": "multi-token-prediction",
+      "rows": [
+        1156,
+        1814,
+        2172
+      ],
+      "first_column": 840,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.030740558567685212,
+      "energy": 0.26176953315734863,
+      "weighted_error": 0.030740558567685212,
+      "weighted_energy": 0.26176953315734863,
+      "signed_error_over_rms": -0.00567905002148122,
+      "channel_bias_over_rms": 0.006484149043958823,
+      "seconds": 0.010895600004005246
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.o_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "multi-token-prediction",
+      "rows": [
+        1156,
+        1814,
+        2172
+      ],
+      "first_column": 840,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.0341773412922982,
+      "energy": 0.26176953315734863,
+      "weighted_error": 0.0341773412922982,
+      "weighted_energy": 0.26176953315734863,
+      "signed_error_over_rms": 0.002078174798983456,
+      "channel_bias_over_rms": 0.015338370942722371,
+      "seconds": 0.015309900001739152
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "label": "frequency",
+      "category": "multi-token-prediction",
+      "rows": [
+        2359,
+        3397,
+        3409
+      ],
+      "first_column": 282,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.055630280562297685,
+      "energy": 0.44599318504333496,
+      "weighted_error": 0.055630280562297685,
+      "weighted_energy": 0.44599318504333496,
+      "signed_error_over_rms": -0.0019294470057571913,
+      "channel_bias_over_rms": 0.004301065362364167,
+      "seconds": 0.003496999997878447
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "label": "d5-i9-signed",
+      "category": "multi-token-prediction",
+      "rows": [
+        2359,
+        3397,
+        3409
+      ],
+      "first_column": 282,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.05262840610402009,
+      "energy": 0.44599318504333496,
+      "weighted_error": 0.05262840610402009,
+      "weighted_energy": 0.44599318504333496,
+      "signed_error_over_rms": 0.008328071940665979,
+      "channel_bias_over_rms": 0.017176146098429518,
+      "seconds": 0.005590100001427345
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "label": "d6-f11",
+      "category": "multi-token-prediction",
+      "rows": [
+        2359,
+        3397,
+        3409
+      ],
+      "first_column": 282,
+      "weight_count": 1440,
+      "body_bytes": 360,
+      "error": 0.052001752270792616,
+      "energy": 0.44599318504333496,
+      "weighted_error": 0.052001752270792616,
+      "weighted_energy": 0.44599318504333496,
+      "signed_error_over_rms": -0.011938760833541484,
+      "channel_bias_over_rms": 0.022800963776477518,
+      "seconds": 0.00624200000311248
+    },
+    {
+      "tensor": "mtp.layers.0.self_attn.q_proj.weight",
+      "label": "d8-f7x7-add",
+      "category": "multi-token-prediction",
+      "rows": [
+        2359,
+        3397,
+        3409
+      ],
+      "first_column": 282,
+      "weight_count": 1440,
+      "body_bytes": 361,
+      "error": 0.057098369098592984,
+      "energy": 0.44599318504333496,
+      "weighted_error": 0.057098369098592984,
+      "weighted_energy": 0.44599318504333496,
+      "signed_error_over_rms": 0.0037661007589917597,
+      "channel_bias_over_rms": 0.007375973068839564,
+      "seconds": 0.016441400002804585
+    }
+  ],
+  "search_audit": {
+    "exact": {
+      "weighted_sse": 1220.33642578125,
+      "seconds": 0.03201370000169845
+    },
+    "beam": {
+      "weighted_sse": 1270.794921875,
+      "seconds": 0.001698799998848699
+    },
+    "coordinate": {
+      "weighted_sse": 1427.4912109375,
+      "seconds": 0.0026948000013362616
+    },
+    "residual": {
+      "weighted_sse": 1427.4912109375,
+      "seconds": 0.000953099995967932
+    }
+  },
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "calibration": {
+    "dataset": [
+      "HuggingFaceFW/fineweb-edu",
+      "sample-10BT",
+      "train"
+    ],
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "seed": 1729,
+    "sequences": 128,
+    "length": 512,
+    "sequential": false,
+    "format": "mxt-h2",
+    "scale": "e4m4",
+    "ratio": 2.0,
+    "method": "fast"
+  },
+  "seconds": 9.291253700001107,
+  "layouts": {
+    "d5-i9-signed": {
+      "dimension": 5,
+      "group": 40,
+      "widths": [
+        9
+      ],
+      "mode": "flat",
+      "scale_bits": 8,
+      "dtype": "i1"
+    },
+    "d6-f11": {
+      "dimension": 6,
+      "group": 48,
+      "widths": [
+        11
+      ],
+      "mode": "flat",
+      "scale_bits": 8,
+      "dtype": "f2"
+    },
+    "d8-f7x7-add": {
+      "dimension": 8,
+      "group": 32,
+      "widths": [
+        7,
+        7
+      ],
+      "mode": "additive",
+      "scale_bits": 8,
+      "dtype": "f2"
+    }
+  },
+  "settings": {
+    "stage": "screen",
+    "model": ".cache\\qwen35-4b-base",
+    "diagonal": "results\\model\\diagonal.npz",
+    "device": "cuda",
+    "objective": "mse",
+    "seed": 1729,
+    "training": 28000,
+    "iterations": 5,
+    "per_family": 6,
+    "labels": "d5-i9-signed,d6-f11,d8-f7x7-add",
+    "books": "results\\v072\\books-mse.json",
+    "output": "results\\v072\\screen-mse.json"
+  },
+  "peak_allocated_bytes": 55132160
+}

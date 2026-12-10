@@ -1,0 +1,871 @@
+{
+  "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+  "runtime": "llama.cpp b12977 Vulkan",
+  "stage": "tasks",
+  "results": {
+    "Q2_K": {
+      "results": {
+        "gsm8k": {
+          "name": "gsm8k",
+          "alias": "gsm8k",
+          "sample_len": 16,
+          "exact_match,strict-match": 0.375,
+          "exact_match_stderr,strict-match": 0.125,
+          "exact_match,flexible-extract": 0.375,
+          "exact_match_stderr,flexible-extract": 0.125
+        },
+        "humaneval": {
+          "alias": "humaneval",
+          "pass@1,none": 0.8125,
+          "wilson_ci95": [
+            0.5699111903802658,
+            0.9340840092857168
+          ],
+          "n-samples": 16,
+          "individual": {
+            "HumanEval/0": true,
+            "HumanEval/1": false,
+            "HumanEval/2": true,
+            "HumanEval/3": true,
+            "HumanEval/4": true,
+            "HumanEval/5": true,
+            "HumanEval/6": false,
+            "HumanEval/7": true,
+            "HumanEval/8": true,
+            "HumanEval/9": true,
+            "HumanEval/10": false,
+            "HumanEval/11": true,
+            "HumanEval/12": true,
+            "HumanEval/13": true,
+            "HumanEval/14": true,
+            "HumanEval/15": true
+          },
+          "generation_kwargs": {
+            "until": [
+              "\nclass",
+              "\ndef",
+              "\n#",
+              "\nif",
+              "\nprint"
+            ],
+            "max_gen_toks": 128,
+            "do_sample": false
+          }
+        }
+      },
+      "samples": {
+        "gsm8k": {
+          "0:strict-match": {
+            "prompt_hash": "269a69cb9333c818b8e89997b9ac137b4dcdc74ed8d835e9a8f78f5e924578c4",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "1:strict-match": {
+            "prompt_hash": "6c0fb1fde45d5346100444e0d623ec9f9d4a60e846f851777c56cdd97188aa24",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "2:strict-match": {
+            "prompt_hash": "068ff307c285a993f374cf09f193d6a609ab8cbfaa67ad5309c8382a4c6c6437",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "3:strict-match": {
+            "prompt_hash": "1ef5989fceb827446a02b2a04778d98fd2556e72cd2a7ab4c88e5a3d8d7c624d",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "4:strict-match": {
+            "prompt_hash": "4b51c5dc6f21a0ff4b87e7b129ed0ad1f76de2c580f4451e1faf95108c9d4bf2",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "5:strict-match": {
+            "prompt_hash": "327226a92f5e063636e3441874b445487fec11c4cf47d375a3becedc06678610",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "6:strict-match": {
+            "prompt_hash": "ecc4d475f6c593f5a02081d0b3b785f6ff8f6980f83766d2569a5eec2855fb6d",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "7:strict-match": {
+            "prompt_hash": "9ed650c9ebbaaf487990447fa5961d54c1a559772801df9e718d672ef4d1d1e9",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "8:strict-match": {
+            "prompt_hash": "673065e8da202cceaf4ccb169278aeee258bba6c4a7a0b84b9d71d562f3451d4",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "9:strict-match": {
+            "prompt_hash": "db3edd53dc4e7631b4b7539f26fd286b871381abd5becf88ebd19b5570f0a81f",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "10:strict-match": {
+            "prompt_hash": "ec22d74c42ee81a567cab26152f23c91353873272f324533ab0727e5bf5e47bb",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "11:strict-match": {
+            "prompt_hash": "58e904967ba28ee30ba7c53e7faf584aa269da4cecdfb366edfc43bbbb6eff09",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "12:strict-match": {
+            "prompt_hash": "38765c7abd473a2983353227912eb3eccd8f638ccf1099b2c06321739ef0b972",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "13:strict-match": {
+            "prompt_hash": "027f14b61521f6a7fee4cdd7dfbc901f0bbf992c30e6a081ab2708ca296629e2",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "14:strict-match": {
+            "prompt_hash": "3c58c5e8e0f33d815a3bdf615d158051b74ea8886c33df28ca8cf2f3d8000b3d",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "15:strict-match": {
+            "prompt_hash": "e38fbb12bc3b3996fff1a29cf04e9f83b1292b7c8c9a9f6be2c59a0b12151709",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "0:flexible-extract": {
+            "prompt_hash": "269a69cb9333c818b8e89997b9ac137b4dcdc74ed8d835e9a8f78f5e924578c4",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "1:flexible-extract": {
+            "prompt_hash": "6c0fb1fde45d5346100444e0d623ec9f9d4a60e846f851777c56cdd97188aa24",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "2:flexible-extract": {
+            "prompt_hash": "068ff307c285a993f374cf09f193d6a609ab8cbfaa67ad5309c8382a4c6c6437",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "3:flexible-extract": {
+            "prompt_hash": "1ef5989fceb827446a02b2a04778d98fd2556e72cd2a7ab4c88e5a3d8d7c624d",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "4:flexible-extract": {
+            "prompt_hash": "4b51c5dc6f21a0ff4b87e7b129ed0ad1f76de2c580f4451e1faf95108c9d4bf2",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "5:flexible-extract": {
+            "prompt_hash": "327226a92f5e063636e3441874b445487fec11c4cf47d375a3becedc06678610",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "6:flexible-extract": {
+            "prompt_hash": "ecc4d475f6c593f5a02081d0b3b785f6ff8f6980f83766d2569a5eec2855fb6d",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "7:flexible-extract": {
+            "prompt_hash": "9ed650c9ebbaaf487990447fa5961d54c1a559772801df9e718d672ef4d1d1e9",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "8:flexible-extract": {
+            "prompt_hash": "673065e8da202cceaf4ccb169278aeee258bba6c4a7a0b84b9d71d562f3451d4",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "9:flexible-extract": {
+            "prompt_hash": "db3edd53dc4e7631b4b7539f26fd286b871381abd5becf88ebd19b5570f0a81f",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "10:flexible-extract": {
+            "prompt_hash": "ec22d74c42ee81a567cab26152f23c91353873272f324533ab0727e5bf5e47bb",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "11:flexible-extract": {
+            "prompt_hash": "58e904967ba28ee30ba7c53e7faf584aa269da4cecdfb366edfc43bbbb6eff09",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "12:flexible-extract": {
+            "prompt_hash": "38765c7abd473a2983353227912eb3eccd8f638ccf1099b2c06321739ef0b972",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "13:flexible-extract": {
+            "prompt_hash": "027f14b61521f6a7fee4cdd7dfbc901f0bbf992c30e6a081ab2708ca296629e2",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "14:flexible-extract": {
+            "prompt_hash": "3c58c5e8e0f33d815a3bdf615d158051b74ea8886c33df28ca8cf2f3d8000b3d",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "15:flexible-extract": {
+            "prompt_hash": "e38fbb12bc3b3996fff1a29cf04e9f83b1292b7c8c9a9f6be2c59a0b12151709",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          }
+        }
+      },
+      "seconds": 127.21202269999776
+    },
+    "Q3_K": {
+      "results": {
+        "gsm8k": {
+          "name": "gsm8k",
+          "alias": "gsm8k",
+          "sample_len": 16,
+          "exact_match,strict-match": 0.3125,
+          "exact_match_stderr,strict-match": 0.11967838846954226,
+          "exact_match,flexible-extract": 0.375,
+          "exact_match_stderr,flexible-extract": 0.125
+        },
+        "humaneval": {
+          "alias": "humaneval",
+          "pass@1,none": 0.8125,
+          "wilson_ci95": [
+            0.5699111903802658,
+            0.9340840092857168
+          ],
+          "n-samples": 16,
+          "individual": {
+            "HumanEval/0": true,
+            "HumanEval/1": false,
+            "HumanEval/2": true,
+            "HumanEval/3": true,
+            "HumanEval/4": true,
+            "HumanEval/5": true,
+            "HumanEval/6": false,
+            "HumanEval/7": true,
+            "HumanEval/8": true,
+            "HumanEval/9": false,
+            "HumanEval/10": true,
+            "HumanEval/11": true,
+            "HumanEval/12": true,
+            "HumanEval/13": true,
+            "HumanEval/14": true,
+            "HumanEval/15": true
+          },
+          "generation_kwargs": {
+            "until": [
+              "\nclass",
+              "\ndef",
+              "\n#",
+              "\nif",
+              "\nprint"
+            ],
+            "max_gen_toks": 128,
+            "do_sample": false
+          }
+        }
+      },
+      "samples": {
+        "gsm8k": {
+          "0:strict-match": {
+            "prompt_hash": "269a69cb9333c818b8e89997b9ac137b4dcdc74ed8d835e9a8f78f5e924578c4",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "1:strict-match": {
+            "prompt_hash": "6c0fb1fde45d5346100444e0d623ec9f9d4a60e846f851777c56cdd97188aa24",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "2:strict-match": {
+            "prompt_hash": "068ff307c285a993f374cf09f193d6a609ab8cbfaa67ad5309c8382a4c6c6437",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "3:strict-match": {
+            "prompt_hash": "1ef5989fceb827446a02b2a04778d98fd2556e72cd2a7ab4c88e5a3d8d7c624d",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "4:strict-match": {
+            "prompt_hash": "4b51c5dc6f21a0ff4b87e7b129ed0ad1f76de2c580f4451e1faf95108c9d4bf2",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "5:strict-match": {
+            "prompt_hash": "327226a92f5e063636e3441874b445487fec11c4cf47d375a3becedc06678610",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "6:strict-match": {
+            "prompt_hash": "ecc4d475f6c593f5a02081d0b3b785f6ff8f6980f83766d2569a5eec2855fb6d",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "7:strict-match": {
+            "prompt_hash": "9ed650c9ebbaaf487990447fa5961d54c1a559772801df9e718d672ef4d1d1e9",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "8:strict-match": {
+            "prompt_hash": "673065e8da202cceaf4ccb169278aeee258bba6c4a7a0b84b9d71d562f3451d4",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "9:strict-match": {
+            "prompt_hash": "db3edd53dc4e7631b4b7539f26fd286b871381abd5becf88ebd19b5570f0a81f",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "10:strict-match": {
+            "prompt_hash": "ec22d74c42ee81a567cab26152f23c91353873272f324533ab0727e5bf5e47bb",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "11:strict-match": {
+            "prompt_hash": "58e904967ba28ee30ba7c53e7faf584aa269da4cecdfb366edfc43bbbb6eff09",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "12:strict-match": {
+            "prompt_hash": "38765c7abd473a2983353227912eb3eccd8f638ccf1099b2c06321739ef0b972",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "13:strict-match": {
+            "prompt_hash": "027f14b61521f6a7fee4cdd7dfbc901f0bbf992c30e6a081ab2708ca296629e2",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "14:strict-match": {
+            "prompt_hash": "3c58c5e8e0f33d815a3bdf615d158051b74ea8886c33df28ca8cf2f3d8000b3d",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "15:strict-match": {
+            "prompt_hash": "e38fbb12bc3b3996fff1a29cf04e9f83b1292b7c8c9a9f6be2c59a0b12151709",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "0:flexible-extract": {
+            "prompt_hash": "269a69cb9333c818b8e89997b9ac137b4dcdc74ed8d835e9a8f78f5e924578c4",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "1:flexible-extract": {
+            "prompt_hash": "6c0fb1fde45d5346100444e0d623ec9f9d4a60e846f851777c56cdd97188aa24",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "2:flexible-extract": {
+            "prompt_hash": "068ff307c285a993f374cf09f193d6a609ab8cbfaa67ad5309c8382a4c6c6437",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "3:flexible-extract": {
+            "prompt_hash": "1ef5989fceb827446a02b2a04778d98fd2556e72cd2a7ab4c88e5a3d8d7c624d",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "4:flexible-extract": {
+            "prompt_hash": "4b51c5dc6f21a0ff4b87e7b129ed0ad1f76de2c580f4451e1faf95108c9d4bf2",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "5:flexible-extract": {
+            "prompt_hash": "327226a92f5e063636e3441874b445487fec11c4cf47d375a3becedc06678610",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "6:flexible-extract": {
+            "prompt_hash": "ecc4d475f6c593f5a02081d0b3b785f6ff8f6980f83766d2569a5eec2855fb6d",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "7:flexible-extract": {
+            "prompt_hash": "9ed650c9ebbaaf487990447fa5961d54c1a559772801df9e718d672ef4d1d1e9",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "8:flexible-extract": {
+            "prompt_hash": "673065e8da202cceaf4ccb169278aeee258bba6c4a7a0b84b9d71d562f3451d4",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "9:flexible-extract": {
+            "prompt_hash": "db3edd53dc4e7631b4b7539f26fd286b871381abd5becf88ebd19b5570f0a81f",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "10:flexible-extract": {
+            "prompt_hash": "ec22d74c42ee81a567cab26152f23c91353873272f324533ab0727e5bf5e47bb",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "11:flexible-extract": {
+            "prompt_hash": "58e904967ba28ee30ba7c53e7faf584aa269da4cecdfb366edfc43bbbb6eff09",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "12:flexible-extract": {
+            "prompt_hash": "38765c7abd473a2983353227912eb3eccd8f638ccf1099b2c06321739ef0b972",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "13:flexible-extract": {
+            "prompt_hash": "027f14b61521f6a7fee4cdd7dfbc901f0bbf992c30e6a081ab2708ca296629e2",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "14:flexible-extract": {
+            "prompt_hash": "3c58c5e8e0f33d815a3bdf615d158051b74ea8886c33df28ca8cf2f3d8000b3d",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "15:flexible-extract": {
+            "prompt_hash": "e38fbb12bc3b3996fff1a29cf04e9f83b1292b7c8c9a9f6be2c59a0b12151709",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          }
+        }
+      },
+      "seconds": 76.79558220000035
+    },
+    "IQ2_S": {
+      "results": {
+        "gsm8k": {
+          "name": "gsm8k",
+          "alias": "gsm8k",
+          "sample_len": 16,
+          "exact_match,strict-match": 0.3125,
+          "exact_match_stderr,strict-match": 0.11967838846954226,
+          "exact_match,flexible-extract": 0.375,
+          "exact_match_stderr,flexible-extract": 0.125
+        },
+        "humaneval": {
+          "alias": "humaneval",
+          "pass@1,none": 0.5,
+          "wilson_ci95": [
+            0.27999563610326506,
+            0.720004363896735
+          ],
+          "n-samples": 16,
+          "individual": {
+            "HumanEval/0": false,
+            "HumanEval/1": false,
+            "HumanEval/2": true,
+            "HumanEval/3": false,
+            "HumanEval/4": true,
+            "HumanEval/5": false,
+            "HumanEval/6": false,
+            "HumanEval/7": true,
+            "HumanEval/8": true,
+            "HumanEval/9": false,
+            "HumanEval/10": true,
+            "HumanEval/11": false,
+            "HumanEval/12": true,
+            "HumanEval/13": true,
+            "HumanEval/14": false,
+            "HumanEval/15": true
+          },
+          "generation_kwargs": {
+            "until": [
+              "\nclass",
+              "\ndef",
+              "\n#",
+              "\nif",
+              "\nprint"
+            ],
+            "max_gen_toks": 128,
+            "do_sample": false
+          }
+        }
+      },
+      "samples": {
+        "gsm8k": {
+          "0:strict-match": {
+            "prompt_hash": "269a69cb9333c818b8e89997b9ac137b4dcdc74ed8d835e9a8f78f5e924578c4",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "1:strict-match": {
+            "prompt_hash": "6c0fb1fde45d5346100444e0d623ec9f9d4a60e846f851777c56cdd97188aa24",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "2:strict-match": {
+            "prompt_hash": "068ff307c285a993f374cf09f193d6a609ab8cbfaa67ad5309c8382a4c6c6437",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "3:strict-match": {
+            "prompt_hash": "1ef5989fceb827446a02b2a04778d98fd2556e72cd2a7ab4c88e5a3d8d7c624d",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "4:strict-match": {
+            "prompt_hash": "4b51c5dc6f21a0ff4b87e7b129ed0ad1f76de2c580f4451e1faf95108c9d4bf2",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "5:strict-match": {
+            "prompt_hash": "327226a92f5e063636e3441874b445487fec11c4cf47d375a3becedc06678610",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "6:strict-match": {
+            "prompt_hash": "ecc4d475f6c593f5a02081d0b3b785f6ff8f6980f83766d2569a5eec2855fb6d",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "7:strict-match": {
+            "prompt_hash": "9ed650c9ebbaaf487990447fa5961d54c1a559772801df9e718d672ef4d1d1e9",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "8:strict-match": {
+            "prompt_hash": "673065e8da202cceaf4ccb169278aeee258bba6c4a7a0b84b9d71d562f3451d4",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "9:strict-match": {
+            "prompt_hash": "db3edd53dc4e7631b4b7539f26fd286b871381abd5becf88ebd19b5570f0a81f",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "10:strict-match": {
+            "prompt_hash": "ec22d74c42ee81a567cab26152f23c91353873272f324533ab0727e5bf5e47bb",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "11:strict-match": {
+            "prompt_hash": "58e904967ba28ee30ba7c53e7faf584aa269da4cecdfb366edfc43bbbb6eff09",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "12:strict-match": {
+            "prompt_hash": "38765c7abd473a2983353227912eb3eccd8f638ccf1099b2c06321739ef0b972",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "13:strict-match": {
+            "prompt_hash": "027f14b61521f6a7fee4cdd7dfbc901f0bbf992c30e6a081ab2708ca296629e2",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "14:strict-match": {
+            "prompt_hash": "3c58c5e8e0f33d815a3bdf615d158051b74ea8886c33df28ca8cf2f3d8000b3d",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "15:strict-match": {
+            "prompt_hash": "e38fbb12bc3b3996fff1a29cf04e9f83b1292b7c8c9a9f6be2c59a0b12151709",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "0:flexible-extract": {
+            "prompt_hash": "269a69cb9333c818b8e89997b9ac137b4dcdc74ed8d835e9a8f78f5e924578c4",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "1:flexible-extract": {
+            "prompt_hash": "6c0fb1fde45d5346100444e0d623ec9f9d4a60e846f851777c56cdd97188aa24",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "2:flexible-extract": {
+            "prompt_hash": "068ff307c285a993f374cf09f193d6a609ab8cbfaa67ad5309c8382a4c6c6437",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "3:flexible-extract": {
+            "prompt_hash": "1ef5989fceb827446a02b2a04778d98fd2556e72cd2a7ab4c88e5a3d8d7c624d",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "4:flexible-extract": {
+            "prompt_hash": "4b51c5dc6f21a0ff4b87e7b129ed0ad1f76de2c580f4451e1faf95108c9d4bf2",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "5:flexible-extract": {
+            "prompt_hash": "327226a92f5e063636e3441874b445487fec11c4cf47d375a3becedc06678610",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "6:flexible-extract": {
+            "prompt_hash": "ecc4d475f6c593f5a02081d0b3b785f6ff8f6980f83766d2569a5eec2855fb6d",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "7:flexible-extract": {
+            "prompt_hash": "9ed650c9ebbaaf487990447fa5961d54c1a559772801df9e718d672ef4d1d1e9",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "8:flexible-extract": {
+            "prompt_hash": "673065e8da202cceaf4ccb169278aeee258bba6c4a7a0b84b9d71d562f3451d4",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "9:flexible-extract": {
+            "prompt_hash": "db3edd53dc4e7631b4b7539f26fd286b871381abd5becf88ebd19b5570f0a81f",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "10:flexible-extract": {
+            "prompt_hash": "ec22d74c42ee81a567cab26152f23c91353873272f324533ab0727e5bf5e47bb",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "11:flexible-extract": {
+            "prompt_hash": "58e904967ba28ee30ba7c53e7faf584aa269da4cecdfb366edfc43bbbb6eff09",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "12:flexible-extract": {
+            "prompt_hash": "38765c7abd473a2983353227912eb3eccd8f638ccf1099b2c06321739ef0b972",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "13:flexible-extract": {
+            "prompt_hash": "027f14b61521f6a7fee4cdd7dfbc901f0bbf992c30e6a081ab2708ca296629e2",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "14:flexible-extract": {
+            "prompt_hash": "3c58c5e8e0f33d815a3bdf615d158051b74ea8886c33df28ca8cf2f3d8000b3d",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "15:flexible-extract": {
+            "prompt_hash": "e38fbb12bc3b3996fff1a29cf04e9f83b1292b7c8c9a9f6be2c59a0b12151709",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          }
+        }
+      },
+      "seconds": 105.79527889999736
+    },
+    "IQ3_XXS": {
+      "results": {
+        "gsm8k": {
+          "name": "gsm8k",
+          "alias": "gsm8k",
+          "sample_len": 16,
+          "exact_match,strict-match": 0.5,
+          "exact_match_stderr,strict-match": 0.12909944487358055,
+          "exact_match,flexible-extract": 0.5,
+          "exact_match_stderr,flexible-extract": 0.12909944487358055
+        },
+        "humaneval": {
+          "alias": "humaneval",
+          "pass@1,none": 0.6875,
+          "wilson_ci95": [
+            0.44404355834741305,
+            0.8583535614521766
+          ],
+          "n-samples": 16,
+          "individual": {
+            "HumanEval/0": true,
+            "HumanEval/1": false,
+            "HumanEval/2": true,
+            "HumanEval/3": true,
+            "HumanEval/4": true,
+            "HumanEval/5": false,
+            "HumanEval/6": false,
+            "HumanEval/7": true,
+            "HumanEval/8": false,
+            "HumanEval/9": true,
+            "HumanEval/10": false,
+            "HumanEval/11": true,
+            "HumanEval/12": true,
+            "HumanEval/13": true,
+            "HumanEval/14": true,
+            "HumanEval/15": true
+          },
+          "generation_kwargs": {
+            "until": [
+              "\nclass",
+              "\ndef",
+              "\n#",
+              "\nif",
+              "\nprint"
+            ],
+            "max_gen_toks": 128,
+            "do_sample": false
+          }
+        }
+      },
+      "samples": {
+        "gsm8k": {
+          "0:strict-match": {
+            "prompt_hash": "269a69cb9333c818b8e89997b9ac137b4dcdc74ed8d835e9a8f78f5e924578c4",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "1:strict-match": {
+            "prompt_hash": "6c0fb1fde45d5346100444e0d623ec9f9d4a60e846f851777c56cdd97188aa24",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "2:strict-match": {
+            "prompt_hash": "068ff307c285a993f374cf09f193d6a609ab8cbfaa67ad5309c8382a4c6c6437",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "3:strict-match": {
+            "prompt_hash": "1ef5989fceb827446a02b2a04778d98fd2556e72cd2a7ab4c88e5a3d8d7c624d",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "4:strict-match": {
+            "prompt_hash": "4b51c5dc6f21a0ff4b87e7b129ed0ad1f76de2c580f4451e1faf95108c9d4bf2",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "5:strict-match": {
+            "prompt_hash": "327226a92f5e063636e3441874b445487fec11c4cf47d375a3becedc06678610",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "6:strict-match": {
+            "prompt_hash": "ecc4d475f6c593f5a02081d0b3b785f6ff8f6980f83766d2569a5eec2855fb6d",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "7:strict-match": {
+            "prompt_hash": "9ed650c9ebbaaf487990447fa5961d54c1a559772801df9e718d672ef4d1d1e9",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "8:strict-match": {
+            "prompt_hash": "673065e8da202cceaf4ccb169278aeee258bba6c4a7a0b84b9d71d562f3451d4",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "9:strict-match": {
+            "prompt_hash": "db3edd53dc4e7631b4b7539f26fd286b871381abd5becf88ebd19b5570f0a81f",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "10:strict-match": {
+            "prompt_hash": "ec22d74c42ee81a567cab26152f23c91353873272f324533ab0727e5bf5e47bb",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "11:strict-match": {
+            "prompt_hash": "58e904967ba28ee30ba7c53e7faf584aa269da4cecdfb366edfc43bbbb6eff09",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "12:strict-match": {
+            "prompt_hash": "38765c7abd473a2983353227912eb3eccd8f638ccf1099b2c06321739ef0b972",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "13:strict-match": {
+            "prompt_hash": "027f14b61521f6a7fee4cdd7dfbc901f0bbf992c30e6a081ab2708ca296629e2",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "14:strict-match": {
+            "prompt_hash": "3c58c5e8e0f33d815a3bdf615d158051b74ea8886c33df28ca8cf2f3d8000b3d",
+            "requests": 1,
+            "exact_match,strict-match": 0.0
+          },
+          "15:strict-match": {
+            "prompt_hash": "e38fbb12bc3b3996fff1a29cf04e9f83b1292b7c8c9a9f6be2c59a0b12151709",
+            "requests": 1,
+            "exact_match,strict-match": 1.0
+          },
+          "0:flexible-extract": {
+            "prompt_hash": "269a69cb9333c818b8e89997b9ac137b4dcdc74ed8d835e9a8f78f5e924578c4",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "1:flexible-extract": {
+            "prompt_hash": "6c0fb1fde45d5346100444e0d623ec9f9d4a60e846f851777c56cdd97188aa24",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "2:flexible-extract": {
+            "prompt_hash": "068ff307c285a993f374cf09f193d6a609ab8cbfaa67ad5309c8382a4c6c6437",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "3:flexible-extract": {
+            "prompt_hash": "1ef5989fceb827446a02b2a04778d98fd2556e72cd2a7ab4c88e5a3d8d7c624d",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "4:flexible-extract": {
+            "prompt_hash": "4b51c5dc6f21a0ff4b87e7b129ed0ad1f76de2c580f4451e1faf95108c9d4bf2",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "5:flexible-extract": {
+            "prompt_hash": "327226a92f5e063636e3441874b445487fec11c4cf47d375a3becedc06678610",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "6:flexible-extract": {
+            "prompt_hash": "ecc4d475f6c593f5a02081d0b3b785f6ff8f6980f83766d2569a5eec2855fb6d",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "7:flexible-extract": {
+            "prompt_hash": "9ed650c9ebbaaf487990447fa5961d54c1a559772801df9e718d672ef4d1d1e9",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "8:flexible-extract": {
+            "prompt_hash": "673065e8da202cceaf4ccb169278aeee258bba6c4a7a0b84b9d71d562f3451d4",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "9:flexible-extract": {
+            "prompt_hash": "db3edd53dc4e7631b4b7539f26fd286b871381abd5becf88ebd19b5570f0a81f",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "10:flexible-extract": {
+            "prompt_hash": "ec22d74c42ee81a567cab26152f23c91353873272f324533ab0727e5bf5e47bb",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          },
+          "11:flexible-extract": {
+            "prompt_hash": "58e904967ba28ee30ba7c53e7faf584aa269da4cecdfb366edfc43bbbb6eff09",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "12:flexible-extract": {
+            "prompt_hash": "38765c7abd473a2983353227912eb3eccd8f638ccf1099b2c06321739ef0b972",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "13:flexible-extract": {
+            "prompt_hash": "027f14b61521f6a7fee4cdd7dfbc901f0bbf992c30e6a081ab2708ca296629e2",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "14:flexible-extract": {
+            "prompt_hash": "3c58c5e8e0f33d815a3bdf615d158051b74ea8886c33df28ca8cf2f3d8000b3d",
+            "requests": 1,
+            "exact_match,flexible-extract": 0.0
+          },
+          "15:flexible-extract": {
+            "prompt_hash": "e38fbb12bc3b3996fff1a29cf04e9f83b1292b7c8c9a9f6be2c59a0b12151709",
+            "requests": 1,
+            "exact_match,flexible-extract": 1.0
+          }
+        }
+      },
+      "seconds": 99.57372749999922
+    }
+  }
+}

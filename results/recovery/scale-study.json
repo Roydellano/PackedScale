@@ -1,0 +1,3337 @@
+{
+  "settings": {
+    "model": ".cache/qwen35-4b-base",
+    "revision": "1001bb4d826a52d1f399e183466143f4da7b741b",
+    "output": "results\\recovery\\scale-study.json",
+    "match": "embed_tokens.weight$|layers.0.linear_attn.in_proj_qkv.weight$|layers.3.self_attn.o_proj.weight$|layers.15.mlp.down_proj.weight$|layers.31.mlp.gate_proj.weight$",
+    "rows": 4,
+    "group": 2,
+    "device": "cpu",
+    "method": "fast"
+  },
+  "records": [
+    {
+      "name": "model.language_model.embed_tokens.weight",
+      "rows": 4,
+      "training_columns": 1280,
+      "measurements": {
+        "e8m0:1.25": {
+          "nmse": 0.17143364756151283,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e8m0:1.5": {
+          "nmse": 0.15815257144399394,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e8m0:1.41421": {
+          "nmse": 0.16123748185285508,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e8m0:2": {
+          "nmse": 0.1574606224035518,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e8m0:2.82843": {
+          "nmse": 0.16068421023145862,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e8m0:3": {
+          "nmse": 0.16400461449547535,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e8m0:4": {
+          "nmse": 0.18349047570276555,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e8m0:6": {
+          "nmse": 0.18842742960414607,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e8m0:8": {
+          "nmse": 0.19852639695882512,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e8m0:tensor:1": {
+          "nmse": 0.1574606224035518,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e8m0:channel:2": {
+          "nmse": 0.15836181129598753,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.8284271247461903,
+            2.8284271247461903
+          ]
+        },
+        "e8m0:channel:1": {
+          "nmse": 0.1577039373158967,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.8284271247461903
+          ]
+        },
+        "e5m3:1.25": {
+          "nmse": 0.16475885141603794,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e5m3:1.5": {
+          "nmse": 0.14887776708290604,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e5m3:1.41421": {
+          "nmse": 0.15319203639277804,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e5m3:2": {
+          "nmse": 0.14204860919305834,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:2.82843": {
+          "nmse": 0.15182189522126863,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e5m3:3": {
+          "nmse": 0.1534458368323573,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e5m3:4": {
+          "nmse": 0.16854965835833932,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e5m3:6": {
+          "nmse": 0.18259896526830474,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e5m3:8": {
+          "nmse": 0.18674868688827498,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e5m3:tensor:1": {
+          "nmse": 0.14204860919305834,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:channel:2": {
+          "nmse": 0.1436928762825411,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.8284271247461903,
+            2.8284271247461903
+          ]
+        },
+        "e5m3:channel:1": {
+          "nmse": 0.14211687306866647,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            3.0
+          ]
+        },
+        "e4m4:1.25": {
+          "nmse": 0.1652432286065894,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e4m4:1.5": {
+          "nmse": 0.14888061656419818,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e4m4:1.41421": {
+          "nmse": 0.1532826221302141,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e4m4:2": {
+          "nmse": 0.1421579976137734,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:2.82843": {
+          "nmse": 0.15191777696459413,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e4m4:3": {
+          "nmse": 0.1534263505358126,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e4m4:4": {
+          "nmse": 0.1678516714847078,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e4m4:6": {
+          "nmse": 0.18265295576561746,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e4m4:8": {
+          "nmse": 0.18725253306081466,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e4m4:tensor:1": {
+          "nmse": 0.1421579976137734,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:channel:2": {
+          "nmse": 0.1436536009792598,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.8284271247461903,
+            2.8284271247461903
+          ]
+        },
+        "e4m4:channel:1": {
+          "nmse": 0.1422259498273652,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            3.0
+          ]
+        },
+        "log8:1.25": {
+          "nmse": 0.1651197674543947,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "log8:1.5": {
+          "nmse": 0.1489376968378552,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "log8:1.41421": {
+          "nmse": 0.1532252699994507,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "log8:2": {
+          "nmse": 0.14186911581463404,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:2.82843": {
+          "nmse": 0.15172975962291166,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "log8:3": {
+          "nmse": 0.15343410291736714,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "log8:4": {
+          "nmse": 0.16842779399667185,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "log8:6": {
+          "nmse": 0.18321736288780985,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "log8:8": {
+          "nmse": 0.18711351433164572,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "log8:tensor:1": {
+          "nmse": 0.14186911581463404,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:channel:2": {
+          "nmse": 0.1433845959108049,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.8284271247461903,
+            2.8284271247461903
+          ]
+        },
+        "log8:channel:1": {
+          "nmse": 0.1418917576561265,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            3.0
+          ]
+        },
+        "learned:1.25": {
+          "nmse": 0.16684637006820627,
+          "serialized_bytes": 2453,
+          "metadata_bytes": 1173,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "learned:1.5": {
+          "nmse": 0.14984202946969724,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "learned:1.41421": {
+          "nmse": 0.15426550752336163,
+          "serialized_bytes": 2467,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "learned:2": {
+          "nmse": 0.14351520443367843,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:2.82843": {
+          "nmse": 0.15343793271448078,
+          "serialized_bytes": 2467,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "learned:3": {
+          "nmse": 0.1549655303219658,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "learned:4": {
+          "nmse": 0.17120414109072613,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "learned:6": {
+          "nmse": 0.1906147235303228,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "learned:8": {
+          "nmse": 0.19387322465540513,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "learned:tensor:1": {
+          "nmse": 0.14351520443367843,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:channel:2": {
+          "nmse": 0.14528980690066212,
+          "serialized_bytes": 2469,
+          "metadata_bytes": 1189,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.8284271247461903,
+            2.8284271247461903
+          ]
+        },
+        "learned:channel:1": {
+          "nmse": 0.14378222754562495,
+          "serialized_bytes": 2455,
+          "metadata_bytes": 1175,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            3.0
+          ]
+        },
+        "mxt-h1.8": {
+          "nmse": 0.17279332505141393,
+          "serialized_bytes": 1277,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h1.9": {
+          "nmse": 0.16874539941914987,
+          "serialized_bytes": 1341,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2": {
+          "nmse": 0.1421579976137734,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.05": {
+          "nmse": 0.13265381000866794,
+          "serialized_bytes": 1438,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.3": {
+          "nmse": 0.10335257409349281,
+          "serialized_bytes": 1597,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.8": {
+          "nmse": 0.07841668415368779,
+          "serialized_bytes": 1917,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        }
+      }
+    },
+    {
+      "name": "model.language_model.layers.15.mlp.down_proj.weight",
+      "rows": 4,
+      "training_columns": 4600,
+      "measurements": {
+        "e8m0:1.25": {
+          "nmse": 0.20349130357855996,
+          "serialized_bytes": 4764,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e8m0:1.5": {
+          "nmse": 0.18418937299606655,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e8m0:1.41421": {
+          "nmse": 0.18964700975937535,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e8m0:2": {
+          "nmse": 0.17077664781176113,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e8m0:2.82843": {
+          "nmse": 0.17173009441184722,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e8m0:3": {
+          "nmse": 0.172679855069734,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e8m0:4": {
+          "nmse": 0.18787510283552983,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e8m0:6": {
+          "nmse": 0.1947389802582018,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e8m0:8": {
+          "nmse": 0.2148462667019614,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e8m0:tensor:1": {
+          "nmse": 0.172679855069734,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e8m0:channel:2": {
+          "nmse": 0.17023248530190663,
+          "serialized_bytes": 4780,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            3.0,
+            3.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e8m0:channel:1": {
+          "nmse": 0.16844695529791764,
+          "serialized_bytes": 4766,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            3.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e5m3:1.25": {
+          "nmse": 0.18652077388099986,
+          "serialized_bytes": 4764,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e5m3:1.5": {
+          "nmse": 0.16969061498226592,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e5m3:1.41421": {
+          "nmse": 0.17448519303063095,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e5m3:2": {
+          "nmse": 0.1578379449784935,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:2.82843": {
+          "nmse": 0.15983183531160353,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e5m3:3": {
+          "nmse": 0.15989329959337872,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e5m3:4": {
+          "nmse": 0.1717383950287379,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e5m3:6": {
+          "nmse": 0.18826439358898966,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e5m3:8": {
+          "nmse": 0.1972257069212286,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e5m3:tensor:1": {
+          "nmse": 0.15983183531160353,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e5m3:channel:2": {
+          "nmse": 0.15701490327553533,
+          "serialized_bytes": 4780,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            3.0,
+            3.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e5m3:channel:1": {
+          "nmse": 0.15541090331861485,
+          "serialized_bytes": 4766,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            3.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e4m4:1.25": {
+          "nmse": 0.18698412591424723,
+          "serialized_bytes": 4764,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e4m4:1.5": {
+          "nmse": 0.16999919893548518,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e4m4:1.41421": {
+          "nmse": 0.1748910591522794,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e4m4:2": {
+          "nmse": 0.15804763298814611,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:2.82843": {
+          "nmse": 0.16006277045563108,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e4m4:3": {
+          "nmse": 0.1604774795649969,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e4m4:4": {
+          "nmse": 0.17183430401579,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e4m4:6": {
+          "nmse": 0.18796624324829786,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e4m4:8": {
+          "nmse": 0.1967904732650436,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e4m4:tensor:1": {
+          "nmse": 0.1604774795649969,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e4m4:channel:2": {
+          "nmse": 0.157417806331993,
+          "serialized_bytes": 4780,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            3.0,
+            3.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e4m4:channel:1": {
+          "nmse": 0.1557100125983752,
+          "serialized_bytes": 4766,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            3.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "log8:1.25": {
+          "nmse": 0.1864386618526358,
+          "serialized_bytes": 4764,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "log8:1.5": {
+          "nmse": 0.16954963328859382,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "log8:1.41421": {
+          "nmse": 0.17438470218560434,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "log8:2": {
+          "nmse": 0.15779383677052994,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:2.82843": {
+          "nmse": 0.15984671495792424,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "log8:3": {
+          "nmse": 0.16004492277591514,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "log8:4": {
+          "nmse": 0.17189731429193494,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "log8:6": {
+          "nmse": 0.1884697631667739,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "log8:8": {
+          "nmse": 0.19730279195450354,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "log8:tensor:1": {
+          "nmse": 0.15984671495792424,
+          "serialized_bytes": 4778,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "log8:channel:2": {
+          "nmse": 0.1571593728578453,
+          "serialized_bytes": 4780,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            3.0,
+            3.0,
+            2.0,
+            2.0
+          ]
+        },
+        "log8:channel:1": {
+          "nmse": 0.1555494757969335,
+          "serialized_bytes": 4766,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            3.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "learned:1.25": {
+          "nmse": 0.18973161058431726,
+          "serialized_bytes": 5813,
+          "metadata_bytes": 1173,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "learned:1.5": {
+          "nmse": 0.17149076571835048,
+          "serialized_bytes": 5812,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "learned:1.41421": {
+          "nmse": 0.17677628279027094,
+          "serialized_bytes": 5827,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "learned:2": {
+          "nmse": 0.1588636414853131,
+          "serialized_bytes": 5812,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:2.82843": {
+          "nmse": 0.16318321719321469,
+          "serialized_bytes": 5827,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "learned:3": {
+          "nmse": 0.1639144063359993,
+          "serialized_bytes": 5812,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "learned:4": {
+          "nmse": 0.175986120095048,
+          "serialized_bytes": 5812,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "learned:6": {
+          "nmse": 0.1920600658451759,
+          "serialized_bytes": 5812,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "learned:8": {
+          "nmse": 0.20181823849674674,
+          "serialized_bytes": 5812,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "learned:tensor:1": {
+          "nmse": 0.16318321719321469,
+          "serialized_bytes": 5827,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "learned:channel:2": {
+          "nmse": 0.15910455456284195,
+          "serialized_bytes": 5829,
+          "metadata_bytes": 1189,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            3.0,
+            3.0,
+            2.0,
+            2.0
+          ]
+        },
+        "learned:channel:1": {
+          "nmse": 0.15665529162690803,
+          "serialized_bytes": 5815,
+          "metadata_bytes": 1175,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            3.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "mxt-h1.8": {
+          "nmse": 0.19263008770619403,
+          "serialized_bytes": 4301,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h1.9": {
+          "nmse": 0.18550045409482385,
+          "serialized_bytes": 4533,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2": {
+          "nmse": 0.15804763298814611,
+          "serialized_bytes": 4763,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.05": {
+          "nmse": 0.14669906817765352,
+          "serialized_bytes": 4882,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.3": {
+          "nmse": 0.119585534308901,
+          "serialized_bytes": 5461,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.8": {
+          "nmse": 0.0975399382130485,
+          "serialized_bytes": 6621,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        }
+      }
+    },
+    {
+      "name": "model.language_model.layers.31.mlp.gate_proj.weight",
+      "rows": 4,
+      "training_columns": 1280,
+      "measurements": {
+        "e8m0:1.25": {
+          "nmse": 0.15669558092985797,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e8m0:1.5": {
+          "nmse": 0.14506823354557916,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e8m0:1.41421": {
+          "nmse": 0.1473716239341311,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e8m0:2": {
+          "nmse": 0.1507942299516632,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e8m0:2.82843": {
+          "nmse": 0.1551114378378175,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e8m0:3": {
+          "nmse": 0.15776172671518243,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e8m0:4": {
+          "nmse": 0.17977169815683167,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e8m0:6": {
+          "nmse": 0.17242642556370974,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e8m0:8": {
+          "nmse": 0.18807960602054885,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e8m0:tensor:1": {
+          "nmse": 0.14506823354557916,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e8m0:channel:2": {
+          "nmse": 0.1458843019325615,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            1.5,
+            1.5,
+            2.0,
+            2.0
+          ]
+        },
+        "e8m0:channel:1": {
+          "nmse": 0.14506623092377063,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e5m3:1.25": {
+          "nmse": 0.14767166536491277,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e5m3:1.5": {
+          "nmse": 0.13687054810874638,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e5m3:1.41421": {
+          "nmse": 0.13926075586972475,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e5m3:2": {
+          "nmse": 0.13671899031609497,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:2.82843": {
+          "nmse": 0.14901726828502312,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e5m3:3": {
+          "nmse": 0.15043330430712148,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e5m3:4": {
+          "nmse": 0.1625276145961562,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e5m3:6": {
+          "nmse": 0.16784204092961832,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e5m3:8": {
+          "nmse": 0.16961734658388308,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e5m3:tensor:1": {
+          "nmse": 0.13671899031609497,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:channel:2": {
+          "nmse": 0.1361605091592368,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            1.5,
+            1.5,
+            2.0,
+            2.0
+          ]
+        },
+        "e5m3:channel:1": {
+          "nmse": 0.1357328242392493,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e4m4:1.25": {
+          "nmse": 0.14784668355914163,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e4m4:1.5": {
+          "nmse": 0.13676142086566354,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e4m4:1.41421": {
+          "nmse": 0.13936365861847272,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e4m4:2": {
+          "nmse": 0.13680576016414336,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:2.82843": {
+          "nmse": 0.14865030847062602,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e4m4:3": {
+          "nmse": 0.15031328780795467,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e4m4:4": {
+          "nmse": 0.1616449199203325,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e4m4:6": {
+          "nmse": 0.16745139669034745,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e4m4:8": {
+          "nmse": 0.17023760686341805,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e4m4:tensor:1": {
+          "nmse": 0.13680576016414336,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:channel:2": {
+          "nmse": 0.13607862070184676,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            1.5,
+            1.5,
+            2.0,
+            2.0
+          ]
+        },
+        "e4m4:channel:1": {
+          "nmse": 0.13564060976315892,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "log8:1.25": {
+          "nmse": 0.14744595763009155,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "log8:1.5": {
+          "nmse": 0.1368511968560776,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "log8:1.41421": {
+          "nmse": 0.13934883525133046,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "log8:2": {
+          "nmse": 0.1367967714344829,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:2.82843": {
+          "nmse": 0.14890735303853106,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "log8:3": {
+          "nmse": 0.15079678380921496,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "log8:4": {
+          "nmse": 0.16210586584156308,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "log8:6": {
+          "nmse": 0.16793657564820838,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "log8:8": {
+          "nmse": 0.1694735448645981,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "log8:tensor:1": {
+          "nmse": 0.1367967714344829,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:channel:2": {
+          "nmse": 0.1361275105012382,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            1.5,
+            1.5,
+            2.0,
+            2.0
+          ]
+        },
+        "log8:channel:1": {
+          "nmse": 0.13576811910557354,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "learned:1.25": {
+          "nmse": 0.14876519715252884,
+          "serialized_bytes": 2453,
+          "metadata_bytes": 1173,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "learned:1.5": {
+          "nmse": 0.1375305859218531,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "learned:1.41421": {
+          "nmse": 0.14022454559213468,
+          "serialized_bytes": 2467,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "learned:2": {
+          "nmse": 0.1384173055345449,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:2.82843": {
+          "nmse": 0.15043259772788165,
+          "serialized_bytes": 2467,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "learned:3": {
+          "nmse": 0.15216986866867285,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "learned:4": {
+          "nmse": 0.16582245238286486,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "learned:6": {
+          "nmse": 0.1726036087202352,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "learned:8": {
+          "nmse": 0.1732673025456265,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "learned:tensor:1": {
+          "nmse": 0.1384173055345449,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:channel:2": {
+          "nmse": 0.13726828469415603,
+          "serialized_bytes": 2469,
+          "metadata_bytes": 1189,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            1.5,
+            1.5,
+            2.0,
+            2.0
+          ]
+        },
+        "learned:channel:1": {
+          "nmse": 0.13715891364544971,
+          "serialized_bytes": 2455,
+          "metadata_bytes": 1175,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "mxt-h1.8": {
+          "nmse": 0.16153069224983102,
+          "serialized_bytes": 1277,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h1.9": {
+          "nmse": 0.15823109120156031,
+          "serialized_bytes": 1341,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2": {
+          "nmse": 0.13680576016414336,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.05": {
+          "nmse": 0.12759085236694956,
+          "serialized_bytes": 1438,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.3": {
+          "nmse": 0.09690539808681775,
+          "serialized_bytes": 1597,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.8": {
+          "nmse": 0.06810829100828142,
+          "serialized_bytes": 1917,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        }
+      }
+    },
+    {
+      "name": "model.language_model.layers.0.linear_attn.in_proj_qkv.weight",
+      "rows": 4,
+      "training_columns": 1280,
+      "measurements": {
+        "e8m0:1.25": {
+          "nmse": 0.1663002284588685,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e8m0:1.5": {
+          "nmse": 0.15400186502721913,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e8m0:1.41421": {
+          "nmse": 0.15683116186744797,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e8m0:2": {
+          "nmse": 0.1509059182665935,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e8m0:2.82843": {
+          "nmse": 0.16349638251012694,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e8m0:3": {
+          "nmse": 0.1663561229202909,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e8m0:4": {
+          "nmse": 0.1793203423062907,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e8m0:6": {
+          "nmse": 0.18504959051536754,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e8m0:8": {
+          "nmse": 0.19448756477071716,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e8m0:tensor:1": {
+          "nmse": 0.1509059182665935,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e8m0:channel:2": {
+          "nmse": 0.15076446836775803,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            1.5,
+            1.5,
+            2.0,
+            2.0
+          ]
+        },
+        "e8m0:channel:1": {
+          "nmse": 0.15062104107052315,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            1.5,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e5m3:1.25": {
+          "nmse": 0.15835060902209044,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e5m3:1.5": {
+          "nmse": 0.1448378428417833,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e5m3:1.41421": {
+          "nmse": 0.14829223844538425,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e5m3:2": {
+          "nmse": 0.14124286663843474,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:2.82843": {
+          "nmse": 0.15181435216607897,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e5m3:3": {
+          "nmse": 0.15330002042200003,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e5m3:4": {
+          "nmse": 0.1666849642741074,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e5m3:6": {
+          "nmse": 0.17848208604857452,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e5m3:8": {
+          "nmse": 0.18162272613260608,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e5m3:tensor:1": {
+          "nmse": 0.14124286663843474,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:channel:2": {
+          "nmse": 0.14124286663843474,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e5m3:channel:1": {
+          "nmse": 0.14124286663843474,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e4m4:1.25": {
+          "nmse": 0.15872270596589336,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e4m4:1.5": {
+          "nmse": 0.14496195754798424,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e4m4:1.41421": {
+          "nmse": 0.1486948375683621,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e4m4:2": {
+          "nmse": 0.1417933413961815,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:2.82843": {
+          "nmse": 0.1522214405556045,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e4m4:3": {
+          "nmse": 0.15358173378063136,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e4m4:4": {
+          "nmse": 0.16671792091409704,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e4m4:6": {
+          "nmse": 0.17766900042465042,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e4m4:8": {
+          "nmse": 0.18121571162873418,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e4m4:tensor:1": {
+          "nmse": 0.1417933413961815,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:channel:2": {
+          "nmse": 0.1417933413961815,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e4m4:channel:1": {
+          "nmse": 0.1417933413961815,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "log8:1.25": {
+          "nmse": 0.15829183054393334,
+          "serialized_bytes": 1404,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "log8:1.5": {
+          "nmse": 0.14477809245118892,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "log8:1.41421": {
+          "nmse": 0.14836218972021298,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "log8:2": {
+          "nmse": 0.14091008545798842,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:2.82843": {
+          "nmse": 0.15140656133175684,
+          "serialized_bytes": 1418,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "log8:3": {
+          "nmse": 0.1533064117378057,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "log8:4": {
+          "nmse": 0.166984060136822,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "log8:6": {
+          "nmse": 0.17837705946404142,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "log8:8": {
+          "nmse": 0.1816037898311939,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "log8:tensor:1": {
+          "nmse": 0.14091008545798842,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:channel:2": {
+          "nmse": 0.14091008545798842,
+          "serialized_bytes": 1420,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "log8:channel:1": {
+          "nmse": 0.14091008545798842,
+          "serialized_bytes": 1406,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "learned:1.25": {
+          "nmse": 0.15974431817101964,
+          "serialized_bytes": 2453,
+          "metadata_bytes": 1173,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "learned:1.5": {
+          "nmse": 0.14541512983137372,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "learned:1.41421": {
+          "nmse": 0.14914852187646008,
+          "serialized_bytes": 2467,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "learned:2": {
+          "nmse": 0.14266731420961742,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:2.82843": {
+          "nmse": 0.15578964529887104,
+          "serialized_bytes": 2467,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "learned:3": {
+          "nmse": 0.1581150261936609,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "learned:4": {
+          "nmse": 0.17240705930018096,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "learned:6": {
+          "nmse": 0.1838848918986814,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "learned:8": {
+          "nmse": 0.18632647406366312,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "learned:tensor:1": {
+          "nmse": 0.14266731420961742,
+          "serialized_bytes": 2452,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:channel:2": {
+          "nmse": 0.14266731420961742,
+          "serialized_bytes": 2469,
+          "metadata_bytes": 1189,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "learned:channel:1": {
+          "nmse": 0.14252071399711605,
+          "serialized_bytes": 2455,
+          "metadata_bytes": 1175,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            1.5
+          ]
+        },
+        "mxt-h1.8": {
+          "nmse": 0.16936269127326464,
+          "serialized_bytes": 1277,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h1.9": {
+          "nmse": 0.16442535816649856,
+          "serialized_bytes": 1341,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2": {
+          "nmse": 0.1417933413961815,
+          "serialized_bytes": 1403,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.05": {
+          "nmse": 0.1323375211202775,
+          "serialized_bytes": 1438,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.3": {
+          "nmse": 0.10032461099507285,
+          "serialized_bytes": 1597,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.8": {
+          "nmse": 0.07647062792722036,
+          "serialized_bytes": 1917,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        }
+      }
+    },
+    {
+      "name": "model.language_model.layers.3.self_attn.o_proj.weight",
+      "rows": 4,
+      "training_columns": 2040,
+      "measurements": {
+        "e8m0:1.25": {
+          "nmse": 0.20043926986716445,
+          "serialized_bytes": 2204,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e8m0:1.5": {
+          "nmse": 0.18462740514315626,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e8m0:1.41421": {
+          "nmse": 0.18876852511397565,
+          "serialized_bytes": 2218,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e8m0:2": {
+          "nmse": 0.17309927330958597,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e8m0:2.82843": {
+          "nmse": 0.1705166450375676,
+          "serialized_bytes": 2218,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e8m0:3": {
+          "nmse": 0.17324198548675757,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e8m0:4": {
+          "nmse": 0.18555665213788622,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e8m0:6": {
+          "nmse": 0.19856899719063933,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e8m0:8": {
+          "nmse": 0.2087787611657561,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e8m0:tensor:1": {
+          "nmse": 0.18462740514315626,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e8m0:channel:2": {
+          "nmse": 0.16987926960185604,
+          "serialized_bytes": 2220,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.8284271247461903,
+            2.8284271247461903,
+            2.0,
+            2.0
+          ]
+        },
+        "e8m0:channel:1": {
+          "nmse": 0.16998303529756384,
+          "serialized_bytes": 2206,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.8284271247461903,
+            1.5,
+            2.0,
+            2.0
+          ]
+        },
+        "e5m3:1.25": {
+          "nmse": 0.18929873970317362,
+          "serialized_bytes": 2204,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e5m3:1.5": {
+          "nmse": 0.171825488209153,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e5m3:1.41421": {
+          "nmse": 0.1768775959107575,
+          "serialized_bytes": 2218,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e5m3:2": {
+          "nmse": 0.1603177602709594,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:2.82843": {
+          "nmse": 0.1622063305260364,
+          "serialized_bytes": 2218,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e5m3:3": {
+          "nmse": 0.16266285839253786,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e5m3:4": {
+          "nmse": 0.17276670913370204,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e5m3:6": {
+          "nmse": 0.1887834821555291,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e5m3:8": {
+          "nmse": 0.19685535770515808,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e5m3:tensor:1": {
+          "nmse": 0.1603177602709594,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e5m3:channel:2": {
+          "nmse": 0.1603177602709594,
+          "serialized_bytes": 2220,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e5m3:channel:1": {
+          "nmse": 0.1603177602709594,
+          "serialized_bytes": 2206,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e4m4:1.25": {
+          "nmse": 0.19006814741532188,
+          "serialized_bytes": 2204,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "e4m4:1.5": {
+          "nmse": 0.1722649529307682,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "e4m4:1.41421": {
+          "nmse": 0.17733956985688903,
+          "serialized_bytes": 2218,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "e4m4:2": {
+          "nmse": 0.16097238826190344,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:2.82843": {
+          "nmse": 0.16259856834264014,
+          "serialized_bytes": 2218,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "e4m4:3": {
+          "nmse": 0.16308861583971668,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "e4m4:4": {
+          "nmse": 0.17390936385712516,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "e4m4:6": {
+          "nmse": 0.18995154597646435,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "e4m4:8": {
+          "nmse": 0.1974671901285952,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "e4m4:tensor:1": {
+          "nmse": 0.16097238826190344,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "e4m4:channel:2": {
+          "nmse": 0.16097238826190344,
+          "serialized_bytes": 2220,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "e4m4:channel:1": {
+          "nmse": 0.16097238826190344,
+          "serialized_bytes": 2206,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "log8:1.25": {
+          "nmse": 0.18928782113043421,
+          "serialized_bytes": 2204,
+          "metadata_bytes": 124,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "log8:1.5": {
+          "nmse": 0.1718904372512459,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "log8:1.41421": {
+          "nmse": 0.17670631620129187,
+          "serialized_bytes": 2218,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "log8:2": {
+          "nmse": 0.1603731388505974,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:2.82843": {
+          "nmse": 0.16218428106526656,
+          "serialized_bytes": 2218,
+          "metadata_bytes": 138,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "log8:3": {
+          "nmse": 0.162515798400168,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "log8:4": {
+          "nmse": 0.1727959352805431,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "log8:6": {
+          "nmse": 0.1888334158609527,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "log8:8": {
+          "nmse": 0.19651656413913854,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "log8:tensor:1": {
+          "nmse": 0.1603731388505974,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "log8:channel:2": {
+          "nmse": 0.1603731388505974,
+          "serialized_bytes": 2220,
+          "metadata_bytes": 140,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "log8:channel:1": {
+          "nmse": 0.1603731388505974,
+          "serialized_bytes": 2206,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "learned:1.25": {
+          "nmse": 0.2012039513561629,
+          "serialized_bytes": 3253,
+          "metadata_bytes": 1173,
+          "ratio_index_bytes": 0,
+          "ratio": 1.25
+        },
+        "learned:1.5": {
+          "nmse": 0.18059369164975705,
+          "serialized_bytes": 3252,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 1.5
+        },
+        "learned:1.41421": {
+          "nmse": 0.18626332935909065,
+          "serialized_bytes": 3267,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 1.4142135623730951
+        },
+        "learned:2": {
+          "nmse": 0.16496484859702093,
+          "serialized_bytes": 3252,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:2.82843": {
+          "nmse": 0.16462430954843263,
+          "serialized_bytes": 3267,
+          "metadata_bytes": 1187,
+          "ratio_index_bytes": 0,
+          "ratio": 2.8284271247461903
+        },
+        "learned:3": {
+          "nmse": 0.16534589601654567,
+          "serialized_bytes": 3252,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 3.0
+        },
+        "learned:4": {
+          "nmse": 0.1763925745477954,
+          "serialized_bytes": 3252,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 4.0
+        },
+        "learned:6": {
+          "nmse": 0.18975261909201788,
+          "serialized_bytes": 3252,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 6.0
+        },
+        "learned:8": {
+          "nmse": 0.19748427221717096,
+          "serialized_bytes": 3252,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 8.0
+        },
+        "learned:tensor:1": {
+          "nmse": 0.16496484859702093,
+          "serialized_bytes": 3252,
+          "metadata_bytes": 1172,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "learned:channel:2": {
+          "nmse": 0.16496484859702093,
+          "serialized_bytes": 3269,
+          "metadata_bytes": 1189,
+          "ratio_index_bytes": 2,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "learned:channel:1": {
+          "nmse": 0.16496484859702093,
+          "serialized_bytes": 3255,
+          "metadata_bytes": 1175,
+          "ratio_index_bytes": 4,
+          "ratio": [
+            2.0,
+            2.0,
+            2.0,
+            2.0
+          ]
+        },
+        "mxt-h1.8": {
+          "nmse": 0.19658662311245623,
+          "serialized_bytes": 1997,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h1.9": {
+          "nmse": 0.18716822117784915,
+          "serialized_bytes": 2101,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2": {
+          "nmse": 0.16097238826190344,
+          "serialized_bytes": 2203,
+          "metadata_bytes": 123,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.05": {
+          "nmse": 0.15213903062282266,
+          "serialized_bytes": 2258,
+          "metadata_bytes": 126,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.3": {
+          "nmse": 0.12603121231826347,
+          "serialized_bytes": 2517,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        },
+        "mxt-h2.8": {
+          "nmse": 0.10605659780110999,
+          "serialized_bytes": 3037,
+          "metadata_bytes": 125,
+          "ratio_index_bytes": 0,
+          "ratio": 2.0
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "e8m0:1.25": {
+      "weights": 42048,
+      "mse": 7.371283558267723e-05,
+      "nmse": 0.1932868999386942,
+      "mae": 0.005190585382436271,
+      "sqnr_db": 7.137975793761525,
+      "cosine": 0.8981743309202034,
+      "sparsity": 0.4534817351598174,
+      "sample_serialized_bpw": 2.1270928462709286,
+      "sample_metadata_bpw": 0.11796042617960426
+    },
+    "e8m0:1.5": {
+      "weights": 42048,
+      "mse": 6.768691840666176e-05,
+      "nmse": 0.1774859767883022,
+      "mae": 0.005016315553814071,
+      "sqnr_db": 7.508359549697143,
+      "cosine": 0.9069945498213371,
+      "sparsity": 0.4486539193302892,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e8m0:1.41421": {
+      "weights": 42048,
+      "mse": 6.92575132529298e-05,
+      "nmse": 0.181604328856774,
+      "mae": 0.005069604503206643,
+      "sqnr_db": 7.40873803523066,
+      "cosine": 0.9047184732176691,
+      "sparsity": 0.4514602359208524,
+      "sample_serialized_bpw": 2.1404109589041096,
+      "sample_metadata_bpw": 0.1312785388127854
+    },
+    "e8m0:2": {
+      "weights": 42048,
+      "mse": 6.408306009759384e-05,
+      "nmse": 0.1680360811918053,
+      "mae": 0.004892453291628221,
+      "sqnr_db": 7.745974552976962,
+      "cosine": 0.9121316530014868,
+      "sparsity": 0.4321014079147641,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e8m0:2.82843": {
+      "weights": 42048,
+      "mse": 6.430187795120226e-05,
+      "nmse": 0.16860985676617962,
+      "mae": 0.004962268607194293,
+      "sqnr_db": 7.731170405414373,
+      "cosine": 0.9118378946827176,
+      "sparsity": 0.4167855783866058,
+      "sample_serialized_bpw": 2.1404109589041096,
+      "sample_metadata_bpw": 0.1312785388127854
+    },
+    "e8m0:3": {
+      "weights": 42048,
+      "mse": 6.520992355688627e-05,
+      "nmse": 0.1709908982596758,
+      "mae": 0.0049743277558287335,
+      "sqnr_db": 7.670270062207125,
+      "cosine": 0.910505257837987,
+      "sparsity": 0.4155726788432268,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e8m0:4": {
+      "weights": 42048,
+      "mse": 7.051920785726946e-05,
+      "nmse": 0.18491269485320433,
+      "mae": 0.005140267812662962,
+      "sqnr_db": 7.330332720996814,
+      "cosine": 0.9028218570545015,
+      "sparsity": 0.4006849315068493,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e8m0:6": {
+      "weights": 42048,
+      "mse": 7.405694492142372e-05,
+      "nmse": 0.19418920992040237,
+      "mae": 0.005233656224941135,
+      "sqnr_db": 7.117749052324238,
+      "cosine": 0.8976700829973886,
+      "sparsity": 0.4217085235920852,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e8m0:8": {
+      "weights": 42048,
+      "mse": 7.885277900190855e-05,
+      "nmse": 0.2067646575301683,
+      "mae": 0.005358561250882006,
+      "sqnr_db": 6.845236935827499,
+      "cosine": 0.8907807520534352,
+      "sparsity": 0.4041809360730594,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e8m0:tensor:1": {
+      "weights": 42048,
+      "mse": 6.659470525028241e-05,
+      "nmse": 0.17462201838268593,
+      "mae": 0.004979088143835817,
+      "sqnr_db": 7.579009962593027,
+      "cosine": 0.9085886993362585,
+      "sparsity": 0.4325532724505327,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e8m0:channel:2": {
+      "weights": 42048,
+      "mse": 6.324309517235096e-05,
+      "nmse": 0.1658335581824261,
+      "mae": 0.004905417886506475,
+      "sqnr_db": 7.80327580789753,
+      "cosine": 0.9133683693381665,
+      "sparsity": 0.4269168569254186,
+      "sample_serialized_bpw": 2.1423135464231353,
+      "sample_metadata_bpw": 0.13318112633181126
+    },
+    "e8m0:channel:1": {
+      "weights": 42048,
+      "mse": 6.30821202757653e-05,
+      "nmse": 0.16541145613624858,
+      "mae": 0.004886699286519461,
+      "sqnr_db": 7.814344151918111,
+      "cosine": 0.9136021075454434,
+      "sparsity": 0.4278205859969559,
+      "sample_serialized_bpw": 2.1289954337899544,
+      "sample_metadata_bpw": 0.11986301369863013
+    },
+    "e5m3:1.25": {
+      "weights": 42048,
+      "mse": 6.924987959745894e-05,
+      "nmse": 0.18158431218546434,
+      "mae": 0.005075640047686773,
+      "sqnr_db": 7.409216746782854,
+      "cosine": 0.9046742140598006,
+      "sparsity": 0.4602121385083714,
+      "sample_serialized_bpw": 2.1270928462709286,
+      "sample_metadata_bpw": 0.11796042617960426
+    },
+    "e5m3:1.5": {
+      "weights": 42048,
+      "mse": 6.298908281496776e-05,
+      "nmse": 0.16516749696368963,
+      "mae": 0.0048790452403943635,
+      "sqnr_db": 7.82075412694479,
+      "cosine": 0.9136924934001791,
+      "sparsity": 0.4501046423135464,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e5m3:1.41421": {
+      "weights": 42048,
+      "mse": 6.475236789361823e-05,
+      "nmse": 0.16979111378518932,
+      "mae": 0.004935739101939914,
+      "sqnr_db": 7.700850428025742,
+      "cosine": 0.9111579919480941,
+      "sparsity": 0.4533152587519026,
+      "sample_serialized_bpw": 2.1404109589041096,
+      "sample_metadata_bpw": 0.1312785388127854
+    },
+    "e5m3:2": {
+      "weights": 42048,
+      "mse": 5.925342924936373e-05,
+      "nmse": 0.1553720130261511,
+      "mae": 0.004756043026964176,
+      "sqnr_db": 8.086272074330305,
+      "cosine": 0.9190365517998869,
+      "sparsity": 0.4294615677321157,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e5m3:2.82843": {
+      "weights": 42048,
+      "mse": 6.073279447512578e-05,
+      "nmse": 0.1592511463698133,
+      "mae": 0.004803046246625388,
+      "sqnr_db": 7.979174327113423,
+      "cosine": 0.9169269353960919,
+      "sparsity": 0.4128377092846271,
+      "sample_serialized_bpw": 2.1404109589041096,
+      "sample_metadata_bpw": 0.1312785388127854
+    },
+    "e5m3:3": {
+      "weights": 42048,
+      "mse": 6.096131077116588e-05,
+      "nmse": 0.15985035281870272,
+      "mae": 0.00480926117467167,
+      "sqnr_db": 7.962864008245948,
+      "cosine": 0.9165983522284084,
+      "sparsity": 0.4090087519025875,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e5m3:4": {
+      "weights": 42048,
+      "mse": 6.523353925544176e-05,
+      "nmse": 0.17105282241613506,
+      "mae": 0.004998888135484127,
+      "sqnr_db": 7.668697554476976,
+      "cosine": 0.9105599643875912,
+      "sparsity": 0.412314497716895,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e5m3:6": {
+      "weights": 42048,
+      "mse": 7.092450788880607e-05,
+      "nmse": 0.1859754566642447,
+      "mae": 0.0051681627864178445,
+      "sqnr_db": 7.305443662046427,
+      "cosine": 0.9022428733537852,
+      "sparsity": 0.4225409056316591,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e5m3:8": {
+      "weights": 42048,
+      "mse": 7.365102564719921e-05,
+      "nmse": 0.19312482435552716,
+      "mae": 0.005257221560846306,
+      "sqnr_db": 7.141618982159964,
+      "cosine": 0.8983118643552394,
+      "sparsity": 0.429818302891933,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e5m3:tensor:1": {
+      "weights": 42048,
+      "mse": 5.9417426669156465e-05,
+      "nmse": 0.15580204061387196,
+      "mae": 0.004773711319590992,
+      "sqnr_db": 8.074268584635789,
+      "cosine": 0.9188026097911448,
+      "sparsity": 0.4223506468797565,
+      "sample_serialized_bpw": 2.1289954337899544,
+      "sample_metadata_bpw": 0.11986301369863013
+    },
+    "e5m3:channel:2": {
+      "weights": 42048,
+      "mse": 5.920253117060873e-05,
+      "nmse": 0.15523855008475668,
+      "mae": 0.0047590383319658465,
+      "sqnr_db": 8.090004221876915,
+      "cosine": 0.9191091647746391,
+      "sparsity": 0.4252045281582953,
+      "sample_serialized_bpw": 2.1423135464231353,
+      "sample_metadata_bpw": 0.13318112633181126
+    },
+    "e5m3:channel:1": {
+      "weights": 42048,
+      "mse": 5.903269011766391e-05,
+      "nmse": 0.1547931995518877,
+      "mae": 0.004742641870635955,
+      "sqnr_db": 8.10248122864778,
+      "cosine": 0.9193512972196647,
+      "sparsity": 0.4248002283105023,
+      "sample_serialized_bpw": 2.1289954337899544,
+      "sample_metadata_bpw": 0.11986301369863013
+    },
+    "e4m4:1.25": {
+      "weights": 42048,
+      "mse": 6.948247430960442e-05,
+      "nmse": 0.18219421289674967,
+      "mae": 0.005073534561239365,
+      "sqnr_db": 7.394654218027734,
+      "cosine": 0.9043289578986333,
+      "sparsity": 0.4599743150684932,
+      "sample_serialized_bpw": 2.1270928462709286,
+      "sample_metadata_bpw": 0.11796042617960426
+    },
+    "e4m4:1.5": {
+      "weights": 42048,
+      "mse": 6.311210492779871e-05,
+      "nmse": 0.16549008071216492,
+      "mae": 0.004881229111032162,
+      "sqnr_db": 7.812280322270762,
+      "cosine": 0.9135310264064218,
+      "sparsity": 0.44962899543379,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e4m4:1.41421": {
+      "weights": 42048,
+      "mse": 6.490659533766422e-05,
+      "nmse": 0.1701955229265482,
+      "mae": 0.004939725815640526,
+      "sqnr_db": 7.690518684222226,
+      "cosine": 0.9109468203415133,
+      "sparsity": 0.4533866057838661,
+      "sample_serialized_bpw": 2.1404109589041096,
+      "sample_metadata_bpw": 0.1312785388127854
+    },
+    "e4m4:2": {
+      "weights": 42048,
+      "mse": 5.9439378007660504e-05,
+      "nmse": 0.15585960055082745,
+      "mae": 0.0047533692551364444,
+      "sqnr_db": 8.072664411392699,
+      "cosine": 0.9187735147194563,
+      "sparsity": 0.4293664383561644,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e4m4:2.82843": {
+      "weights": 42048,
+      "mse": 6.084724785427479e-05,
+      "nmse": 0.15955126152165017,
+      "mae": 0.004803465047378993,
+      "sqnr_db": 7.970997576270014,
+      "cosine": 0.9167618646997504,
+      "sparsity": 0.4118388508371385,
+      "sample_serialized_bpw": 2.1404109589041096,
+      "sample_metadata_bpw": 0.1312785388127854
+    },
+    "e4m4:3": {
+      "weights": 42048,
+      "mse": 6.111017814859604e-05,
+      "nmse": 0.16024070700407664,
+      "mae": 0.004812122923400429,
+      "sqnr_db": 7.952271475431633,
+      "cosine": 0.9163890198189355,
+      "sparsity": 0.4091990106544901,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e4m4:4": {
+      "weights": 42048,
+      "mse": 6.545664217633033e-05,
+      "nmse": 0.17163783412549266,
+      "mae": 0.004984791682355968,
+      "sqnr_db": 7.653869744078453,
+      "cosine": 0.9101595951984277,
+      "sparsity": 0.4083666286149163,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e4m4:6": {
+      "weights": 42048,
+      "mse": 7.110889859546687e-05,
+      "nmse": 0.18645895872716559,
+      "mae": 0.005152661768433655,
+      "sqnr_db": 7.294167454091195,
+      "cosine": 0.9019665754478111,
+      "sparsity": 0.413123097412481,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e4m4:8": {
+      "weights": 42048,
+      "mse": 7.375266999985317e-05,
+      "nmse": 0.19339135218158973,
+      "mae": 0.005253453676361053,
+      "sqnr_db": 7.135629500244031,
+      "cosine": 0.8981216896064963,
+      "sparsity": 0.4296042617960426,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e4m4:tensor:1": {
+      "weights": 42048,
+      "mse": 5.963923281535906e-05,
+      "nmse": 0.15638365197162205,
+      "mae": 0.004777969915556343,
+      "sqnr_db": 8.058086491636644,
+      "cosine": 0.9184868255264229,
+      "sparsity": 0.4211139649923896,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "e4m4:channel:2": {
+      "weights": 42048,
+      "mse": 5.939788917598835e-05,
+      "nmse": 0.15575081016727216,
+      "mae": 0.004758618960740286,
+      "sqnr_db": 8.075696855980986,
+      "cosine": 0.9188310873534107,
+      "sparsity": 0.4247764459665145,
+      "sample_serialized_bpw": 2.1423135464231353,
+      "sample_metadata_bpw": 0.13318112633181126
+    },
+    "e4m4:channel:1": {
+      "weights": 42048,
+      "mse": 5.9221934032022104e-05,
+      "nmse": 0.1552894275052613,
+      "mae": 0.004741560822010165,
+      "sqnr_db": 8.088581111254301,
+      "cosine": 0.919082578798136,
+      "sparsity": 0.4249429223744292,
+      "sample_serialized_bpw": 2.1289954337899544,
+      "sample_metadata_bpw": 0.11986301369863013
+    },
+    "log8:1.25": {
+      "weights": 42048,
+      "mse": 6.923959543325742e-05,
+      "nmse": 0.1815573454543481,
+      "mae": 0.005069400731045187,
+      "sqnr_db": 7.409861756921124,
+      "cosine": 0.9047020055814302,
+      "sparsity": 0.4587376331811263,
+      "sample_serialized_bpw": 2.1270928462709286,
+      "sample_metadata_bpw": 0.11796042617960426
+    },
+    "log8:1.5": {
+      "weights": 42048,
+      "mse": 6.298955133329472e-05,
+      "nmse": 0.16516872549402992,
+      "mae": 0.004870739161245516,
+      "sqnr_db": 7.8207218238601515,
+      "cosine": 0.9136913890088584,
+      "sparsity": 0.4487728310502283,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "log8:1.41421": {
+      "weights": 42048,
+      "mse": 6.471278344043755e-05,
+      "nmse": 0.16968731698805645,
+      "mae": 0.0049307503870501725,
+      "sqnr_db": 7.703506171280834,
+      "cosine": 0.9112160197200858,
+      "sparsity": 0.4530774353120244,
+      "sample_serialized_bpw": 2.1404109589041096,
+      "sample_metadata_bpw": 0.1312785388127854
+    },
+    "log8:2": {
+      "weights": 42048,
+      "mse": 5.924597141255796e-05,
+      "nmse": 0.1553524573796339,
+      "mae": 0.0047527313733024944,
+      "sqnr_db": 8.086818726441264,
+      "cosine": 0.9190545554582269,
+      "sparsity": 0.4278443683409437,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "log8:2.82843": {
+      "weights": 42048,
+      "mse": 6.0707585997624794e-05,
+      "nmse": 0.1591850456910126,
+      "mae": 0.004801166038957487,
+      "sqnr_db": 7.980977335765155,
+      "cosine": 0.9169658865532133,
+      "sparsity": 0.410958904109589,
+      "sample_serialized_bpw": 2.1404109589041096,
+      "sample_metadata_bpw": 0.1312785388127854
+    },
+    "log8:3": {
+      "weights": 42048,
+      "mse": 6.0950381961160405e-05,
+      "nmse": 0.15982169572269928,
+      "mae": 0.004810673208135662,
+      "sqnr_db": 7.963642657411666,
+      "cosine": 0.9166128596320692,
+      "sparsity": 0.4077958523592085,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "log8:4": {
+      "weights": 42048,
+      "mse": 6.525403915536105e-05,
+      "nmse": 0.17110657644788724,
+      "mae": 0.004998037816727782,
+      "sqnr_db": 7.66733298114422,
+      "cosine": 0.9104622437364565,
+      "sparsity": 0.4125047564687976,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "log8:6": {
+      "weights": 42048,
+      "mse": 7.096086113735633e-05,
+      "nmse": 0.18607078072360883,
+      "mae": 0.005172047246139135,
+      "sqnr_db": 7.3032182013525615,
+      "cosine": 0.9022692914419997,
+      "sparsity": 0.4214469178082192,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "log8:8": {
+      "weights": 42048,
+      "mse": 7.358680334791504e-05,
+      "nmse": 0.19295642316681358,
+      "mae": 0.005251932831273388,
+      "sqnr_db": 7.145407599820714,
+      "cosine": 0.8983860998246718,
+      "sparsity": 0.4279870624048706,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "log8:tensor:1": {
+      "weights": 42048,
+      "mse": 5.9414820581587384e-05,
+      "nmse": 0.1557952070334892,
+      "mae": 0.004772627440927717,
+      "sqnr_db": 8.074459073240856,
+      "cosine": 0.9188100875023963,
+      "sparsity": 0.4198772831050228,
+      "sample_serialized_bpw": 2.1289954337899544,
+      "sample_metadata_bpw": 0.11986301369863013
+    },
+    "log8:channel:2": {
+      "weights": 42048,
+      "mse": 5.920576814092409e-05,
+      "nmse": 0.1552470379410778,
+      "mae": 0.0047570179474593684,
+      "sqnr_db": 8.08976677258416,
+      "cosine": 0.919111095020936,
+      "sparsity": 0.4227787290715373,
+      "sample_serialized_bpw": 2.1423135464231353,
+      "sample_metadata_bpw": 0.13318112633181126
+    },
+    "log8:channel:1": {
+      "weights": 42048,
+      "mse": 5.903847836398428e-05,
+      "nmse": 0.15480837726386285,
+      "mae": 0.004742461470118162,
+      "sqnr_db": 8.102055417084946,
+      "cosine": 0.919349877879649,
+      "sparsity": 0.4229452054794521,
+      "sample_serialized_bpw": 2.1289954337899544,
+      "sample_metadata_bpw": 0.11986301369863013
+    },
+    "learned:1.25": {
+      "weights": 42048,
+      "mse": 7.220215453456726e-05,
+      "nmse": 0.18932565147664296,
+      "mae": 0.005073775954516769,
+      "sqnr_db": 7.22790540077234,
+      "cosine": 0.9004081617746968,
+      "sparsity": 0.4598078386605784,
+      "sample_serialized_bpw": 3.125,
+      "sample_metadata_bpw": 1.1158675799086757
+    },
+    "learned:1.5": {
+      "weights": 42048,
+      "mse": 6.508411786418135e-05,
+      "nmse": 0.17066101551747276,
+      "mae": 0.004885884229808938,
+      "sqnr_db": 7.6786567442866716,
+      "cosine": 0.910680507791244,
+      "sparsity": 0.448273401826484,
+      "sample_serialized_bpw": 3.124048706240487,
+      "sample_metadata_bpw": 1.1149162861491628
+    },
+    "learned:1.41421": {
+      "weights": 42048,
+      "mse": 6.704172312698224e-05,
+      "nmse": 0.17579417108745574,
+      "mae": 0.0049406294342990275,
+      "sqnr_db": 7.549955291855782,
+      "cosine": 0.9078643120342599,
+      "sparsity": 0.4521023592085236,
+      "sample_serialized_bpw": 3.138318112633181,
+      "sample_metadata_bpw": 1.1291856925418569
+    },
+    "learned:2": {
+      "weights": 42048,
+      "mse": 6.046544136071583e-05,
+      "nmse": 0.1585501035424038,
+      "mae": 0.004775657183556254,
+      "sqnr_db": 7.998334700173409,
+      "cosine": 0.9173211190457867,
+      "sparsity": 0.429152397260274,
+      "sample_serialized_bpw": 3.124048706240487,
+      "sample_metadata_bpw": 1.1149162861491628
+    },
+    "learned:2.82843": {
+      "weights": 42048,
+      "mse": 6.17616097397817e-05,
+      "nmse": 0.16194886531581576,
+      "mae": 0.004863317565049635,
+      "sqnr_db": 7.906220904991655,
+      "cosine": 0.9154684911422596,
+      "sparsity": 0.4245148401826484,
+      "sample_serialized_bpw": 3.138318112633181,
+      "sample_metadata_bpw": 1.1291856925418569
+    },
+    "learned:3": {
+      "weights": 42048,
+      "mse": 6.214401109406162e-05,
+      "nmse": 0.16295158311546168,
+      "mae": 0.004891119291611644,
+      "sqnr_db": 7.8794141589862585,
+      "cosine": 0.9149440686671629,
+      "sparsity": 0.4259417808219178,
+      "sample_serialized_bpw": 3.124048706240487,
+      "sample_metadata_bpw": 1.1149162861491628
+    },
+    "learned:4": {
+      "weights": 42048,
+      "mse": 6.673273383241009e-05,
+      "nmse": 0.17498395150507232,
+      "mae": 0.005073704092358569,
+      "sqnr_db": 7.570017804130963,
+      "cosine": 0.9083409506549867,
+      "sparsity": 0.4366676179604262,
+      "sample_serialized_bpw": 3.124048706240487,
+      "sample_metadata_bpw": 1.1149162861491628
+    },
+    "learned:6": {
+      "weights": 42048,
+      "mse": 7.19293870703469e-05,
+      "nmse": 0.18861041135398943,
+      "mae": 0.005251640947636633,
+      "sqnr_db": 7.244343377450968,
+      "cosine": 0.9007716993363184,
+      "sparsity": 0.4520785768645358,
+      "sample_serialized_bpw": 3.124048706240487,
+      "sample_metadata_bpw": 1.1149162861491628
+    },
+    "learned:8": {
+      "weights": 42048,
+      "mse": 7.457690606838873e-05,
+      "nmse": 0.1955526316011856,
+      "mae": 0.005304457232931238,
+      "sqnr_db": 7.087363352619228,
+      "cosine": 0.8969111475075092,
+      "sparsity": 0.4584760273972603,
+      "sample_serialized_bpw": 3.124048706240487,
+      "sample_metadata_bpw": 1.1149162861491628
+    },
+    "learned:tensor:1": {
+      "weights": 42048,
+      "mse": 6.082072633247768e-05,
+      "nmse": 0.1594817178297097,
+      "mae": 0.00481373918305491,
+      "sqnr_db": 7.972890950566345,
+      "cosine": 0.9168073041225909,
+      "sparsity": 0.4278919330289193,
+      "sample_serialized_bpw": 3.1269025875190257,
+      "sample_metadata_bpw": 1.1177701674277016
+    },
+    "learned:channel:2": {
+      "weights": 42048,
+      "mse": 6.0491011441846935e-05,
+      "nmse": 0.15861715240402938,
+      "mae": 0.0047831249089462765,
+      "sqnr_db": 7.9964985111904845,
+      "cosine": 0.9172822277824917,
+      "sparsity": 0.4269406392694064,
+      "sample_serialized_bpw": 3.140220700152207,
+      "sample_metadata_bpw": 1.1310882800608828
+    },
+    "learned:channel:1": {
+      "weights": 42048,
+      "mse": 6.0253777438578596e-05,
+      "nmse": 0.15799508672592433,
+      "mae": 0.004762289783551642,
+      "sqnr_db": 8.013564183683432,
+      "cosine": 0.9176235489608242,
+      "sparsity": 0.4248002283105023,
+      "sample_serialized_bpw": 3.1269025875190257,
+      "sample_metadata_bpw": 1.1177701674277016
+    },
+    "mxt-h1.8": {
+      "weights": 42048,
+      "mse": 7.225468424015136e-05,
+      "nmse": 0.1894633928057722,
+      "mae": 0.005182140937480878,
+      "sqnr_db": 7.224746898555314,
+      "cosine": 0.9003036419055888,
+      "sparsity": 0.4530298706240487,
+      "sample_serialized_bpw": 1.9271308980213089,
+      "sample_metadata_bpw": 0.1189117199391172
+    },
+    "mxt-h1.9": {
+      "weights": 42048,
+      "mse": 6.927860467943713e-05,
+      "nmse": 0.18165963396629342,
+      "mae": 0.005106708492483123,
+      "sqnr_db": 7.407415652251393,
+      "cosine": 0.9046459219489545,
+      "sparsity": 0.452316400304414,
+      "sample_serialized_bpw": 2.027587519025875,
+      "sample_metadata_bpw": 0.1189117199391172
+    },
+    "mxt-h2": {
+      "weights": 42048,
+      "mse": 5.9439378007660504e-05,
+      "nmse": 0.15585960055082745,
+      "mae": 0.0047533692551364444,
+      "sqnr_db": 8.072664411392699,
+      "cosine": 0.9187735147194563,
+      "sparsity": 0.4293664383561644,
+      "sample_serialized_bpw": 2.1261415525114153,
+      "sample_metadata_bpw": 0.11700913242009132
+    },
+    "mxt-h2.05": {
+      "weights": 42048,
+      "mse": 5.581634005283127e-05,
+      "nmse": 0.1463594128411345,
+      "mae": 0.004595217901442637,
+      "sqnr_db": 8.345793414672475,
+      "cosine": 0.923926819771623,
+      "sparsity": 0.4201151065449011,
+      "sample_serialized_bpw": 2.1792237442922375,
+      "sample_metadata_bpw": 0.11986301369863013
+    },
+    "mxt-h2.3": {
+      "weights": 42048,
+      "mse": 4.536214527948549e-05,
+      "nmse": 0.1189468342430841,
+      "mae": 0.004073025691075356,
+      "sqnr_db": 9.246471121727888,
+      "cosine": 0.9386682858717148,
+      "sparsity": 0.3827292617960426,
+      "sample_serialized_bpw": 2.42941400304414,
+      "sample_metadata_bpw": 0.1189117199391172
+    },
+    "mxt-h2.8": {
+      "weights": 42048,
+      "mse": 3.7118641320409985e-05,
+      "nmse": 0.09733104219971707,
+      "mae": 0.0036053979494634633,
+      "sqnr_db": 10.11748626268484,
+      "cosine": 0.950137233813092,
+      "sparsity": 0.3388270547945205,
+      "sample_serialized_bpw": 2.931697108066971,
+      "sample_metadata_bpw": 0.1189117199391172
+    }
+  }
+}

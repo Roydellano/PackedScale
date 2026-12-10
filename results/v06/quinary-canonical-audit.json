@@ -1,0 +1,29 @@
+{
+  "mxq-2.6": {
+    "packed_blocks": 116860928,
+    "zero_scale_blocks": 4452,
+    "noncanonical_zero_scale_blocks": 4452,
+    "canonicalized_blocks": 4452,
+    "post_rewrite_noncanonical_blocks": 0,
+    "verified_affected_packet_values": true,
+    "rewrite_seconds": 2.2619063000020105
+  },
+  "mxq-2.6-rsqrt8": {
+    "packed_blocks": 116860928,
+    "zero_scale_blocks": 4452,
+    "noncanonical_zero_scale_blocks": 4452,
+    "canonicalized_blocks": 4452,
+    "post_rewrite_noncanonical_blocks": 0,
+    "verified_affected_packet_values": true,
+    "rewrite_seconds": 2.1243567999990773
+  },
+  "mxq-2.5": {
+    "packed_blocks": 58629376,
+    "zero_scale_blocks": 1861,
+    "noncanonical_zero_scale_blocks": 1861,
+    "canonicalized_blocks": 1861,
+    "post_rewrite_noncanonical_blocks": 0,
+    "verified_affected_packet_values": true,
+    "rewrite_seconds": 2.101483400001598
+  }
+}
